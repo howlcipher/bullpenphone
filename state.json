@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T12:29:05.208Z",
+ "updatedAt": "2026-11-28T20:30:05.004Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,47 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "878a3c4aaebb2a72",
+     "title": "Am I supposed to be worried about a lockout?",
+     "url": "https://sports.yahoo.com/mlb/articles/am-supposed-worried-lockout-140000380.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "087f5f963dfb8877",
+     "title": "Phillies news: Salary cap, Jazz Chisholm, Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-salary-cap-jazz-121529679.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T12:15:29.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "f61b91592d73036e",
      "title": "Prolonged MLB Lockout Could Be Devastating to Cardinals Player Development",
@@ -1163,12 +1202,30 @@
    "type": "player",
    "subject": "Mauricio Dubón",
    "mlbamId": 643289,
-   "teams": [],
+   "teams": [
+    "ATL"
+   ],
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "64df08ac56513e45",
+     "title": "Braves sign Mauricio Dubón to three-year, $30 million contract",
+     "url": "https://www.batterypower.com/atlanta-braves-news/142720/braves-sign-mauricio-dubon-to-three-year-30-million-contract",
+     "sourceId": "sbn-atl",
+     "sourceName": "Battery Power",
+     "sourceKind": "fansite",
+     "author": "Demetrius Bell",
+     "publishedAt": "2026-11-28T19:45:57.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "3063cf7493f0b814",
      "title": "4 free agents who could help the Astros address their biggest needs",
@@ -3098,8 +3155,23 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T13:13:57.083Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "94adb2afab449928",
      "title": "Phillies News: Alec Bohm, the Rotation, Prospects",
@@ -4751,8 +4823,36 @@
    "status": "Unclassified",
    "statusAt": "2026-11-11T23:32:23.064Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-22T16:43:36.119Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "087f5f963dfb8877",
+     "title": "Phillies news: Salary cap, Jazz Chisholm, Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-salary-cap-jazz-121529679.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T12:15:29.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "2ae1d2c4059afb4b",
      "title": "Dodgers notes: Teoscar Hernández, Shohei Ohtani, Royce Lewis",
@@ -6113,8 +6213,21 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8b53233e875b79b7",
      "title": "Detroit Tigers News: Kevin Gausman, Trey Sweeney, Jake Miller, CBA negotiations, free agency, Shohei Ohtani",
@@ -6803,8 +6916,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "552e6142eabbf03e",
      "title": "Mariners News: Liover Peguero, Seiya Suzuki, and the Chicago Cubs",
@@ -7574,11 +7702,11 @@
      "author": "Rich Dubroff",
      "publishedAt": "2026-11-28T10:50:01.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "BAL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "af89be5ecb515048",
@@ -10367,8 +10495,21 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1559f935ef025777",
      "title": "MLB free agents: Five must-have players as holiday shopping spree continues",
@@ -10914,8 +11055,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T11:39:42.065Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "3efeab3f8e983925",
      "title": "Braves News: Ha-Seong Kim to Tigers, Tyler Kinley review, and more",
@@ -13626,8 +13782,23 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0ac3d5b547296377",
      "title": "Why Mets brass agreed to give A.J. Ewing $95 million extension after just 120 games",
@@ -15108,22 +15279,6 @@
      "teams": [
       "SEA"
      ]
-    },
-    {
-     "id": "6f1f155e047d8fa6",
-     "title": "Dodgers, Blue Jays meet with Tarik Skubal as sweepstakes heat up for MLB’s top free agent",
-     "url": "https://sports.yahoo.com/articles/dodgers-blue-jays-meet-tarik-151035857.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-18T15:10:35.000Z",
-     "firstSeenAt": "2026-11-18T18:15:01.035Z",
-     "role": "primary",
-     "status": "Interest",
-     "teams": [
-      "LAD",
-      "TOR"
-     ]
     }
    ]
   },
@@ -15582,11 +15737,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8b53233e875b79b7",
@@ -16496,13 +16651,29 @@
    "mlbamId": 831664,
    "teams": [
     "HOU",
-    "CHC"
+    "CHC",
+    "KC"
    ],
    "status": "Interest",
    "statusAt": "2026-11-19T23:18:19.580Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "primary",
+     "status": "Interest"
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -16512,11 +16683,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8ccd7e5452a76a52",
@@ -16528,11 +16699,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0560762401b22702",
@@ -17250,8 +17421,38 @@
    "status": "Interest",
    "statusAt": "2026-11-26T12:33:06.010Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -17261,11 +17462,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "552e6142eabbf03e",
@@ -19050,8 +19251,94 @@
    "status": "Talks",
    "statusAt": "2026-11-27T21:58:43.231Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T03:50:10.950Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "087f5f963dfb8877",
+     "title": "Phillies news: Salary cap, Jazz Chisholm, Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-salary-cap-jazz-121529679.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T12:15:29.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "bdaefe087ce13b10",
      "title": "Reacting to the #BlueJays signing of Jazz Chisholm Jr., coming up live:",
@@ -20417,8 +20704,94 @@
    "status": "Linked",
    "statusAt": "2026-11-25T02:28:21.850Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "087f5f963dfb8877",
+     "title": "Phillies news: Salary cap, Jazz Chisholm, Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-salary-cap-jazz-121529679.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T12:15:29.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -20428,11 +20801,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "8ccd7e5452a76a52",
@@ -20444,11 +20817,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "c7a65a6a79ff5938",
@@ -20459,11 +20832,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T04:01:00.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0560762401b22702",
@@ -21700,11 +22073,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "22f85f4a290e525f",
@@ -26925,8 +27298,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "5f77e4f023af78b4",
      "title": "The Nationals non-tendered LHP Jared Simpson as well as RHP Josiah Gray and LHP Carson Palmquist (who were both DFA'd earlier this week). All other unsigned players were tendered a 2027 contract, including the 3 arbitration-eligible guys: CJ Abrams, Jake Irvin and Jake Bird.",
@@ -27472,8 +27860,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "165763fc89dbc5c7",
      "title": "How the impending lockout will impact the Washington Nationals",
@@ -28256,8 +28659,21 @@
    "status": "Interest",
    "statusAt": "2026-11-11T02:13:00.180Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -28267,11 +28683,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8ccd7e5452a76a52",
@@ -28283,11 +28699,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0560762401b22702",
@@ -31772,8 +32188,37 @@
    "status": "Linked",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "c16465191e194c2c",
+     "title": "Orioles sign Luis Robert to 2027 contract, designate Nett for assignment #Orioles",
+     "url": "https://bsky.app/profile/richdubroffmlb.bsky.social/post/3n3fga3pg562n",
+     "sourceId": "bsky-richdubroffmlb.bsky.social",
+     "sourceName": "Rich Dubroff",
+     "sourceKind": "reporter",
+     "author": "Rich Dubroff",
+     "publishedAt": "2026-11-28T19:18:53.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "BAL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "7c778c21b60f73cc",
      "title": "Mariners News: Alec Bohm, Kevin Gausman, and Foster Griffin",
@@ -34288,12 +34733,44 @@
    "type": "player",
    "subject": "Tyler Mahle",
    "mlbamId": 641816,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "ATL"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-28T20:30:05.004Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-25T02:28:21.850Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "a5e439ceb9059521",
      "title": "The Trevor Rogers signing by the numbers",
@@ -35568,8 +36045,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f614a43e13901577",
      "title": "Tarik Skubal and New York Mets finalize $450 million, 9-year contract, record for a pitcher",
@@ -36781,8 +37273,23 @@
    "status": "Interest",
    "statusAt": "2026-11-07T18:16:15.660Z",
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "22f85f4a290e525f",
      "title": "Elephant Rumblings: Hot Stove On Fire, but A’s Still Sidelined",
@@ -36887,8 +37394,23 @@
    "status": "Linked",
    "statusAt": "2026-11-19T16:50:31.434Z",
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-22T22:06:47.104Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "55d81c5ccf614188",
      "title": "Tarik Skubal decision nears, and a dozen free-agent pitchers wait",
@@ -38043,8 +38565,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-21T16:27:47.728Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3427c47172c1645e",
      "title": "Red Sox trade Johan Oviedo for some reason I can’t quite figure out",
@@ -40118,11 +40655,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "76e61ab887516a43",
@@ -41811,8 +42348,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-09T19:44:35.174Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ad67a409408198f",
      "title": "Offseason needs for Braves are made clear by 2027 ZiPS projections",
@@ -43203,11 +43770,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a5e439ceb9059521",
@@ -43362,8 +43929,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "030033c0151aacb4",
      "title": "Which Risks Are Worth Taking for the Kansas City Royals This Offseason?",
@@ -43466,11 +44048,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f64eff18dc4c8fb8",
@@ -44162,8 +44744,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T21:50:50.554Z",
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "0ac3d5b547296377",
      "title": "Why Mets brass agreed to give A.J. Ewing $95 million extension after just 120 games",
@@ -45176,8 +45773,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T22:35:18.324Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ad67a409408198f",
      "title": "Offseason needs for Braves are made clear by 2027 ZiPS projections",
@@ -47861,8 +48488,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-26T03:08:23.624Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "941797b206fa75b4",
      "title": "Braves News: Starting pitching market, labor angst, more",
@@ -56327,8 +56969,38 @@
    "status": "Unclassified",
    "statusAt": "2026-11-28T12:29:05.208Z",
    "firstSeenAt": "2026-11-15T17:39:41.045Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "7d52740611f60c9f",
      "title": "Ryan Yarbrough’s deal with the Cubs: $2.5M in 2027, with a $3.5M option for 2028.",
@@ -56339,11 +57011,11 @@
      "author": "Joel Sherman",
      "publishedAt": "2026-11-28T11:21:48.290Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "0a264f19c6fbead1",
@@ -56354,11 +57026,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T05:04:34.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8ccd7e5452a76a52",
@@ -56370,11 +57042,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-28T04:12:47.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c7a65a6a79ff5938",
@@ -56385,11 +57057,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T04:01:00.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "0bd596e8992e5e17",
@@ -69108,8 +69780,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "165763fc89dbc5c7",
      "title": "How the impending lockout will impact the Washington Nationals",
@@ -70068,8 +70755,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T16:27:47.728Z",
-   "lastActivityAt": "2026-11-21T16:27:47.728Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "45acebd810061059",
      "title": "Braves News: Non-tender deadline, Elieser Hernández review, and more",
@@ -70096,8 +70813,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T16:27:47.728Z",
-   "lastActivityAt": "2026-11-21T16:27:47.728Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "45acebd810061059",
      "title": "Braves News: Non-tender deadline, Elieser Hernández review, and more",
@@ -74930,8 +75662,66 @@
    "status": "Unclassified",
    "statusAt": "2026-11-27T21:58:43.231Z",
    "firstSeenAt": "2026-11-27T21:58:43.231Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8067c2ee9dde9722",
      "title": "Pirates reportedly trade former No. 1 pick Henry Davis to Arizona for utility player Tim Tawa",
@@ -74993,8 +75783,51 @@
    "status": "Unclassified",
    "statusAt": "2026-11-27T21:58:43.231Z",
    "firstSeenAt": "2026-11-27T21:58:43.231Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "cb0a8d1758ffa4a2",
+     "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-flurry-moves-140000292.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8067c2ee9dde9722",
      "title": "Pirates reportedly trade former No. 1 pick Henry Davis to Arizona for utility player Tim Tawa",
@@ -75217,8 +76050,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-27T21:58:43.231Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
    "items": [
+    {
+     "id": "9ce791f304997a1b",
+     "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jazz-chisholm-jr-150000965.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1f69e886681fd04f",
+     "title": "Mets Morning News: A.J. Ewing extension is officially official",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-j-ewing-131500226.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:15:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b9ce3e57369c4f01",
      "title": "Diamondbacks reportedly sign RHP Kona Takahashi",
@@ -75257,10 +76120,351 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T04:01:00.000Z",
      "firstSeenAt": "2026-11-28T12:29:05.208Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
+     ]
+    }
+   ]
+  },
+  "player-656427": {
+   "id": "player-656427",
+   "type": "player",
+   "subject": "Jack Flaherty",
+   "mlbamId": 656427,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
      ],
      "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-674841": {
+   "id": "player-674841",
+   "type": "player",
+   "subject": "Andrew Alvarez",
+   "mlbamId": 674841,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-687792": {
+   "id": "player-687792",
+   "type": "player",
+   "subject": "DJ Herz",
+   "mlbamId": 687792,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "eec60b12edf3dbab",
+     "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+     "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:50:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-656550": {
+   "id": "player-656550",
+   "type": "player",
+   "subject": "Grant Holmes",
+   "mlbamId": 656550,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-680885": {
+   "id": "player-680885",
+   "type": "player",
+   "subject": "Spencer Schwellenbach",
+   "mlbamId": 680885,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "eeb2c6a855f1b2ff",
+     "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:18:06.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-700363": {
+   "id": "player-700363",
+   "type": "player",
+   "subject": "AJ Smith-Shawver",
+   "mlbamId": 700363,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-702566": {
+   "id": "player-702566",
+   "type": "player",
+   "subject": "Owen Murphy",
+   "mlbamId": 702566,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "1812f2e526654c50",
+     "title": "Braves sign Tyler Mahle to two-year contract",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T17:01:25.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-687765": {
+   "id": "player-687765",
+   "type": "player",
+   "subject": "Mitch Spence",
+   "mlbamId": 687765,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "047435f0f5c339b7",
+     "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T14:00:00.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "KC"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-802686": {
+   "id": "player-802686",
+   "type": "player",
+   "subject": "Hayden Harris",
+   "mlbamId": 802686,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-641729": {
+   "id": "player-641729",
+   "type": "player",
+   "subject": "Joe Jiménez",
+   "mlbamId": 641729,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "92a911853fed78cc",
+     "title": "Braves News: Hot stove, Hayden Harris, and more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-hot-stove-hayden-130755999.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T13:07:55.000Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "team-tor-lineup": {
+   "id": "team-tor-lineup",
+   "type": "team",
+   "subject": "Toronto Blue Jays: lineup",
+   "mlbamId": null,
+   "teams": [
+    "TOR"
+   ],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "items": [
+    {
+     "id": "7cc58c1c67d6accb",
+     "title": "I really like the Jazz signing for Toronto a lot. Relatively little commitment, and while there's definitely a chance he doesn't pan out, the biggest issue with the 26 Jays offense is that they were *boring.* Lots of contact, sure, but little power, no juice. They need some risk.",
+     "url": "https://bsky.app/profile/mikepetriello.bsky.social/post/3n3f55aktns22",
+     "sourceId": "bsky-mikepetriello.bsky.social",
+     "sourceName": "Mike Petriello",
+     "sourceKind": "reporter",
+     "author": "Mike Petriello",
+     "publishedAt": "2026-11-28T16:36:14.008Z",
+     "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
      "status": null
     }
    ]
@@ -75271,414 +76475,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"c3c019f19312ee74014fc7b0c09b96e5\""
+   "etag": "W/\"0d0a0771740a7218779ec713f8673790\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"27934cc8153a520285defbca5b7f209a\""
+   "etag": "W/\"a95f829cea488784e283bbafbdd86ca1\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"92ffe5b2b16eeb6f1f905527b689d6f9\""
+   "etag": "W/\"7115356cc11598fb885de8cf2ab8df3f\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"7289a2dad31c6dcf574a608c576e66fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"b238501163b0b1eee24349bd89f5ff55\""
+   "etag": "W/\"7b908b63188b5defa9858d3487b7b13b\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"b17156b6e6a20d7e7f6537b2b7be0f09\""
+   "etag": "W/\"669defc1c32f18af703b35fb3d0437d9\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"8ec07e5bc50de842158f69fd4d41fb6d\""
+   "etag": "W/\"dab3c82dcd86c889fcf7a1580c5158ff\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"a3b3138bc3dabc952f82bb8568904fe6\""
+   "etag": "W/\"47694737c4b15250070aacbb589855b5\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"b0e441c93da7e9e749b3220e0e92fa9a\""
+   "etag": "W/\"779057536d0f5efbe25834f0f187fbcd\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"6cd34c4d59def8e4ea42814e5f42ee5d\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"5dbbe5eab6231d937468552507f62fe4\""
+   "etag": "W/\"ce791645a79b0b28eb5b61ead5796d35\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"107b4f4df69401706216c144d1694857\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"aec06fd736449a20c7951a552faf3b4c\""
+   "etag": "W/\"69c6880bf19e6833d6df5823e8eba878\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"76a62b839f58c9a2d915b93b231ebc51\""
+   "etag": "W/\"33dbe8b3774256d619d71646dc1eb648\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"c08c8e4ad6646144d6b677e5625a631c\""
+   "etag": "W/\"056719aa45108920f8d982d725731c7e\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"3c1718a3056311b997efe57f2826818e\""
+   "etag": "W/\"50daf5cce3f88f1bf36e7ab8d8c1b784\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"d3a725d94e76f46810361ed65d5c0d10\""
+   "etag": "W/\"ff59eb703b95eb0662c61190547440ce\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"61b02ef9a872e42dbdc991c25db64f4d\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"c056781f3acd8bffb5bdbbc25b975cd4\""
+   "etag": "W/\"4a7a436ac4dcfad3248599fdeda321c2\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"76d1b174395b2196e81edc945a0a7dae\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"ae5e5719e9b1d6ec111538ad59f87dbe\""
+   "etag": "W/\"5b515ef9dc4cc6044bf315e5d092102e\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"0281dc135a6eced6372547844a008836\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"5419646ca8a1640b1e87223e31bf37ba\""
+   "etag": "W/\"92c7d5fe1270efc7875ad6839403b908\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"7801a1fc7de6d2ea70564ddb4785e8a4\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"97c099c4f85776395d07f23c3f8fc628\""
+   "etag": "W/\"c5e7748de87767fb082972c9d6f256ff\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
    "etag": "W/\"0204ed2f43e1ff10b63961ad2df10125\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"96e46ae625e90edcebfc53c4798a0e46\""
+   "etag": "W/\"fa718f9618e08b67dcc1f25cedec886c\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "etag": "W/\"d8a85c3fabf6a1060d4423e220e942ca\""
+   "etag": "W/\"4a613100c4f089937aeb745b85e4ab8b\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null,
-   "lastModified": "Sat, 28 Nov 2026 12:29:07 GMT"
+   "lastModified": "Sat, 28 Nov 2026 20:30:06 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
    "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": null
+   "lastError": "The operation was aborted due to timeout"
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
    "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": null
+   "lastError": "The operation was aborted due to timeout"
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
    "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": null
+   "lastError": "The operation was aborted due to timeout"
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
    "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": null
+   "lastError": "The operation was aborted due to timeout"
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
+   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
    "lastError": null
   }
  }
