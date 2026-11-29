@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T01:33:59.414Z",
+ "updatedAt": "2026-11-29T09:21:10.547Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -1208,8 +1208,23 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9b42514185413dd8",
      "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
@@ -1219,11 +1234,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "64df08ac56513e45",
@@ -1324,11 +1339,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b9eaa8ed51fcd77e",
@@ -1813,8 +1828,23 @@
    "status": "Linked",
    "statusAt": "2026-11-12T12:34:47.764Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a2b023ea0b0871f7",
      "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
@@ -1824,9 +1854,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a33ef2c9ac6f8562",
@@ -2760,8 +2790,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -2873,12 +2918,46 @@
    "type": "player",
    "subject": "Edmundo Sosa",
    "mlbamId": 624641,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "MIN",
+    "PHI"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T09:21:10.547Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "f68ecd31ad3f2659",
      "title": "Three easy free agents the Pirates should sign",
@@ -2963,8 +3042,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-09T19:44:35.174Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0d876af362886597",
      "title": "Sources: Phillies eyeing free-agent infielder Ha-Seong Kim for important role",
@@ -3036,8 +3131,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1559f935ef025777",
      "title": "MLB free agents: Five must-have players as holiday shopping spree continues",
@@ -3198,8 +3309,24 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "047435f0f5c339b7",
      "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
@@ -3873,8 +4000,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1559f935ef025777",
      "title": "MLB free agents: Five must-have players as holiday shopping spree continues",
@@ -4323,8 +4466,38 @@
    "status": "Linked",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Linked"
+    },
     {
      "id": "280ee3a1433b0c76",
      "title": "nypost.com/2026/11/28/sports/yankees-financial-brakes-with-adrian-morejon-could-haunt-them/ The Yankees not only did not sign their No. 1 free agent target, they lost him in the division to a Blue Jays team that has now one what they have not yet: built a lockdown end game duo",
@@ -4335,11 +4508,11 @@
      "author": "Joel Sherman",
      "publishedAt": "2026-11-29T00:53:21.679Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "65938e172492932e",
@@ -4351,11 +4524,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "521ce3cd1a0298a5",
@@ -4366,11 +4539,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:49:08.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "a144ca3e5f08508b",
@@ -4382,11 +4555,11 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T23:39:56.998Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "46c4437a7ed04f6d",
@@ -4397,11 +4570,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -4412,11 +4585,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "692cd5ee4dd28493",
@@ -4428,9 +4601,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8c18b13565015a56",
@@ -4441,11 +4614,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4c4877f09c54e83c",
@@ -4456,11 +4629,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -4472,11 +4645,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -4487,12 +4660,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "a228abd937264588",
@@ -4504,9 +4677,9 @@
      "author": "Mike Petriello",
      "publishedAt": "2026-11-28T22:10:44.626Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7542c73c2e3bd94a",
@@ -4518,9 +4691,9 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-28T21:53:43.995Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "aef748b7271efac7",
@@ -4532,11 +4705,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "1559f935ef025777",
@@ -5803,8 +5976,23 @@
    "status": "Linked",
    "statusAt": "2026-11-13T16:11:10.798Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "ab128f44665346ae",
+     "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+     "url": "https://sports.yahoo.com/mlb/articles/cincinnati-run-back-strategy-peaks-012115075.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T01:21:15.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6dfc56fc75f00419",
      "title": "Early 2027 Fantasy Baseball Rankings: Elly De La Cruz, Pete Crow-Armstrong and Shohei Ohtani lead Top 300",
@@ -6482,11 +6670,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -8759,8 +8947,22 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "9c233b36581726b5",
+     "title": "Latest notes with Katie Woo, unlocked and free to read: *Before landing Nick Martinez, White Sox eyed a bigger target *San Diego, where pitchers go to get rich *Mahle’s strong impression on Braves *Cardinals plan for Canning www.nytimes.com/athletic/781...",
+     "url": "https://bsky.app/profile/ken-rosenthal.bsky.social/post/3n3gaxy6p3k2v",
+     "sourceId": "bsky-ken-rosenthal.bsky.social",
+     "sourceName": "Ken Rosenthal",
+     "sourceKind": "reporter",
+     "author": "Ken Rosenthal",
+     "publishedAt": "2026-11-29T03:17:32.158Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0ce4c5e15b4def68",
      "title": "White Sox reach 2-year, $44 million deal with veteran RHP Nick Martinez, AP source says",
@@ -8770,11 +8972,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:11.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CWS"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "837ddbec5432ed49",
@@ -8785,11 +8987,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:02:12.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CWS"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "b6137a9838257214",
@@ -8800,11 +9002,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T21:14:32.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CWS"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "8cef87998744b872",
@@ -8816,11 +9018,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T21:02:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CWS"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "943d86539f95ca71",
@@ -8831,12 +9033,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T20:56:01.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "CWS",
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "22f85f4a290e525f",
@@ -9105,11 +9307,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "92de8782aa5eae21",
@@ -10873,9 +11075,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -11435,8 +11637,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "92a911853fed78cc",
      "title": "Braves News: Hot stove, Hayden Harris, and more",
@@ -12241,8 +12458,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "46c4437a7ed04f6d",
      "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
@@ -12252,11 +12484,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -12267,11 +12499,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "8dc40f9564bcce5e",
@@ -12282,11 +12514,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "c23f6088324add45",
@@ -12298,11 +12530,11 @@
      "author": "Chelsea Janes",
      "publishedAt": "2026-11-28T22:57:37.787Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "64b90ae5274e27e7",
@@ -12314,11 +12546,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:56:49.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "0ac3d5b547296377",
@@ -14241,8 +14473,24 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "9cdf4c5c64ba7da6",
+     "title": "Alex Vesia’s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-wife-posts-cute-022927407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T02:29:27.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYM",
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0b44c99f3e6f44d3",
      "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
@@ -14252,12 +14500,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "46c4437a7ed04f6d",
@@ -14268,11 +14516,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -14283,11 +14531,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "35527dfa4f5c0eb5",
@@ -14298,11 +14546,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "64b90ae5274e27e7",
@@ -14314,11 +14562,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:56:49.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3ff28dc32e3c02af",
@@ -14329,11 +14577,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:53:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8c18b13565015a56",
@@ -14344,11 +14592,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -14360,11 +14608,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "943d86539f95ca71",
@@ -14375,12 +14623,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T20:56:01.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a2b023ea0b0871f7",
@@ -14391,9 +14639,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1f69e886681fd04f",
@@ -15728,19 +15976,6 @@
      "teams": [
       "LAD"
      ]
-    },
-    {
-     "id": "3b635d5b4ca95a37",
-     "title": "MLB's chaotic day sees notable names non-tendered, trades, more Tarik Skubal news",
-     "url": "https://sports.yahoo.com/articles/mlbs-chaotic-day-sees-notable-001355295.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-21T00:13:55.000Z",
-     "firstSeenAt": "2026-11-21T01:48:16.080Z",
-     "role": "primary",
-     "status": "Unclassified",
-     "teams": []
     }
    ]
   },
@@ -17883,8 +18118,23 @@
    "status": "Interest",
    "statusAt": "2026-11-26T12:33:06.010Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a2b023ea0b0871f7",
      "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
@@ -17894,9 +18144,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9ce791f304997a1b",
@@ -18672,11 +18922,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:02:12.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b6137a9838257214",
@@ -18687,11 +18937,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T21:14:32.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8cef87998744b872",
@@ -18703,11 +18953,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T21:02:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5b10dc2cfd516543",
@@ -19678,9 +19928,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9ac54efda68d6857",
@@ -19797,11 +20047,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "521ce3cd1a0298a5",
@@ -19812,11 +20062,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:49:08.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4c4877f09c54e83c",
@@ -19827,11 +20077,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9ce791f304997a1b",
@@ -20304,11 +20554,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "6f111f01524767ac",
@@ -20802,8 +21052,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "9c233b36581726b5",
+     "title": "Latest notes with Katie Woo, unlocked and free to read: *Before landing Nick Martinez, White Sox eyed a bigger target *San Diego, where pitchers go to get rich *Mahle’s strong impression on Braves *Cardinals plan for Canning www.nytimes.com/athletic/781...",
+     "url": "https://bsky.app/profile/ken-rosenthal.bsky.social/post/3n3gaxy6p3k2v",
+     "sourceId": "bsky-ken-rosenthal.bsky.social",
+     "sourceName": "Ken Rosenthal",
+     "sourceKind": "reporter",
+     "author": "Ken Rosenthal",
+     "publishedAt": "2026-11-29T03:17:32.158Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "692cd5ee4dd28493",
      "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
@@ -20814,9 +21078,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a228abd937264588",
@@ -20828,9 +21092,9 @@
      "author": "Mike Petriello",
      "publishedAt": "2026-11-28T22:10:44.626Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7542c73c2e3bd94a",
@@ -20842,9 +21106,9 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-28T21:53:43.995Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "de575b5f2f723b08",
@@ -22710,9 +22974,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0a264f19c6fbead1",
@@ -23646,8 +23910,39 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "275857895be21b4b",
      "title": "Free agent urgency increases with lockout looming",
@@ -23911,11 +24206,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:56:49.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "93e64033ac0ff1c2",
@@ -24198,8 +24493,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "ab128f44665346ae",
+     "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+     "url": "https://sports.yahoo.com/mlb/articles/cincinnati-run-back-strategy-peaks-012115075.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T01:21:15.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f64eff18dc4c8fb8",
      "title": "Mariners News: Carlos Santana, Teruaki Sato, and Kaima Taira",
@@ -28373,11 +28683,11 @@
      "author": "Tim Stebbins",
      "publishedAt": "2026-11-28T23:30:21.594Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CLE"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "99f52db7e2733ca6",
@@ -29353,11 +29663,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -31608,8 +31918,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "65938e172492932e",
      "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
@@ -31620,11 +31945,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "692cd5ee4dd28493",
@@ -31636,9 +31961,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4c4877f09c54e83c",
@@ -31649,11 +31974,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -31664,12 +31989,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a228abd937264588",
@@ -31681,9 +32006,9 @@
      "author": "Mike Petriello",
      "publishedAt": "2026-11-28T22:10:44.626Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "aef748b7271efac7",
@@ -31695,11 +32020,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "20d3a2bd2aea717c",
@@ -34038,11 +34363,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "70059b9add608d77",
@@ -34779,8 +35104,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-24T18:11:50.744Z",
    "firstSeenAt": "2026-11-06T21:02:19.929Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "9cdf4c5c64ba7da6",
+     "title": "Alex Vesia’s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-wife-posts-cute-022927407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T02:29:27.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYM",
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9f19849d80d430d5",
      "title": "Foster Griffin coming back to Guardians after reaching 3-year, $48 million deal",
@@ -35355,8 +35696,23 @@
    "status": "Interest",
    "statusAt": "2026-11-15T17:39:41.045Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a2b023ea0b0871f7",
      "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
@@ -35366,9 +35722,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "c002cbc5c6a41ff5",
@@ -35557,8 +35913,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-28T20:30:05.004Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "eeb2c6a855f1b2ff",
      "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
@@ -35672,8 +36043,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-09T19:44:35.174Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "621d4c8539e83bdb",
      "title": "Phillies news: Teruaki Sato, Corey Seager, Freddy Peralta",
@@ -38238,9 +38624,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "55d81c5ccf614188",
@@ -38598,11 +38984,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "35527dfa4f5c0eb5",
@@ -38613,11 +38999,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "bec8c915713f4337",
@@ -38905,11 +39291,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3daad6cef5c77aec",
@@ -38978,12 +39364,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -38994,11 +39380,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -39010,11 +39396,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3263ff665535025b",
@@ -39890,8 +40276,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-07T18:16:15.660Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8a80143f70624448",
      "title": "Saturday Rockpile: The Rockies have a free agency problem",
@@ -41578,9 +41979,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T16:43:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0a264f19c6fbead1",
@@ -44334,11 +44735,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "52bcd7331aa23465",
@@ -45706,11 +46107,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -45721,11 +46122,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8dc40f9564bcce5e",
@@ -45736,11 +46137,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c23f6088324add45",
@@ -45752,11 +46153,11 @@
      "author": "Chelsea Janes",
      "publishedAt": "2026-11-28T22:57:37.787Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "64b90ae5274e27e7",
@@ -45768,11 +46169,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:56:49.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1f69e886681fd04f",
@@ -46030,8 +46431,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ad67a409408198f",
      "title": "Offseason needs for Braves are made clear by 2027 ZiPS projections",
@@ -47286,11 +47702,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "aef748b7271efac7",
@@ -47302,11 +47718,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4e184749502df4eb",
@@ -47470,11 +47886,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -47486,11 +47902,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b46c9e063c14988b",
@@ -48350,8 +48766,39 @@
    "status": "Linked",
    "statusAt": "2026-11-11T09:27:02.687Z",
    "firstSeenAt": "2026-11-11T09:27:02.687Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "9cdf4c5c64ba7da6",
+     "title": "Alex Vesia’s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-wife-posts-cute-022927407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T02:29:27.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYM",
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0b44c99f3e6f44d3",
      "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
@@ -48361,12 +48808,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -48377,11 +48824,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "35527dfa4f5c0eb5",
@@ -48392,11 +48839,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e238c84e16492eaf",
@@ -49515,11 +49962,11 @@
      "author": "Tim Stebbins",
      "publishedAt": "2026-11-28T23:30:21.594Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CLE"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "9f19849d80d430d5",
@@ -50362,11 +50809,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "76eefa6532d99ba1",
@@ -50927,11 +51374,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:49:08.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -50942,12 +51389,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a33ef2c9ac6f8562",
@@ -52232,8 +52679,54 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "4343aaf6421e60f6",
+     "title": "Braves News: Tyler Mahle, Mauricio Dubon return, more",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-news-tyler-mahle-mauricio-050100886.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:01:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "de5aea9396b77cde",
+     "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-news-target-adrian-morejon-050000381.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "9cdf4c5c64ba7da6",
+     "title": "Alex Vesia’s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-wife-posts-cute-022927407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T02:29:27.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYM",
+      "LAD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "0b44c99f3e6f44d3",
      "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
@@ -52243,12 +52736,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "46c4437a7ed04f6d",
@@ -52259,11 +52752,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -52274,11 +52767,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -52289,11 +52782,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "35527dfa4f5c0eb5",
@@ -52304,11 +52797,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "64b90ae5274e27e7",
@@ -52320,11 +52813,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:56:49.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3ff28dc32e3c02af",
@@ -52335,11 +52828,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:53:38.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "8c18b13565015a56",
@@ -52350,11 +52843,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "840f337c7fccb159",
@@ -52365,11 +52858,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:27:58.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "bbf07b275dd8dd74",
@@ -52381,11 +52874,11 @@
      "author": "Fabian Ardaya",
      "publishedAt": "2026-11-28T22:26:38.730Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "510c93758861b79e",
@@ -52397,11 +52890,11 @@
      "author": "Chelsea Janes",
      "publishedAt": "2026-11-28T22:26:14.743Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -52413,11 +52906,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -52428,12 +52921,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e238c84e16492eaf",
@@ -52676,12 +53169,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a33ef2c9ac6f8562",
@@ -53110,11 +53603,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8c18b13565015a56",
@@ -53125,11 +53618,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "840f337c7fccb159",
@@ -53140,11 +53633,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:27:58.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -53156,11 +53649,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f7e334eea5f1f0f0",
@@ -53266,11 +53759,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -53282,11 +53775,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "dca02c6396aff2b3",
@@ -53585,11 +54078,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -53600,11 +54093,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8c18b13565015a56",
@@ -53615,11 +54108,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -53631,11 +54124,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5c3444281f6a4817",
@@ -54231,7 +54724,7 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-12T12:34:47.764Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
     {
      "id": "b0065a1aa7f189d1",
@@ -54242,11 +54735,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "35527dfa4f5c0eb5",
@@ -54257,8 +54750,24 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
+     ]
+    },
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
      ],
      "role": "mention",
      "status": null
@@ -55159,12 +55668,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a33ef2c9ac6f8562",
@@ -55593,11 +56102,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9ad67a409408198f",
@@ -55926,11 +56435,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8d99452e8f4ed8d2",
@@ -56379,11 +56888,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "aef748b7271efac7",
@@ -56395,11 +56904,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "69e5a0d78f0f953a",
@@ -58566,12 +59075,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f235eeecaa31dadd",
@@ -58825,12 +59334,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "2945eb19910f1698",
@@ -60283,11 +60792,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4c6d04be705122d0",
@@ -61669,11 +62178,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:02:12.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0a9a5f24cd85712b",
@@ -62335,9 +62844,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4c4877f09c54e83c",
@@ -62348,11 +62857,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "47c790cbe5be464f",
@@ -67027,8 +67536,22 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-19T16:50:31.434Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "9c233b36581726b5",
+     "title": "Latest notes with Katie Woo, unlocked and free to read: *Before landing Nick Martinez, White Sox eyed a bigger target *San Diego, where pitchers go to get rich *Mahle’s strong impression on Braves *Cardinals plan for Canning www.nytimes.com/athletic/781...",
+     "url": "https://bsky.app/profile/ken-rosenthal.bsky.social/post/3n3gaxy6p3k2v",
+     "sourceId": "bsky-ken-rosenthal.bsky.social",
+     "sourceName": "Ken Rosenthal",
+     "sourceKind": "reporter",
+     "author": "Ken Rosenthal",
+     "publishedAt": "2026-11-29T03:17:32.158Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0c15e2e3788d895b",
      "title": "Jeff Passan reporting the Cardinals have signed Griffin Canning to a one-year deal. Canning turns 31 in May. Made 30 appearances (11 starts) for the Padres last season and put up 87 strikeouts and 41 walks in 88.2 IP. Gives up a ton of homers, which Busch should help nullify.",
@@ -67039,11 +67562,11 @@
      "author": "Jeff Jones",
      "publishedAt": "2026-11-28T20:54:54.344Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "STL"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "cc7342446e7547a1",
@@ -67595,11 +68118,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T21:14:32.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c7dcea83dde25f25",
@@ -68076,11 +68599,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:02:12.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CWS"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0a9a5f24cd85712b",
@@ -68364,8 +68887,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T01:48:16.080Z",
    "firstSeenAt": "2026-11-20T20:45:38.370Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0b44c99f3e6f44d3",
      "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
@@ -68375,12 +68913,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -68391,11 +68929,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e238c84e16492eaf",
@@ -69032,8 +69570,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-20T20:45:38.370Z",
    "firstSeenAt": "2026-11-20T20:45:38.370Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0f0ab7e1827b3977",
      "title": "Former Rookie of the Year Luis Gil and 2023 All-Star Josiah Gray among 44 non-tender free agents",
@@ -69121,8 +69674,23 @@
    "status": "Linked",
    "statusAt": "2026-11-20T20:45:38.370Z",
    "firstSeenAt": "2026-11-20T20:45:38.370Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c013e8cdd1a47f53",
      "title": "Twins deal once-prized prospect Royce Lewis to Dodgers for pitcher Bobby Miller and minor leaguer",
@@ -69997,11 +70565,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c5fbd1b28e85564c",
@@ -70643,8 +71211,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c013e8cdd1a47f53",
      "title": "Twins deal once-prized prospect Royce Lewis to Dodgers for pitcher Bobby Miller and minor leaguer",
@@ -73439,8 +74022,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-22T22:06:47.104Z",
-   "lastActivityAt": "2026-11-22T22:06:47.104Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
    "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d56fdb1fbbde96b3",
      "title": "Yankees Social Media Spotlight: Last week before the lockout",
@@ -73961,12 +74560,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:13:26.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY",
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a33ef2c9ac6f8562",
@@ -74172,11 +74771,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:43.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e870e565e133966e",
@@ -74187,11 +74786,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:11:02.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8c18b13565015a56",
@@ -74202,11 +74801,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:41:15.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e8e366eab4b5fc4f",
@@ -78414,11 +79013,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "692cd5ee4dd28493",
@@ -78430,9 +79029,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4c4877f09c54e83c",
@@ -78443,11 +79042,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:40:19.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a228abd937264588",
@@ -78459,9 +79058,9 @@
      "author": "Mike Petriello",
      "publishedAt": "2026-11-28T22:10:44.626Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -78486,11 +79085,11 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-11-29T00:25:29.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "692cd5ee4dd28493",
@@ -78502,9 +79101,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -78528,12 +79127,12 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:34:53.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD",
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -78544,11 +79143,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:04:24.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "840f337c7fccb159",
@@ -78559,11 +79158,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T22:27:58.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b2dce15d9c846421",
@@ -78575,11 +79174,11 @@
      "author": "Teddy Ricketson",
      "publishedAt": "2026-11-28T22:24:48.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78603,11 +79202,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78631,11 +79230,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78659,11 +79258,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78687,11 +79286,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:30:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78715,11 +79314,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T23:00:00.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78744,11 +79343,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78773,11 +79372,11 @@
      "author": "Sean Leahy,Teddy Ricketson",
      "publishedAt": "2026-11-28T21:53:06.000Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -78802,9 +79401,239 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-28T22:42:21.838Z",
      "firstSeenAt": "2026-11-29T01:33:59.414Z",
-     "teams": [],
+     "role": "mention",
+     "status": null,
+     "teams": []
+    }
+   ]
+  },
+  "player-805805": {
+   "id": "player-805805",
+   "type": "player",
+   "subject": "Walker Jenkins",
+   "mlbamId": 805805,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
      "role": "mention",
      "status": null
+    }
+   ]
+  },
+  "player-691181": {
+   "id": "player-691181",
+   "type": "player",
+   "subject": "Emmanuel Rodriguez",
+   "mlbamId": 691181,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-500871": {
+   "id": "player-500871",
+   "type": "player",
+   "subject": "Eduardo Escobar",
+   "mlbamId": 500871,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "8d50d297f16166f5",
+     "title": "Twins, Edmundo Sosa Agree to Contract",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-edmundo-sosa-agree-contract-045414623.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T04:54:14.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-593423": {
+   "id": "player-593423",
+   "type": "player",
+   "subject": "Frankie Montas",
+   "mlbamId": 593423,
+   "teams": [
+    "CIN"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T09:21:10.547Z",
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "ab128f44665346ae",
+     "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+     "url": "https://sports.yahoo.com/mlb/articles/cincinnati-run-back-strategy-peaks-012115075.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T01:21:15.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    }
+   ]
+  },
+  "player-596001": {
+   "id": "player-596001",
+   "type": "player",
+   "subject": "Jakob Junis",
+   "mlbamId": 596001,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "ab128f44665346ae",
+     "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+     "url": "https://sports.yahoo.com/mlb/articles/cincinnati-run-back-strategy-peaks-012115075.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T01:21:15.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-686894": {
+   "id": "player-686894",
+   "type": "player",
+   "subject": "Joey Wiemer",
+   "mlbamId": 686894,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "ab128f44665346ae",
+     "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
+     "url": "https://sports.yahoo.com/mlb/articles/cincinnati-run-back-strategy-peaks-012115075.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T01:21:15.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-516416": {
+   "id": "player-516416",
+   "type": "player",
+   "subject": "Jean Segura",
+   "mlbamId": 516416,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "6da7a285cdf4b94f",
+     "title": "Phillies' fan favorite Edmundo Sosa heads to Twins on two-year deal: Report",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-fan-favorite-edmundo-sosa-000004988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "PHI",
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-665750": {
+   "id": "player-665750",
+   "type": "player",
+   "subject": "Leody Taveras",
+   "mlbamId": 665750,
+   "teams": [
+    "NYM"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T09:21:10.547Z",
+   "firstSeenAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "items": [
+    {
+     "id": "52a7b422ad929fb9",
+     "title": "Leody Taveras and the Mets have agreed to a minor league deal, according to a person familiar with the deal. Conforming earlier report from @mikedeportes",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n3g4bdkhws2u",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-11-29T01:53:17.357Z",
+     "firstSeenAt": "2026-11-29T09:21:10.547Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
     }
    ]
   }
@@ -78814,414 +79643,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"0d0a0771740a7218779ec713f8673790\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"a95f829cea488784e283bbafbdd86ca1\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"7115356cc11598fb885de8cf2ab8df3f\""
+   "etag": "W/\"3ccc0edfbe15182a364c67512fe1e2ba\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"7289a2dad31c6dcf574a608c576e66fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"da583f4212bbcd2f1d5b66a37784ab5d\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"669defc1c32f18af703b35fb3d0437d9\""
+   "etag": "W/\"88d298856b62ea3471427c85328e4483\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"dab3c82dcd86c889fcf7a1580c5158ff\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"47694737c4b15250070aacbb589855b5\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"779057536d0f5efbe25834f0f187fbcd\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"a04eacf9396b5a66290a4be1ae5add18\""
+   "etag": "W/\"7406df6e675137846b4c985ddd6786a3\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"ce791645a79b0b28eb5b61ead5796d35\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"107b4f4df69401706216c144d1694857\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"69c6880bf19e6833d6df5823e8eba878\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"46edd48e372ef2322ed38f48bf9d2e19\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"5bfd452ec5a061fab0f4ade44e3491e4\""
+   "etag": "W/\"d427314d3ef52167c8d57a21a983083f\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"1ad57a3d978dbe9cdb92c9e63a24a2f4\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"ff59eb703b95eb0662c61190547440ce\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"61b02ef9a872e42dbdc991c25db64f4d\""
+   "etag": "W/\"e606895261e218b8bc8a4936f9a016ec\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"4a7a436ac4dcfad3248599fdeda321c2\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"47db9a6acb892db36880ff4495d78dbf\""
+   "etag": "W/\"ab3b8627ccb5ca9d0908a465eac4f313\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"5b515ef9dc4cc6044bf315e5d092102e\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"0281dc135a6eced6372547844a008836\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"92c7d5fe1270efc7875ad6839403b908\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"7801a1fc7de6d2ea70564ddb4785e8a4\""
+   "etag": "W/\"eee97c31a7ab4ea234ee25758b4bcc70\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "etag": "W/\"c5e7748de87767fb082972c9d6f256ff\""
+   "etag": "W/\"4b75db16810c4b03739b78bb4b94cff4\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"8f16ed4aed28adba028269f4e44a4787\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"fa718f9618e08b67dcc1f25cedec886c\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
    "etag": "W/\"4a613100c4f089937aeb745b85e4ab8b\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null,
-   "lastModified": "Sun, 29 Nov 2026 01:34:00 GMT"
+   "lastModified": "Sun, 29 Nov 2026 09:21:12 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastSuccessAt": "2026-11-29T09:21:10.547Z",
    "lastError": null
   }
  }
