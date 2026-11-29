@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T20:30:05.004Z",
+ "updatedAt": "2026-11-29T01:33:59.414Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -255,9 +255,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "878a3c4aaebb2a72",
@@ -268,9 +268,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "087f5f963dfb8877",
@@ -281,9 +281,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T12:15:29.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f61b91592d73036e",
@@ -1205,11 +1205,26 @@
    "teams": [
     "ATL"
    ],
-   "status": null,
-   "statusAt": null,
+   "status": "Linked",
+   "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": "Linked"
+    },
     {
      "id": "64df08ac56513e45",
      "title": "Braves sign Mauricio Dubón to three-year, $30 million contract",
@@ -1220,11 +1235,11 @@
      "author": "Demetrius Bell",
      "publishedAt": "2026-11-28T19:45:57.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "3063cf7493f0b814",
@@ -1298,8 +1313,23 @@
    "status": "Interest",
    "statusAt": "2026-11-09T19:44:35.174Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b9eaa8ed51fcd77e",
      "title": "Detroit Tigers News: Kevin McGonigle, Troy Melton, Ha-Seong Kim, Tarik Skubal, free agency, CBA negotiations",
@@ -1783,8 +1813,21 @@
    "status": "Linked",
    "statusAt": "2026-11-12T12:34:47.764Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -3166,11 +3209,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "94adb2afab449928",
@@ -4274,13 +4317,227 @@
    "teams": [
     "BAL",
     "SD",
-    "NYY"
+    "NYY",
+    "TOR"
    ],
    "status": "Linked",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "280ee3a1433b0c76",
+     "title": "nypost.com/2026/11/28/sports/yankees-financial-brakes-with-adrian-morejon-could-haunt-them/ The Yankees not only did not sign their No. 1 free agent target, they lost him in the division to a Blue Jays team that has now one what they have not yet: built a lockdown end game duo",
+     "url": "https://bsky.app/profile/joelsherman.bsky.social/post/3n3fyw6gzos22",
+     "sourceId": "bsky-joelsherman.bsky.social",
+     "sourceName": "Joel Sherman",
+     "sourceKind": "reporter",
+     "author": "Joel Sherman",
+     "publishedAt": "2026-11-29T00:53:21.679Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "521ce3cd1a0298a5",
+     "title": "Adrian Morejon agrees to a $115M, 5-year deal with Blue Jays, AP source says, record for reliever",
+     "url": "https://sports.yahoo.com/mlb/articles/adrian-morejon-agrees-115m-5-234908832.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:49:08.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "a144ca3e5f08508b",
+     "title": "#BlueJays beat out Yankees, land Adrian Morejon on 5-year, $115 million deal Story: www.mlb.com/bluejays/new...",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3fusvstfk24",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T23:39:56.998Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "a228abd937264588",
+     "title": "Adrian Morejón in the pen with Tyler Rogers and Louis Varland is both A) an absolutely dynamic late-inning trio and B) one of the funniest three-headed combos you'll ever see - flame-throwing LHP at 99 - upside down RHP throwing 84 - RHP with a starter's arsenal at 99",
+     "url": "https://bsky.app/profile/mikepetriello.bsky.social/post/3n3fptfffmkzy",
+     "sourceId": "bsky-mikepetriello.bsky.social",
+     "sourceName": "Mike Petriello",
+     "sourceKind": "reporter",
+     "author": "Mike Petriello",
+     "publishedAt": "2026-11-28T22:10:44.626Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "7542c73c2e3bd94a",
+     "title": "Breaking: The #BlueJays have an agreement with LHP Adrián Morejón, the top reliever on the market, sources tell The Athletic. Morejón will join Varland, Rogers, Fluharty, Miles etc. to form a pretty formidable bullpen",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3fouy27ns2l",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-28T21:53:43.995Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "1559f935ef025777",
      "title": "MLB free agents: Five must-have players as holiday shopping spree continues",
@@ -4834,11 +5091,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "087f5f963dfb8877",
@@ -4849,9 +5106,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T12:15:29.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "2ae1d2c4059afb4b",
@@ -6213,8 +6470,24 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "cb0a8d1758ffa4a2",
      "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
@@ -6224,9 +6497,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8b53233e875b79b7",
@@ -6927,11 +7200,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "552e6142eabbf03e",
@@ -8479,13 +8752,92 @@
    "subject": "Nick Martínez",
    "mlbamId": 607259,
    "teams": [
-    "TB"
+    "TB",
+    "CWS",
+    "NYM"
    ],
-   "status": "Unclassified",
-   "statusAt": "2026-11-05T21:49:44.651Z",
+   "status": "Linked",
+   "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0ce4c5e15b4def68",
+     "title": "White Sox reach 2-year, $44 million deal with veteran RHP Nick Martinez, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-reach-2-44-224011076.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:11.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "837ddbec5432ed49",
+     "title": "White Sox add All-Star Nick Martinez on two-year, $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-add-star-nick-220212881.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:02:12.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "b6137a9838257214",
+     "title": "White Sox stay aggressive, sign Nick Martinez to $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-stay-aggressive-sign-211432218.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T21:14:32.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "8cef87998744b872",
+     "title": "Nick Martinez, White Sox agree to 2-year, $44 million deal as Chicago reshapes its rotation",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/nick-martinez-white-sox-agree-to-2-year-44-million-deal-as-chicago-reshapes-its-rotation-211719734.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:02:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "943d86539f95ca71",
+     "title": "Nick Martinez signing with White Sox on $44 million contract as potential Mets option comes off board",
+     "url": "https://sports.yahoo.com/mlb/articles/nick-martinez-signing-white-sox-205601201.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T20:56:01.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS",
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Linked"
+    },
     {
      "id": "22f85f4a290e525f",
      "title": "Elephant Rumblings: Hot Stove On Fire, but A’s Still Sidelined",
@@ -8742,8 +9094,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-16T01:56:40.964Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "92de8782aa5eae21",
      "title": "Braves reportedly interested in bringing back Raisel Iglesias",
@@ -10495,8 +10862,21 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "cb0a8d1758ffa4a2",
      "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
@@ -10506,9 +10886,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1559f935ef025777",
@@ -11066,11 +11446,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "3efeab3f8e983925",
@@ -11855,12 +12235,91 @@
    "type": "player",
    "subject": "Carson Benge",
    "mlbamId": 701807,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "NYM"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "8dc40f9564bcce5e",
+     "title": "Mets, Carson Benge agree to eight-year, $130 million contract extension",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-carson-benge-agree-eight-230448049.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "c23f6088324add45",
+     "title": "Mets and Carson Benge have agreed to an eight-year extension, as @JonHeyman reported. Soto, Ewing, and Benge are all locked up long-term. What an insane week for the Mets.",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n3fshaac522a",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-11-28T22:57:37.787Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "64b90ae5274e27e7",
+     "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:56:49.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "0ac3d5b547296377",
      "title": "Why Mets brass agreed to give A.J. Ewing $95 million extension after just 120 games",
@@ -13782,8 +14241,160 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "64b90ae5274e27e7",
+     "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:56:49.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "3ff28dc32e3c02af",
+     "title": "New York Mets signing Alex Vesia to $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/york-mets-signing-alex-vesia-225338457.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:53:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "943d86539f95ca71",
+     "title": "Nick Martinez signing with White Sox on $44 million contract as potential Mets option comes off board",
+     "url": "https://sports.yahoo.com/mlb/articles/nick-martinez-signing-white-sox-205601201.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T20:56:01.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1f69e886681fd04f",
      "title": "Mets Morning News: A.J. Ewing extension is officially official",
@@ -13793,11 +14404,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0ac3d5b547296377",
@@ -15130,155 +15741,6 @@
      "role": "primary",
      "status": "Unclassified",
      "teams": []
-    },
-    {
-     "id": "c971c7143e64b92b",
-     "title": "Tigers, RHP Troy Melton reportedly agree to 6-year, $46.5 million contract extension",
-     "url": "https://sports.yahoo.com/mlb/breaking-news/article/tigers-rhp-troy-melton-reportedly-agree-to-6-year-465-million-contract-extension-214018286.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "author": "Kari Anderson",
-     "publishedAt": "2026-11-20T21:40:18.000Z",
-     "firstSeenAt": "2026-11-21T01:48:16.080Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "DET"
-     ]
-    },
-    {
-     "id": "014b7e35a41b53ae",
-     "title": "The eight-step plan to get the Mets back in contention. Free to read:",
-     "url": "https://bsky.app/profile/timbritton.bsky.social/post/3n2qsm533gk2e",
-     "sourceId": "bsky-timbritton.bsky.social",
-     "sourceName": "Tim Britton",
-     "sourceKind": "reporter",
-     "author": "Tim Britton",
-     "publishedAt": "2026-11-20T14:34:27.738Z",
-     "firstSeenAt": "2026-11-20T20:45:38.370Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "NYM"
-     ]
-    },
-    {
-     "id": "da38f09c12883570",
-     "title": "MLB, MLBPA both vow ‘no compromise’ on salary cap/floor",
-     "url": "https://sports.yahoo.com/articles/mlb-mlbpa-both-vow-no-143000031.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-20T14:30:00.000Z",
-     "firstSeenAt": "2026-11-20T20:45:38.370Z",
-     "role": "mention",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "2f89533d728a2cd9",
-     "title": "Dodgers notes: Tarik Skubal, Kiké Hernández, Hyeseong Kim",
-     "url": "https://www.truebluela.com/los-angeles-dodgers-news-notes/128095/dodgers-tarik-skubal-enrique-hernandez-hyeseong-kim",
-     "sourceId": "sbn-lad",
-     "sourceName": "True Blue LA",
-     "sourceKind": "fansite",
-     "author": "Jacob Macofsky",
-     "publishedAt": "2026-11-20T13:10:00.000Z",
-     "firstSeenAt": "2026-11-20T20:45:38.370Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "LAD"
-     ]
-    },
-    {
-     "id": "05ceb242609e29fb",
-     "title": "Tarik Skubal rumors live: Dodgers pursuit, latest LA free agency news",
-     "url": "https://sports.yahoo.com/articles/dodgers-rumors-live-tarik-skubal-190415244.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-19T19:04:15.000Z",
-     "firstSeenAt": "2026-11-19T23:18:19.580Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "LAD"
-     ]
-    },
-    {
-     "id": "ea5d1e92c61a885a",
-     "title": "Tarik Skubal comes first, but Freddy Peralta is the #BlueJays' type on the second tier of the pitching market. A look at the potential fit: www.mlb.com/bluejays/new...",
-     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n2o6f75lls2t",
-     "sourceId": "bsky-keeganmatheson.bsky.social",
-     "sourceName": "Keegan Matheson",
-     "sourceKind": "reporter",
-     "author": "Keegan Matheson",
-     "publishedAt": "2026-11-19T13:27:20.723Z",
-     "firstSeenAt": "2026-11-19T16:50:31.434Z",
-     "role": "primary",
-     "status": "Unclassified",
-     "teams": []
-    },
-    {
-     "id": "7aed677e336747d3",
-     "title": "Mets have interest in Kaima Taira",
-     "url": "https://sports.yahoo.com/articles/mets-interest-kaima-taira-004843334.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-19T00:48:43.000Z",
-     "firstSeenAt": "2026-11-19T07:44:59.010Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "NYM"
-     ]
-    },
-    {
-     "id": "8857d7a395ec916d",
-     "title": "Two surprising qualifying offers accepted, White Sox sign Dustin May & a big question for every NL team",
-     "url": "https://sports.yahoo.com/mlb/article/two-surprising-qualifying-offers-accepted-white-sox-sign-dustin-may--a-big-question-for-every-nl-team-211906531.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "author": "Yahoo Sports Staff,Jordan Shusterman,Jake Mintz",
-     "publishedAt": "2026-11-18T21:19:06.000Z",
-     "firstSeenAt": "2026-11-19T00:26:34.472Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "CWS"
-     ]
-    },
-    {
-     "id": "c810281730e8ba05",
-     "title": "Skubal slipping away: Dodgers face 4 big questions as MLB lockout looms",
-     "url": "https://sports.yahoo.com/articles/skubal-slipping-away-dodgers-face-183810416.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-18T18:38:10.000Z",
-     "firstSeenAt": "2026-11-19T00:26:34.472Z",
-     "role": "mention",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "0f5ae345c9350808",
-     "title": "MLB hot stove LIVE: Latest Tarik Skubal rumors, Mariners trade for All-Star",
-     "url": "https://sports.yahoo.com/articles/mlb-hot-stove-live-latest-153214201.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-18T15:32:14.000Z",
-     "firstSeenAt": "2026-11-18T18:15:01.035Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "SEA"
-     ]
     }
    ]
   },
@@ -16668,11 +17130,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": "Interest",
      "teams": [
       "KC"
-     ],
-     "role": "primary",
-     "status": "Interest"
+     ]
     },
     {
      "id": "0a264f19c6fbead1",
@@ -17421,8 +17883,21 @@
    "status": "Interest",
    "statusAt": "2026-11-26T12:33:06.010Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ce791f304997a1b",
      "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
@@ -17432,11 +17907,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "047435f0f5c339b7",
@@ -17447,11 +17922,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0a264f19c6fbead1",
@@ -18186,8 +18661,54 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "837ddbec5432ed49",
+     "title": "White Sox add All-Star Nick Martinez on two-year, $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-add-star-nick-220212881.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:02:12.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b6137a9838257214",
+     "title": "White Sox stay aggressive, sign Nick Martinez to $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-stay-aggressive-sign-211432218.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T21:14:32.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8cef87998744b872",
+     "title": "Nick Martinez, White Sox agree to 2-year, $44 million deal as Chicago reshapes its rotation",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/nick-martinez-white-sox-agree-to-2-year-44-million-deal-as-chicago-reshapes-its-rotation-211719734.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:02:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "5b10dc2cfd516543",
      "title": "2027 St. Louis Cardinals Need Roster Additions with the Subtractions",
@@ -19146,8 +19667,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "9ac54efda68d6857",
      "title": "New column: Scherzer? Strasburg? I ranked the best and worst free-agent starting-pitcher mega-contracts ever. Unlocked and free for all to read. www.nytimes.com/athletic/781...",
@@ -19251,8 +19785,54 @@
    "status": "Talks",
    "statusAt": "2026-11-27T21:58:43.231Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "521ce3cd1a0298a5",
+     "title": "Adrian Morejon agrees to a $115M, 5-year deal with Blue Jays, AP source says, record for reliever",
+     "url": "https://sports.yahoo.com/mlb/articles/adrian-morejon-agrees-115m-5-234908832.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:49:08.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ce791f304997a1b",
      "title": "Mariners News: Jazz Chisholm, Jr., Kona Takahashi, and Hiromi Itoh",
@@ -19262,11 +19842,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -19277,9 +19857,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "047435f0f5c339b7",
@@ -19290,11 +19870,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1f69e886681fd04f",
@@ -19305,11 +19885,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "92a911853fed78cc",
@@ -19320,11 +19900,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "087f5f963dfb8877",
@@ -19335,9 +19915,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T12:15:29.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "bdaefe087ce13b10",
@@ -19713,8 +20293,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6f111f01524767ac",
      "title": "Reaction roundup: Mets sign ace Tarik Skubal to historic contract",
@@ -20207,8 +20802,50 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T02:28:21.850Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "a228abd937264588",
+     "title": "Adrian Morejón in the pen with Tyler Rogers and Louis Varland is both A) an absolutely dynamic late-inning trio and B) one of the funniest three-headed combos you'll ever see - flame-throwing LHP at 99 - upside down RHP throwing 84 - RHP with a starter's arsenal at 99",
+     "url": "https://bsky.app/profile/mikepetriello.bsky.social/post/3n3fptfffmkzy",
+     "sourceId": "bsky-mikepetriello.bsky.social",
+     "sourceName": "Mike Petriello",
+     "sourceKind": "reporter",
+     "author": "Mike Petriello",
+     "publishedAt": "2026-11-28T22:10:44.626Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "7542c73c2e3bd94a",
+     "title": "Breaking: The #BlueJays have an agreement with LHP Adrián Morejón, the top reliever on the market, sources tell The Athletic. Morejón will join Varland, Rogers, Fluharty, Miles etc. to form a pretty formidable bullpen",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3fouy27ns2l",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-28T21:53:43.995Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "de575b5f2f723b08",
      "title": "For William Contreras, Jackson Chourio and Antonio Senzatela, there was a second championship parade this week. www.mlb.com/world-baseba...",
@@ -20715,11 +21352,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -20730,9 +21367,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "047435f0f5c339b7",
@@ -20743,11 +21380,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1f69e886681fd04f",
@@ -20758,11 +21395,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "92a911853fed78cc",
@@ -20773,11 +21410,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "087f5f963dfb8877",
@@ -20788,9 +21425,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T12:15:29.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0a264f19c6fbead1",
@@ -22062,8 +22699,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -23249,8 +23899,24 @@
    "status": "Interest",
    "statusAt": "2026-11-11T23:32:23.064Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "64b90ae5274e27e7",
+     "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:56:49.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "93e64033ac0ff1c2",
      "title": "In a just world the Cincinnati Reds would sign Jazz Chisholm, Jr. this winter",
@@ -27309,11 +27975,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "5f77e4f023af78b4",
@@ -27695,8 +28361,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-06T21:02:19.929Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-14T15:43:44.040Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "f713323563c4c5e6",
+     "title": "The Guardians have made Foster Griffin’s three-year deal official. José Tena DFA’d to make space on the 40-man roster.",
+     "url": "https://bsky.app/profile/timstebbins.bsky.social/post/3n3fubr2uhc2i",
+     "sourceId": "bsky-timstebbins.bsky.social",
+     "sourceName": "Tim Stebbins",
+     "sourceKind": "reporter",
+     "author": "Tim Stebbins",
+     "publishedAt": "2026-11-28T23:30:21.594Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CLE"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "99f52db7e2733ca6",
      "title": "Mariners trade winds: what if Dylan Crews the ship?",
@@ -27871,11 +28553,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "165763fc89dbc5c7",
@@ -28659,8 +29341,24 @@
    "status": "Interest",
    "statusAt": "2026-11-11T02:13:00.180Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "cb0a8d1758ffa4a2",
      "title": "Orioles news: MLB’s flurry of moves continues ahead of likely lockout",
@@ -28670,9 +29368,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0a264f19c6fbead1",
@@ -30910,8 +31608,99 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-11-12T20:23:24.566Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "a228abd937264588",
+     "title": "Adrian Morejón in the pen with Tyler Rogers and Louis Varland is both A) an absolutely dynamic late-inning trio and B) one of the funniest three-headed combos you'll ever see - flame-throwing LHP at 99 - upside down RHP throwing 84 - RHP with a starter's arsenal at 99",
+     "url": "https://bsky.app/profile/mikepetriello.bsky.social/post/3n3fptfffmkzy",
+     "sourceId": "bsky-mikepetriello.bsky.social",
+     "sourceName": "Mike Petriello",
+     "sourceKind": "reporter",
+     "author": "Mike Petriello",
+     "publishedAt": "2026-11-28T22:10:44.626Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "20d3a2bd2aea717c",
      "title": "Mariners News: Cam Schlittler, Jacob Misiorowski, and Brad Ausmus",
@@ -32200,11 +32989,11 @@
      "author": "Rich Dubroff",
      "publishedAt": "2026-11-28T19:18:53.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "BAL"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -32215,9 +33004,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7c778c21b60f73cc",
@@ -33237,8 +34026,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T21:02:19.929Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "70059b9add608d77",
      "title": "Jazz Chisholm Jr., Blue Jays reportedly agree to 1-year, $20 million deal in free agency",
@@ -34550,8 +35355,21 @@
    "status": "Interest",
    "statusAt": "2026-11-15T17:39:41.045Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c002cbc5c6a41ff5",
      "title": "RHP Bryan Abreu may be the best value in the reliever market",
@@ -34750,11 +35568,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -34765,11 +35583,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "a5e439ceb9059521",
@@ -36056,11 +36874,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f614a43e13901577",
@@ -37284,11 +38102,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "22f85f4a290e525f",
@@ -37394,7 +38212,7 @@
    "status": "Linked",
    "statusAt": "2026-11-19T16:50:31.434Z",
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
     {
      "id": "eec60b12edf3dbab",
@@ -37405,9 +38223,22 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
+     ]
+    },
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
      "role": "mention",
      "status": null
     },
@@ -37756,8 +38587,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "bec8c915713f4337",
      "title": "Kris Bubic returns to the AL Central, signing with the Guardians",
@@ -38033,8 +38894,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3daad6cef5c77aec",
      "title": "Dodgers notes: Edgardo Henriquez, Tarik Skubal, Alex Vesia",
@@ -38091,8 +38967,55 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-07T18:16:15.660Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3263ff665535025b",
      "title": "Dodgers 40-man roster for 2026-27 offseason",
@@ -38576,11 +39499,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3427c47172c1645e",
@@ -40644,8 +41567,21 @@
    "status": "Interest",
    "statusAt": "2026-11-13T16:11:10.798Z",
    "firstSeenAt": "2026-11-08T14:17:24.999Z",
-   "lastActivityAt": "2026-11-28T12:29:05.208Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "a2b023ea0b0871f7",
+     "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
+     "url": "https://sports.yahoo.com/mlb/articles/top-79-mlb-free-agents-164338403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T16:43:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a264f19c6fbead1",
      "title": "Report: Cubs agree to contract with Japanese pitcher Hiromi Itoh",
@@ -42359,11 +43295,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -42374,11 +43310,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9ad67a409408198f",
@@ -43387,8 +44323,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T02:25:25.124Z",
-   "lastActivityAt": "2026-11-10T02:25:25.124Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "52bcd7331aa23465",
      "title": "Tarik Skubal might not be Dodgers’ only star target this offseason",
@@ -43940,11 +44891,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "030033c0151aacb4",
@@ -44744,8 +45695,85 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T21:50:50.554Z",
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8dc40f9564bcce5e",
+     "title": "Mets, Carson Benge agree to eight-year, $130 million contract extension",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-carson-benge-agree-eight-230448049.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "c23f6088324add45",
+     "title": "Mets and Carson Benge have agreed to an eight-year extension, as @JonHeyman reported. Soto, Ewing, and Benge are all locked up long-term. What an insane week for the Mets.",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n3fshaac522a",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-11-28T22:57:37.787Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "64b90ae5274e27e7",
+     "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:56:49.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1f69e886681fd04f",
      "title": "Mets Morning News: A.J. Ewing extension is officially official",
@@ -44755,11 +45783,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "0ac3d5b547296377",
@@ -45784,11 +46812,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -45799,11 +46827,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9ad67a409408198f",
@@ -46247,8 +47275,39 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T22:35:18.324Z",
-   "lastActivityAt": "2026-11-10T22:35:18.324Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "4e184749502df4eb",
      "title": "Looking for starter-to-reliever conversion candidates for the Mets",
@@ -46400,8 +47459,39 @@
    "status": "Unclassified",
    "statusAt": "2026-11-11T09:27:02.687Z",
    "firstSeenAt": "2026-11-11T02:13:00.180Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b46c9e063c14988b",
      "title": "Tarik Skubal celebrates $450 million Mets contract in first comments since megadeal",
@@ -47260,8 +48350,54 @@
    "status": "Linked",
    "statusAt": "2026-11-11T09:27:02.687Z",
    "firstSeenAt": "2026-11-11T09:27:02.687Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e238c84e16492eaf",
      "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
@@ -48367,8 +49503,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-26T03:08:23.624Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "f713323563c4c5e6",
+     "title": "The Guardians have made Foster Griffin’s three-year deal official. José Tena DFA’d to make space on the 40-man roster.",
+     "url": "https://bsky.app/profile/timstebbins.bsky.social/post/3n3fubr2uhc2i",
+     "sourceId": "bsky-timstebbins.bsky.social",
+     "sourceName": "Tim Stebbins",
+     "sourceKind": "reporter",
+     "author": "Tim Stebbins",
+     "publishedAt": "2026-11-28T23:30:21.594Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CLE"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "9f19849d80d430d5",
      "title": "Foster Griffin coming back to Guardians after reaching 3-year, $48 million deal",
@@ -48499,11 +49651,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "941797b206fa75b4",
@@ -49199,8 +50351,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-22T16:43:36.119Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "76eefa6532d99ba1",
      "title": "Mariners News: Jason Kanzler, Logan Webb, and AJ Ewing",
@@ -49749,8 +50916,39 @@
    "status": "Unclassified",
    "statusAt": "2026-11-17T11:04:41.964Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "521ce3cd1a0298a5",
+     "title": "Adrian Morejon agrees to a $115M, 5-year deal with Blue Jays, AP source says, record for reliever",
+     "url": "https://sports.yahoo.com/mlb/articles/adrian-morejon-agrees-115m-5-234908832.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:49:08.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -51028,13 +52226,215 @@
    "subject": "Alex Vesia",
    "mlbamId": 681911,
    "teams": [
-    "LAD"
+    "LAD",
+    "NYM"
    ],
-   "status": "Unclassified",
-   "statusAt": "2026-11-12T12:34:47.764Z",
+   "status": "Linked",
+   "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "64b90ae5274e27e7",
+     "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:56:49.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "3ff28dc32e3c02af",
+     "title": "New York Mets signing Alex Vesia to $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/york-mets-signing-alex-vesia-225338457.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:53:38.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "840f337c7fccb159",
+     "title": "Mets, Alex Vesia agree to three-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-alex-vesia-agree-three-222758199.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:27:58.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "bbf07b275dd8dd74",
+     "title": "Alex Vesia, who didn't throw a pitch under the lights until he debuted in pro ball, is now heading to the Big Apple. On Vesia and his unicorn fastball, which got him a three-year, $39 million contract with the Mets, with @WillSammon: www.nytimes.com/athletic/773...",
+     "url": "https://bsky.app/profile/fabianardaya.bsky.social/post/3n3fqptcdsk2z",
+     "sourceId": "bsky-fabianardaya.bsky.social",
+     "sourceName": "Fabian Ardaya",
+     "sourceKind": "reporter",
+     "author": "Fabian Ardaya",
+     "publishedAt": "2026-11-28T22:26:38.730Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "510c93758861b79e",
+     "title": "Mets have a three-year deal with Alex Vesia, according to a person familiar with the deal. One of the best leverage lefties available -- maybe the best Stearns could chase, given Mets weren't chasing Morejon because of the QO. @WillSammon first.",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n3fqp4gexc2u",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-11-28T22:26:14.743Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Linked"
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e238c84e16492eaf",
      "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
@@ -51265,8 +52665,24 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -51683,8 +53099,69 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-23T11:17:52.412Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "840f337c7fccb159",
+     "title": "Mets, Alex Vesia agree to three-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-alex-vesia-agree-three-222758199.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:27:58.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f7e334eea5f1f0f0",
      "title": "What's next for the Mets after reportedly signing Tarik Skubal to record-setting contract?",
@@ -51778,8 +53255,39 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-11T23:32:23.064Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "dca02c6396aff2b3",
      "title": "Mets looking at top free-agents for bullpen help",
@@ -52066,8 +53574,69 @@
    "status": "Talks",
    "statusAt": "2026-11-11T23:32:23.064Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-23T11:17:52.412Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "5c3444281f6a4817",
      "title": "Mets land Tarik Skubal: How will Phillies, NL East counter historic deal?",
@@ -52662,8 +54231,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-12T12:34:47.764Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "2dff65b21cfa8570",
      "title": "The Dodgers had neither the roster need nor the financial appetite to acquire Tarik Skubal",
@@ -53549,8 +55148,24 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-12T20:23:24.566Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -53966,8 +55581,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-13T01:15:53.666Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ad67a409408198f",
      "title": "Offseason needs for Braves are made clear by 2027 ZiPS projections",
@@ -54284,8 +55915,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-13T01:15:53.666Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8d99452e8f4ed8d2",
      "title": "Dodgers sign Alex Call, avoid salary arbitration",
@@ -54721,8 +56367,40 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-13T08:04:42.743Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "69e5a0d78f0f953a",
      "title": "Early Free Agency Round-Up",
@@ -56877,8 +58555,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-15T17:39:41.045Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f235eeecaa31dadd",
      "title": "Yankees sign lefty reliever Brent Suter",
@@ -56980,11 +58674,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "047435f0f5c339b7",
@@ -56995,11 +58689,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "7d52740611f60c9f",
@@ -57120,8 +58814,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-15T17:39:41.045Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "2945eb19910f1698",
      "title": "Yankees sign lefty Brent Suter as bullpen rebuild continues",
@@ -58562,8 +60272,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-16T19:30:11.951Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "4c6d04be705122d0",
      "title": "Yankees Potential Free Agent Target: Adrián Morejón",
@@ -59933,8 +61658,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-17T19:47:04.141Z",
-   "lastActivityAt": "2026-11-20T04:04:38.581Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "837ddbec5432ed49",
+     "title": "White Sox add All-Star Nick Martinez on two-year, $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-add-star-nick-220212881.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:02:12.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a9a5f24cd85712b",
      "title": "Making sense of Rockies trade for Davis Martin, Luis Castillo with White Sox",
@@ -60583,8 +62323,37 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-17T19:47:04.141Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "47c790cbe5be464f",
      "title": "Other Rule 5 / protection notes: • Last year, 12/13 players selected were pitchers. For today's deadline, think pitchers. • When the #BlueJays selected Spencer Miles last year, I pulled up his MiLB page and said \"There's no fucking way it's this guy\" ... So, you never know!",
@@ -65252,12 +67021,30 @@
    "type": "player",
    "subject": "Griffin Canning",
    "mlbamId": 656288,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "STL"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-19T16:50:31.434Z",
-   "lastActivityAt": "2026-11-19T16:50:31.434Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0c15e2e3788d895b",
+     "title": "Jeff Passan reporting the Cardinals have signed Griffin Canning to a one-year deal. Canning turns 31 in May. Made 30 appearances (11 starts) for the Padres last season and put up 87 strikeouts and 41 walks in 88.2 IP. Gives up a ton of homers, which Busch should help nullify.",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n3fllrvsu22y",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-11-28T20:54:54.344Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "cc7342446e7547a1",
      "title": "Three White Sox free-agent targets to round out the rotation",
@@ -65797,8 +67584,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-20T04:04:38.581Z",
    "firstSeenAt": "2026-11-20T04:04:38.581Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "b6137a9838257214",
+     "title": "White Sox stay aggressive, sign Nick Martinez to $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-stay-aggressive-sign-211432218.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T21:14:32.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c7dcea83dde25f25",
      "title": "Rockies add pitching depth by agreeing with David Peterson on $32M, 2-year deal, AP source says",
@@ -66263,8 +68065,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-20T04:04:38.581Z",
-   "lastActivityAt": "2026-11-20T04:04:38.581Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "837ddbec5432ed49",
+     "title": "White Sox add All-Star Nick Martinez on two-year, $44 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/white-sox-add-star-nick-220212881.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:02:12.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "CWS"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0a9a5f24cd85712b",
      "title": "Making sense of Rockies trade for Davis Martin, Luis Castillo with White Sox",
@@ -66547,8 +68364,39 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T01:48:16.080Z",
    "firstSeenAt": "2026-11-20T20:45:38.370Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e238c84e16492eaf",
      "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
@@ -68138,8 +69986,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c5fbd1b28e85564c",
      "title": "Cubs non-tender Gabriel Arias and Ethan Roberts",
@@ -69791,11 +71654,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "165763fc89dbc5c7",
@@ -70766,11 +72629,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -70781,11 +72644,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "45acebd810061059",
@@ -70824,11 +72687,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "45acebd810061059",
@@ -72087,8 +73950,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-23T22:46:03.100Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "91311f20fbc74746",
+     "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:13:26.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYY",
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a33ef2c9ac6f8562",
      "title": "Yankees Potential Free Agent Target: Seiya Suzuki",
@@ -72282,8 +74161,53 @@
    "status": "Unclassified",
    "statusAt": "2026-11-23T22:46:03.100Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-11-27T13:13:57.083Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
    "items": [
+    {
+     "id": "46c4437a7ed04f6d",
+     "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:43.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e870e565e133966e",
+     "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:11:02.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "8c18b13565015a56",
+     "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:41:15.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e8e366eab4b5fc4f",
      "title": "Mets Morning News: Senger returns, Wagaman signs with Dodgers",
@@ -75673,11 +77597,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -75688,9 +77612,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "047435f0f5c339b7",
@@ -75701,11 +77625,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1f69e886681fd04f",
@@ -75716,11 +77640,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8067c2ee9dde9722",
@@ -75794,11 +77718,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -75809,9 +77733,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1f69e886681fd04f",
@@ -75822,11 +77746,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8067c2ee9dde9722",
@@ -76061,11 +77985,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T15:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1f69e886681fd04f",
@@ -76076,11 +78000,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:15:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b9ce3e57369c4f01",
@@ -76148,11 +78072,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76176,11 +78100,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76204,11 +78128,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T19:50:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "WSH"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76232,11 +78156,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -76247,11 +78171,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76275,11 +78199,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:18:06.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1812f2e526654c50",
@@ -76290,11 +78214,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76318,11 +78242,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76346,11 +78270,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T17:01:25.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76374,11 +78298,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T14:00:00.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "KC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76402,11 +78326,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76430,11 +78354,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-28T13:07:55.000Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -76461,10 +78385,425 @@
      "author": "Mike Petriello",
      "publishedAt": "2026-11-28T16:36:14.008Z",
      "firstSeenAt": "2026-11-28T20:30:05.004Z",
+     "role": "primary",
+     "status": null,
+     "teams": [
+      "TOR"
+     ]
+    }
+   ]
+  },
+  "player-643511": {
+   "id": "player-643511",
+   "type": "player",
+   "subject": "Tyler Rogers",
+   "mlbamId": 643511,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
      "teams": [
       "TOR"
      ],
-     "role": "primary",
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "4c4877f09c54e83c",
+     "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+     "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:40:19.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "a228abd937264588",
+     "title": "Adrian Morejón in the pen with Tyler Rogers and Louis Varland is both A) an absolutely dynamic late-inning trio and B) one of the funniest three-headed combos you'll ever see - flame-throwing LHP at 99 - upside down RHP throwing 84 - RHP with a starter's arsenal at 99",
+     "url": "https://bsky.app/profile/mikepetriello.bsky.social/post/3n3fptfffmkzy",
+     "sourceId": "bsky-mikepetriello.bsky.social",
+     "sourceName": "Mike Petriello",
+     "sourceKind": "reporter",
+     "author": "Mike Petriello",
+     "publishedAt": "2026-11-28T22:10:44.626Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-680755": {
+   "id": "player-680755",
+   "type": "player",
+   "subject": "Braydon Fisher",
+   "mlbamId": 680755,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "65938e172492932e",
+     "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
+     "url": "https://sports.yahoo.com/mlb/article/blue-jays-reassert-themselves-as-free-agent-heavyweights-with-megadeal-for-adrian-morejon-002529959.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-11-29T00:25:29.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-571670": {
+   "id": "player-571670",
+   "type": "player",
+   "subject": "Dylan Floro",
+   "mlbamId": 571670,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "0b44c99f3e6f44d3",
+     "title": "Former Dodgers reliever Alex Vesia agrees to three-year deal with Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/former-dodgers-reliever-alex-vesia-233453183.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:34:53.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD",
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b0065a1aa7f189d1",
+     "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:04:24.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "840f337c7fccb159",
+     "title": "Mets, Alex Vesia agree to three-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-alex-vesia-agree-three-222758199.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T22:27:58.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "b2dce15d9c846421",
+     "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-28T22:24:48.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-816111": {
+   "id": "player-816111",
+   "type": "player",
+   "subject": "Tate Southisene",
+   "mlbamId": 816111,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-822676": {
+   "id": "player-822676",
+   "type": "player",
+   "subject": "Alex Lodise",
+   "mlbamId": 822676,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-808535": {
+   "id": "player-808535",
+   "type": "player",
+   "subject": "John Gil",
+   "mlbamId": 808535,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-622761": {
+   "id": "player-622761",
+   "type": "player",
+   "subject": "Jorge Mateo",
+   "mlbamId": 622761,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "9b42514185413dd8",
+     "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+     "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:30:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-694361": {
+   "id": "player-694361",
+   "type": "player",
+   "subject": "Will Klein",
+   "mlbamId": 694361,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "35527dfa4f5c0eb5",
+     "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+     "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-702056": {
+   "id": "player-702056",
+   "type": "player",
+   "subject": "Trey Yesavage",
+   "mlbamId": 702056,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-667755": {
+   "id": "player-667755",
+   "type": "player",
+   "subject": "José Soriano",
+   "mlbamId": 667755,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "aef748b7271efac7",
+     "title": "Adrian Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Sean Leahy,Teddy Ricketson",
+     "publishedAt": "2026-11-28T21:53:06.000Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-689254": {
+   "id": "player-689254",
+   "type": "player",
+   "subject": "Mason Fluharty",
+   "mlbamId": 689254,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "items": [
+    {
+     "id": "692cd5ee4dd28493",
+     "title": "The back end of the #BlueJays' bullpen is foolish. Louis Varland Adrián Morejón Tyler Rogers Beyond that, they've got Spencer Miles as a versatile option, then Mason Fluharty and Braydon Fisher as reliable middle relievers. Really, really strong starting point.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3frlwpppk2j",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-28T22:42:21.838Z",
+     "firstSeenAt": "2026-11-29T01:33:59.414Z",
+     "teams": [],
+     "role": "mention",
      "status": null
     }
    ]
@@ -76475,414 +78814,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"0d0a0771740a7218779ec713f8673790\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"a95f829cea488784e283bbafbdd86ca1\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"7115356cc11598fb885de8cf2ab8df3f\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"7289a2dad31c6dcf574a608c576e66fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"7b908b63188b5defa9858d3487b7b13b\""
+   "etag": "W/\"da583f4212bbcd2f1d5b66a37784ab5d\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"669defc1c32f18af703b35fb3d0437d9\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"dab3c82dcd86c889fcf7a1580c5158ff\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"47694737c4b15250070aacbb589855b5\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"779057536d0f5efbe25834f0f187fbcd\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"6cd34c4d59def8e4ea42814e5f42ee5d\""
+   "etag": "W/\"a04eacf9396b5a66290a4be1ae5add18\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"ce791645a79b0b28eb5b61ead5796d35\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"107b4f4df69401706216c144d1694857\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"69c6880bf19e6833d6df5823e8eba878\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"33dbe8b3774256d619d71646dc1eb648\""
+   "etag": "W/\"46edd48e372ef2322ed38f48bf9d2e19\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"056719aa45108920f8d982d725731c7e\""
+   "etag": "W/\"5bfd452ec5a061fab0f4ade44e3491e4\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"50daf5cce3f88f1bf36e7ab8d8c1b784\""
+   "etag": "W/\"1ad57a3d978dbe9cdb92c9e63a24a2f4\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"ff59eb703b95eb0662c61190547440ce\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"61b02ef9a872e42dbdc991c25db64f4d\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"4a7a436ac4dcfad3248599fdeda321c2\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"76d1b174395b2196e81edc945a0a7dae\""
+   "etag": "W/\"47db9a6acb892db36880ff4495d78dbf\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"5b515ef9dc4cc6044bf315e5d092102e\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"0281dc135a6eced6372547844a008836\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"92c7d5fe1270efc7875ad6839403b908\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"7801a1fc7de6d2ea70564ddb4785e8a4\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"c5e7748de87767fb082972c9d6f256ff\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "etag": "W/\"0204ed2f43e1ff10b63961ad2df10125\""
+   "etag": "W/\"8f16ed4aed28adba028269f4e44a4787\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"fa718f9618e08b67dcc1f25cedec886c\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
    "etag": "W/\"4a613100c4f089937aeb745b85e4ab8b\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null,
-   "lastModified": "Sat, 28 Nov 2026 20:30:06 GMT"
+   "lastModified": "Sun, 29 Nov 2026 01:34:00 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": "The operation was aborted due to timeout"
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": "The operation was aborted due to timeout"
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": "The operation was aborted due to timeout"
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-11-28T12:29:05.208Z",
-   "lastError": "The operation was aborted due to timeout"
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
+   "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-11-28T20:30:05.004Z",
+   "lastSuccessAt": "2026-11-29T01:33:59.414Z",
    "lastError": null
   }
  }
