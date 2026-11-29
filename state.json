@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T18:00:13.204Z",
+ "updatedAt": "2026-11-29T23:58:05.846Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,34 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "7111652c8dd8222b",
      "title": "Will the Washington Nationals make a trade before the lockout?",
@@ -255,9 +281,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7e1676244f8a59cf",
@@ -268,9 +294,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9c3602d9ae441453",
@@ -281,9 +307,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ece15d4478efec1c",
@@ -294,9 +320,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "43c32134a5d14ff1",
@@ -307,9 +333,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cb0a8d1758ffa4a2",
@@ -1284,11 +1310,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3c79c6fbab510c14",
@@ -1299,9 +1325,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "282d07f7c99c9ae5",
@@ -1312,11 +1338,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -1327,11 +1353,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4343aaf6421e60f6",
@@ -1962,11 +1988,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "de5aea9396b77cde",
@@ -2308,11 +2334,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "94adb2afab449928",
@@ -2939,12 +2965,89 @@
    "type": "player",
    "subject": "Luis Arráez",
    "mlbamId": 650333,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "NYY"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b2ba4ab87d3588cd",
+     "title": "Yankees ink infielder Luis Arraez to a three-year deal",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-ink-infielder-luis-arraez-222011281.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:20:11.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "24ea11a7c2d407c9",
+     "title": "Luis Arraez signing with Yankees on $45 million contract in huge lineup boost",
+     "url": "https://sports.yahoo.com/mlb/articles/luis-arraez-signing-yankees-45-220313031.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:03:13.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "9a22cd69ef61f58f",
+     "title": "Yankees and Luis Arraez have agreed to a 3-year deal worth $45M, according to a person familiar with the deal. @Feinsand first.",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n3i7gfvprs2h",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-11-29T21:55:08.296Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "de5aea9396b77cde",
      "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
@@ -3078,8 +3181,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T09:21:10.547Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "d08e5de8aaecf55e",
      "title": "Mariners News: Adrian Morejón, Alex Vesia, and Carson Benge",
@@ -3089,11 +3207,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8d50d297f16166f5",
@@ -3488,11 +3606,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "6da7a285cdf4b94f",
@@ -4649,8 +4767,83 @@
    "status": "Linked",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b2ba4ab87d3588cd",
+     "title": "Yankees ink infielder Luis Arraez to a three-year deal",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-ink-infielder-luis-arraez-222011281.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:20:11.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "24ea11a7c2d407c9",
+     "title": "Luis Arraez signing with Yankees on $45 million contract in huge lineup boost",
+     "url": "https://sports.yahoo.com/mlb/articles/luis-arraez-signing-yankees-45-220313031.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:03:13.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "c52a48095a5ff4ba",
+     "title": "The #BlueJays have made the Jazz Chisholm Jr. deal official. Announced as a 1-year, $18.5 mill deal with player and team options for 2028. C Shawn Ross has been DFA'd to make room on the 40-man roster. Jays will have to DFA 1 more before announcing the Morejón. Jazz will meet the media tomorrow",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3hwmadrbk2v",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-29T19:17:20.118Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d08e5de8aaecf55e",
      "title": "Mariners News: Adrian Morejón, Alex Vesia, and Carson Benge",
@@ -4660,11 +4853,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "dc5acd21b4429e1f",
@@ -4675,11 +4868,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -4690,11 +4883,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "ece15d4478efec1c",
@@ -4705,9 +4898,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "43c32134a5d14ff1",
@@ -4718,9 +4911,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4343aaf6421e60f6",
@@ -6402,9 +6595,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cabc6fcac78cc56d",
@@ -7655,11 +7848,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "9ce791f304997a1b",
@@ -9240,11 +9433,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -9255,11 +9448,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9c233b36581726b5",
@@ -9466,12 +9659,42 @@
    "type": "player",
    "subject": "Cedric Mullins",
    "mlbamId": 656775,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "TEX"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-16T19:30:11.951Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "8ebc2e6a8cbdc32e",
+     "title": "Texas Rangers add to free-agent spree with outfielder Cedric Mullins",
+     "url": "https://sports.yahoo.com/mlb/articles/texas-rangers-add-free-agent-182837482.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:28:37.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "505ed2516b72fbf7",
      "title": "Notes on Alex Vesia and an Outfield Idea",
@@ -9608,8 +9831,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "4c4877f09c54e83c",
      "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
@@ -10150,8 +10388,23 @@
    "status": "Linked",
    "statusAt": "2026-11-16T19:30:11.951Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "933f04498559f8e6",
      "title": "Former Arizona pitcher Kevin Ginkel signs with Twins",
@@ -12502,11 +12755,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "e8e366eab4b5fc4f",
@@ -12796,11 +13049,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "282d07f7c99c9ae5",
@@ -12811,11 +13064,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -12826,11 +13079,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4343aaf6421e60f6",
@@ -13306,8 +13559,23 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T11:39:42.065Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e2e0e058b517ebc5",
      "title": "Tarik Skubal beat the MLB lockout. Everyone else has a week to go.",
@@ -14845,8 +15113,21 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "282d07f7c99c9ae5",
      "title": "Mets Morning News: Mets extend Benge, sign Vesia",
@@ -14856,11 +15137,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9cdf4c5c64ba7da6",
@@ -16334,19 +16615,6 @@
      "teams": [
       "NYY"
      ]
-    },
-    {
-     "id": "b4e8edb063e078e1",
-     "title": "MLB free agency: Here's a list of the top players available for 2027 season",
-     "url": "https://sports.yahoo.com/articles/mlb-free-agency-heres-list-174514662.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-21T02:17:00.000Z",
-     "firstSeenAt": "2026-11-21T08:53:04.320Z",
-     "role": "mention",
-     "status": null,
-     "teams": []
     }
    ]
   },
@@ -17736,9 +18004,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "047435f0f5c339b7",
@@ -19725,9 +19993,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1559f935ef025777",
@@ -20432,8 +20700,67 @@
    "status": "Talks",
    "statusAt": "2026-11-27T21:58:43.231Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "c52a48095a5ff4ba",
+     "title": "The #BlueJays have made the Jazz Chisholm Jr. deal official. Announced as a 1-year, $18.5 mill deal with player and team options for 2028. C Shawn Ross has been DFA'd to make room on the 40-man roster. Jays will have to DFA 1 more before announcing the Morejón. Jazz will meet the media tomorrow",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3hwmadrbk2v",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-29T19:17:20.118Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "959af3ecb7172ab8",
+     "title": "#BlueJays officially announce their one-year deal with INF Jazz Chisholm Jr.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3hvsptfu22o",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-29T19:03:03.943Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "65938e172492932e",
      "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
@@ -21449,8 +21776,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "1e34f83719f14c0c",
+     "title": "Congrats to Alex Cora and Angelica Feliciano, who were married this weekend. The guests included Dustin Pedroia, Xander Bogaerts, Alex Bregman, and Christian Vazquez. Also on hand: Pete Fatse, Tim Hudson, Ramon Vazquez, Joe Cronin, and Dillon Lawson.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3ig5getcc2y",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-11-29T23:55:22.997Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "9c233b36581726b5",
      "title": "Latest notes with Katie Woo, unlocked and free to read: *Before landing Nick Martinez, White Sox eyed a bigger target *San Diego, where pitchers go to get rich *Mahle’s strong impression on Braves *Cardinals plan for Canning www.nytimes.com/athletic/781...",
@@ -22013,11 +22354,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:15:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9c3602d9ae441453",
@@ -22028,9 +22369,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9ce791f304997a1b",
@@ -23399,9 +23740,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a2b023ea0b0871f7",
@@ -24524,9 +24865,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "990ae2a657124bb4",
@@ -24944,8 +25285,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "e05ee9e6a356345c",
+     "title": "Frankie Montas agrees to $5 million, 1-year contract with Reds, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/frankie-montas-agrees-5-million-185814152.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:58:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "ab128f44665346ae",
      "title": "Cincinnati’s “run it back” strategy peaks with Reds re-signing Frankie Montas",
@@ -25439,12 +25795,30 @@
    "type": "player",
    "subject": "Zack Kelly",
    "mlbamId": 677161,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "LAD"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-05T21:49:44.651Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "a1f08b3dc58db471",
+     "title": "Dodgers adding reliever Zack Kelly on a minor league deal, per source. MassLive was on it.",
+     "url": "https://bsky.app/profile/fabianardaya.bsky.social/post/3n3hxahttbc26",
+     "sourceId": "bsky-fabianardaya.bsky.social",
+     "sourceName": "Fabian Ardaya",
+     "sourceKind": "reporter",
+     "author": "Fabian Ardaya",
+     "publishedAt": "2026-11-29T19:28:39.070Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "e8a3310545b07cc1",
      "title": "Red Sox roster moves: Activated Triston Casas, Kutter Crawford, Zack Kelly, Johan Oviedo, Eduardo Rivera, Justin Slaten, and Eli White off the 60-day IL. Then DFA'd Kelly and Rivera. The 40-man roster is at 40.",
@@ -26805,8 +27179,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-07T00:50:47.030Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "933f04498559f8e6",
      "title": "Former Arizona pitcher Kevin Ginkel signs with Twins",
@@ -28006,11 +28395,11 @@
      "author": "Jeff Jones",
      "publishedAt": "2026-11-29T17:23:06.865Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "STL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "52e1366ef7f3e112",
@@ -29330,9 +29719,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "eec60b12edf3dbab",
@@ -30142,11 +30531,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:15:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9c3602d9ae441453",
@@ -30157,9 +30546,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "65938e172492932e",
@@ -31957,8 +32346,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T01:11:00.624Z",
-   "lastActivityAt": "2026-11-11T09:27:02.687Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b2ba4ab87d3588cd",
+     "title": "Yankees ink infielder Luis Arraez to a three-year deal",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-ink-infielder-luis-arraez-222011281.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:20:11.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "477e3a9609fc5134",
      "title": "Giants ‘pretty close’ on new hitting coach, make historic hire to coaching staff",
@@ -32437,11 +32841,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "de5aea9396b77cde",
@@ -33836,9 +34240,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "c16465191e194c2c",
@@ -34518,9 +34922,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "c1c82d3b468ef019",
@@ -36256,9 +36660,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4343aaf6421e60f6",
@@ -36486,11 +36890,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3c79c6fbab510c14",
@@ -36501,9 +36905,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "282d07f7c99c9ae5",
@@ -36514,11 +36918,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -36529,11 +36933,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4343aaf6421e60f6",
@@ -36674,11 +37078,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "de5aea9396b77cde",
@@ -37193,8 +37597,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f17f0d6bd5e1aab4",
      "title": "Grading the Mets’ Paul Goldschmidt signing",
@@ -37314,9 +37731,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "552e6142eabbf03e",
@@ -39136,9 +39553,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "eec60b12edf3dbab",
@@ -40104,9 +40521,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "030033c0151aacb4",
@@ -40294,9 +40711,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "99f52db7e2733ca6",
@@ -42657,8 +43074,23 @@
    "status": "Interest",
    "statusAt": "2026-11-13T16:11:10.798Z",
    "firstSeenAt": "2026-11-08T14:17:24.999Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "8ebc2e6a8cbdc32e",
+     "title": "Texas Rangers add to free-agent spree with outfielder Cedric Mullins",
+     "url": "https://sports.yahoo.com/mlb/articles/texas-rangers-add-free-agent-182837482.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:28:37.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3d550f60db16ce5f",
      "title": "Shota Imanaga reportedly agrees to a $51 million, 3-year contract with the Texas Rangers",
@@ -42668,11 +43100,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:46:04.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "c2536b53f7b456e6",
@@ -42683,11 +43115,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "40c1b66e761de498",
@@ -42698,11 +43130,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:30:20.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "adc7d5cc40dd3bd8",
@@ -42713,11 +43145,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:15:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "7e3a570c06f48f49",
@@ -42729,9 +43161,25 @@
      "author": "Chris Cwik",
      "publishedAt": "2026-11-29T14:52:02.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX",
       "CHC"
+     ]
+    },
+    {
+     "id": "4e66ca819f855f29",
+     "title": "Shota Imanaga reportedly signs 3-year, $51 million deal with Rangers",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/shota-imanaga-reportedly-signs-3-year-51-million-deal-with-rangers-181300823.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Chris Cwik",
+     "publishedAt": "2026-11-29T14:52:02.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
      ],
      "role": "primary",
      "status": "Unclassified"
@@ -42745,9 +43193,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a2b023ea0b0871f7",
@@ -45210,8 +45658,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T02:25:25.124Z",
-   "lastActivityAt": "2026-11-20T12:44:57.320Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "719c3820a5dce0cb",
      "title": "Yankees offseason not resting for Brian Cashman’s annual Sleep Out",
@@ -46886,11 +47347,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "46c4437a7ed04f6d",
@@ -47570,9 +48031,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "22f2e51feb43399b",
@@ -48108,11 +48569,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:46:04.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c2536b53f7b456e6",
@@ -48123,11 +48584,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b46c9e063c14988b",
@@ -48963,8 +49424,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T01:48:16.080Z",
    "firstSeenAt": "2026-11-11T02:13:00.180Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "8ebc2e6a8cbdc32e",
+     "title": "Texas Rangers add to free-agent spree with outfielder Cedric Mullins",
+     "url": "https://sports.yahoo.com/mlb/articles/texas-rangers-add-free-agent-182837482.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:28:37.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0f0ab7e1827b3977",
      "title": "Former Rookie of the Year Luis Gil and 2023 All-Star Josiah Gray among 44 non-tender free agents",
@@ -50201,8 +50677,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T09:27:02.687Z",
-   "lastActivityAt": "2026-11-16T01:56:40.964Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "bced8af56e9d2107",
+     "title": "Tigers sign RHP Gregory Santos to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-gregory-santos-191500617.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T19:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "92de8782aa5eae21",
      "title": "Braves reportedly interested in bringing back Raisel Iglesias",
@@ -50768,9 +51259,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "990ae2a657124bb4",
@@ -52213,8 +52704,37 @@
    "status": "Unclassified",
    "statusAt": "2026-11-17T11:04:41.964Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "dc5acd21b4429e1f",
      "title": "Adrian Morejon and the Yankees’ reliever contract comfort zone",
@@ -52224,11 +52744,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "521ce3cd1a0298a5",
@@ -52866,8 +53386,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-26T12:33:06.010Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "933f04498559f8e6",
      "title": "Former Arizona pitcher Kevin Ginkel signs with Twins",
@@ -53544,8 +54079,39 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "24ea11a7c2d407c9",
+     "title": "Luis Arraez signing with Yankees on $45 million contract in huge lineup boost",
+     "url": "https://sports.yahoo.com/mlb/articles/luis-arraez-signing-yankees-45-220313031.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:03:13.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d08e5de8aaecf55e",
      "title": "Mariners News: Adrian Morejón, Alex Vesia, and Carson Benge",
@@ -53555,11 +54121,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "282d07f7c99c9ae5",
@@ -53570,11 +54136,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "34d0c7531d57b34a",
@@ -53585,11 +54151,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4343aaf6421e60f6",
@@ -54068,8 +54634,24 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "91311f20fbc74746",
      "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
@@ -55645,11 +56227,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0065a1aa7f189d1",
@@ -56582,8 +57164,37 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-12T20:23:24.566Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "91311f20fbc74746",
      "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
@@ -58880,8 +59491,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-14T15:43:44.040Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8067c2ee9dde9722",
      "title": "Pirates reportedly trade former No. 1 pick Henry Davis to Arizona for utility player Tim Tawa",
@@ -60108,9 +60732,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9ce791f304997a1b",
@@ -63516,11 +64140,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:46:04.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c2536b53f7b456e6",
@@ -63531,11 +64155,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "cf7920bb8629869e",
@@ -64696,8 +65320,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-18T01:53:23.659Z",
-   "lastActivityAt": "2026-11-18T01:53:23.659Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f641f24cea0f93de",
      "title": "Giants protect Henry Lalane, Marty Gair, and Josh Bostick from Rule 5 Draft; DFA Christian Koss and Rowan Wick",
@@ -66129,8 +66769,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-18T18:15:01.035Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "1e34f83719f14c0c",
+     "title": "Congrats to Alex Cora and Angelica Feliciano, who were married this weekend. The guests included Dustin Pedroia, Xander Bogaerts, Alex Bregman, and Christian Vazquez. Also on hand: Pete Fatse, Tim Hudson, Ramon Vazquez, Joe Cronin, and Dillon Lawson.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3ig5getcc2y",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-11-29T23:55:22.997Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b1a754852217312d",
      "title": "Cubs agree to six-year deal with Japanese slugger Teruaki Sato: Where he fits in Chicago’s 2027 lineup",
@@ -68516,11 +69170,11 @@
      "author": "Jeff Jones",
      "publishedAt": "2026-11-29T14:03:41.361Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "STL"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "9c233b36581726b5",
@@ -69069,9 +69723,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0f301385f82de240",
@@ -69884,8 +70538,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T01:48:16.080Z",
    "firstSeenAt": "2026-11-20T20:45:38.370Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8d50d297f16166f5",
      "title": "Twins, Edmundo Sosa Agree to Contract",
@@ -72208,8 +72877,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8d50d297f16166f5",
      "title": "Twins, Edmundo Sosa Agree to Contract",
@@ -74502,8 +75186,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T21:50:50.554Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5dbefe5937bc7a48",
+     "title": "Twins agree to a 2-year, $17.5M contract with veteran utility player Edmundo Sosa, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/twins-agree-2-17-5m-185400963.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:54:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c013e8cdd1a47f53",
      "title": "Twins deal once-prized prospect Royce Lewis to Dodgers for pitcher Bobby Miller and minor leaguer",
@@ -74587,8 +75286,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T21:50:50.554Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "5a517495f020e772",
      "title": "Tigers to sign RHP Kevin Gausman to one-year deal, per report",
@@ -75546,8 +76260,37 @@
    "status": "Unclassified",
    "statusAt": "2026-11-23T22:46:03.100Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "ea5563106b2773f6",
+     "title": "Yankees, infielder Luis Arraez reportedly agree to 3-year, $45 million deal",
+     "url": "https://sports.yahoo.com/mlb/article/yankees-infielder-luis-arraez-reportedly-agree-to-3-year-45-million-deal-225158403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-29T22:04:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "91311f20fbc74746",
      "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
@@ -75757,8 +76500,21 @@
    "status": "Unclassified",
    "statusAt": "2026-11-23T22:46:03.100Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "5bb87fd23ccc3fbf",
+     "title": "Yankees sign hitting wizard Luis Arráez to $45 million deal, beating lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-hitting-wizard-luis-221423488.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:14:23.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "46c4437a7ed04f6d",
      "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
@@ -76308,9 +77064,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "165763fc89dbc5c7",
@@ -76648,8 +77404,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-24T06:28:58.851Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "43c32134a5d14ff1",
      "title": "Will the Red Sox sign any last-minute free agent pitchers before the lockout?",
@@ -76659,9 +77428,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T11:41:33.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "48b522baa5dab9dd",
@@ -77132,9 +77901,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9f19849d80d430d5",
@@ -78822,9 +79591,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:25:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e8e366eab4b5fc4f",
@@ -80002,11 +80771,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "92a911853fed78cc",
@@ -80566,8 +81335,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T09:21:10.547Z",
    "firstSeenAt": "2026-11-29T09:21:10.547Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
    "items": [
+    {
+     "id": "e05ee9e6a356345c",
+     "title": "Frankie Montas agrees to $5 million, 1-year contract with Reds, AP source says",
+     "url": "https://sports.yahoo.com/mlb/articles/frankie-montas-agrees-5-million-185814152.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:58:14.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "d08e5de8aaecf55e",
      "title": "Mariners News: Adrian Morejón, Alex Vesia, and Carson Benge",
@@ -80577,11 +81361,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T15:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "ab128f44665346ae",
@@ -80707,11 +81491,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "52a7b422ad929fb9",
@@ -80751,11 +81535,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:46:04.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c2536b53f7b456e6",
@@ -80766,11 +81550,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -80796,11 +81580,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     }
    ]
   },
@@ -80824,11 +81608,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -80852,11 +81636,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T17:20:32.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -80880,9 +81664,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T14:00:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -80906,11 +81690,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T13:30:00.000Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -80938,12 +81722,365 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-29T15:10:35.432Z",
      "firstSeenAt": "2026-11-29T18:00:13.204Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYM",
       "TOR"
+     ]
+    }
+   ]
+  },
+  "player-656641": {
+   "id": "player-656641",
+   "type": "player",
+   "subject": "Jacob Latz",
+   "mlbamId": 656641,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "24ea11a7c2d407c9",
+     "title": "Luis Arraez signing with Yankees on $45 million contract in huge lineup boost",
+     "url": "https://sports.yahoo.com/mlb/articles/luis-arraez-signing-yankees-45-220313031.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T22:03:13.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-641401": {
+   "id": "player-641401",
+   "type": "player",
+   "subject": "Connor Brogdon",
+   "mlbamId": 641401,
+   "teams": [
+    "DET"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T23:58:05.846Z",
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
      ],
      "role": "primary",
      "status": "Unclassified"
+    }
+   ]
+  },
+  "player-666768": {
+   "id": "player-666768",
+   "type": "player",
+   "subject": "Anderson Pilar",
+   "mlbamId": 666768,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-666619": {
+   "id": "player-666619",
+   "type": "player",
+   "subject": "Gregory Santos",
+   "mlbamId": 666619,
+   "teams": [
+    "DET"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-29T23:58:05.846Z",
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "b4f68c4e51b626e7",
+     "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-connor-brogdon-201500658.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "bced8af56e9d2107",
+     "title": "Tigers sign RHP Gregory Santos to a minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/tigers-sign-rhp-gregory-santos-191500617.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T19:15:00.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "DET"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    }
+   ]
+  },
+  "player-607043": {
+   "id": "player-607043",
+   "type": "player",
+   "subject": "Brandon Nimmo",
+   "mlbamId": 607043,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "8ebc2e6a8cbdc32e",
+     "title": "Texas Rangers add to free-agent spree with outfielder Cedric Mullins",
+     "url": "https://sports.yahoo.com/mlb/articles/texas-rangers-add-free-agent-182837482.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:28:37.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-694671": {
+   "id": "player-694671",
+   "type": "player",
+   "subject": "Wyatt Langford",
+   "mlbamId": 694671,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "8ebc2e6a8cbdc32e",
+     "title": "Texas Rangers add to free-agent spree with outfielder Cedric Mullins",
+     "url": "https://sports.yahoo.com/mlb/articles/texas-rangers-add-free-agent-182837482.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:28:37.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TEX"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-630105": {
+   "id": "player-630105",
+   "type": "player",
+   "subject": "Jake Cronenworth",
+   "mlbamId": 630105,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-664126": {
+   "id": "player-664126",
+   "type": "player",
+   "subject": "Pete Fairbanks",
+   "mlbamId": 664126,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "3e60b311414d6292",
+     "title": "MLB sues the players’ union",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-sues-players-union-181254450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T18:12:54.000Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "staff-min": {
+   "id": "staff-min",
+   "type": "staff",
+   "subject": "Minnesota Twins staff and front office",
+   "mlbamId": null,
+   "teams": [
+    "MIN"
+   ],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "373f4ed9794eec68",
+     "title": "#BlueJays announce that Drew MacPhail has been hired as an Assistant General Manager. MacPhail was the director of player development with the Minnesota Twins.",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3hzyzrauc2x",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-29T20:18:10.653Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "MIN"
+     ],
+     "role": "primary",
+     "status": null
+    }
+   ]
+  },
+  "player-593428": {
+   "id": "player-593428",
+   "type": "player",
+   "subject": "Xander Bogaerts",
+   "mlbamId": 593428,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "1e34f83719f14c0c",
+     "title": "Congrats to Alex Cora and Angelica Feliciano, who were married this weekend. The guests included Dustin Pedroia, Xander Bogaerts, Alex Bregman, and Christian Vazquez. Also on hand: Pete Fatse, Tim Hudson, Ramon Vazquez, Joe Cronin, and Dillon Lawson.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3ig5getcc2y",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-11-29T23:55:22.997Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-543877": {
+   "id": "player-543877",
+   "type": "player",
+   "subject": "Christian Vázquez",
+   "mlbamId": 543877,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "1e34f83719f14c0c",
+     "title": "Congrats to Alex Cora and Angelica Feliciano, who were married this weekend. The guests included Dustin Pedroia, Xander Bogaerts, Alex Bregman, and Christian Vazquez. Also on hand: Pete Fatse, Tim Hudson, Ramon Vazquez, Joe Cronin, and Dillon Lawson.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3ig5getcc2y",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-11-29T23:55:22.997Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-676566": {
+   "id": "player-676566",
+   "type": "player",
+   "subject": "Shawn Ross",
+   "mlbamId": 676566,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "items": [
+    {
+     "id": "c52a48095a5ff4ba",
+     "title": "The #BlueJays have made the Jazz Chisholm Jr. deal official. Announced as a 1-year, $18.5 mill deal with player and team options for 2028. C Shawn Ross has been DFA'd to make room on the 40-man roster. Jays will have to DFA 1 more before announcing the Morejón. Jazz will meet the media tomorrow",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3hwmadrbk2v",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-29T19:17:20.118Z",
+     "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "teams": [
+      "TOR"
+     ],
+     "role": "mention",
+     "status": null
     }
    ]
   }
@@ -80953,414 +82090,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"e6d9004cc7567cdf53085732bf201117\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"cdc6133fafbe3a6a9d3bc3ac7e58d7ea\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"6b52cb2940f8f42f7c5c2a422c0b6fd6\""
+   "etag": "W/\"73101069a5378b660c0a25508f2eb381\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"7289a2dad31c6dcf574a608c576e66fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"8e2581aced47efb6a0b4c792d24fc4c8\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"308b1346129c132206fcbd124803218d\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"948bded51aac02f3998ac315eca98ecb\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"47694737c4b15250070aacbb589855b5\""
+   "etag": "W/\"588aba7d191fab520f41aed589c822df\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"779057536d0f5efbe25834f0f187fbcd\""
+   "etag": "W/\"316d32f65bd92a70f84522f2e83f96eb\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"7406df6e675137846b4c985ddd6786a3\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"ce791645a79b0b28eb5b61ead5796d35\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"107b4f4df69401706216c144d1694857\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"1a645b0762ecfaafd109b51a8541ebcb\""
+   "etag": "W/\"4956206acf83d87e80dcce0d32a71445\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"72909731237c803fc301171cc04f73d3\""
+   "etag": "W/\"aaa021cf3692756260baf7c05a430794\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"c2ef32c69ea03677f34fba79835fa503\""
+   "etag": "W/\"b1d60bf96357e38487580d82af887bc0\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"40e428a035615fd8a29efd2d8d75911b\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"1ef66501e50c9b34284207a37b595ed2\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"b809f2f6d1c9029d5692cfca70de2e28\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"fac586a8a0d1ed8db6f975e28948d95a\""
+   "etag": "W/\"4d3210212423454e998e3ca55d088877\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"ab3b8627ccb5ca9d0908a465eac4f313\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"6dbff8c2ad36529ccb3dc1567af1adac\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"0281dc135a6eced6372547844a008836\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"8fc4ed79e6cd9e9ae3695ff1290a628f\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"eee97c31a7ab4ea234ee25758b4bcc70\""
+   "etag": "W/\"7a9193ba690dcacc160daa2585da0e67\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"ebefcd62d14916ee68558e5a8f24040e\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"8f16ed4aed28adba028269f4e44a4787\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "etag": "W/\"97368c7c10c042c5a62463a8684fb3fc\""
+   "etag": "W/\"3c3d9a91668255d287fb32460bf079fe\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
    "etag": "W/\"4a613100c4f089937aeb745b85e4ab8b\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null,
-   "lastModified": "Sun, 29 Nov 2026 18:00:15 GMT"
+   "lastModified": "Sun, 29 Nov 2026 23:58:26 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-11-29T18:00:13.204Z",
+   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
    "lastError": null
   }
  }
