@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T23:58:05.846Z",
+ "updatedAt": "2026-11-30T07:55:33.938Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -255,9 +255,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "3e60b311414d6292",
@@ -268,9 +268,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7111652c8dd8222b",
@@ -1731,12 +1731,29 @@
    "type": "player",
    "subject": "Joel Payamps",
    "mlbamId": 606303,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "NYM"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-30T07:55:33.938Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-05T21:49:44.651Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "8fe29bf774a54f49",
+     "title": "Mets, Joel Payamps agree to minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-joel-payamps-agree-minor-050049781.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T05:00:49.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "f9d8d7f4bb0a38f8",
      "title": "Braves release third quarter 2026 financial reports ahead of potential lockout",
@@ -1764,8 +1781,98 @@
    "status": "Interest",
    "statusAt": "2026-11-14T20:06:20.189Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "7e6db3d5fce45ef6",
+     "title": "Seiya Suzuki reportedly reaches deal to join Padres after run with Cubs",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/seiya-suzuki-reportedly-reaches-deal-to-join-padres-after-run-with-cubs-021356103.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-30T02:13:56.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD",
+      "CHC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f4daf1b99635a27c",
      "title": "How the Mets’ plans at first base look after signing Paul Goldschmidt",
@@ -2971,8 +3078,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "c8fab7c9f5acef32",
+     "title": "nypost.com/2026/11/29/s... Column: the Yankees' Plan B begins with Luis Arraez, which potentially opens up more trade options.",
+     "url": "https://bsky.app/profile/joelsherman.bsky.social/post/3n3igyhqh522h",
+     "sourceId": "bsky-joelsherman.bsky.social",
+     "sourceName": "Joel Sherman",
+     "sourceKind": "reporter",
+     "author": "Joel Sherman",
+     "publishedAt": "2026-11-30T00:10:30.396Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "NYY"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "b2ba4ab87d3588cd",
      "title": "Yankees ink infielder Luis Arraez to a three-year deal",
@@ -2982,11 +3105,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:20:11.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "5bb87fd23ccc3fbf",
@@ -2997,9 +3120,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ea5563106b2773f6",
@@ -3011,11 +3134,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "24ea11a7c2d407c9",
@@ -3026,11 +3149,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:03:13.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "9a22cd69ef61f58f",
@@ -3042,11 +3165,11 @@
      "author": "Chelsea Janes",
      "publishedAt": "2026-11-29T21:55:08.296Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "de5aea9396b77cde",
@@ -3192,11 +3315,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "MIN"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "d08e5de8aaecf55e",
@@ -4767,8 +4890,66 @@
    "status": "Linked",
    "statusAt": "2026-11-10T17:50:09.058Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6c44f54f18d99df4",
+     "title": "So it's a 3 press conference day. The #BlueJays make Adrián Morejón's 5-year, $115 million deal official. His press conference will slide right between Taira's and Chisholm's tomorrow at Rogers Centre. INF Christian Cairo has been DFA'd to make room on the 40-man.",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3ii7jpjtk2g",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-30T00:32:21.086Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "34840e779297bc41",
+     "title": "#BlueJays officially announce their 5-year, $115M deal with Adrian Morejon INF Christian Cairo designated for assignment",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3ii6msm6k2t",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-30T00:31:50.779Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "b2ba4ab87d3588cd",
      "title": "Yankees ink infielder Luis Arraez to a three-year deal",
@@ -4778,11 +4959,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:20:11.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5bb87fd23ccc3fbf",
@@ -4793,9 +4974,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ea5563106b2773f6",
@@ -4807,11 +4988,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "24ea11a7c2d407c9",
@@ -4822,11 +5003,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:03:13.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c52a48095a5ff4ba",
@@ -4838,11 +5019,11 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-29T19:17:20.118Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d08e5de8aaecf55e",
@@ -7118,8 +7299,23 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "65938e172492932e",
      "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morejón",
@@ -9422,8 +9618,21 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d08e5de8aaecf55e",
      "title": "Mariners News: Adrian Morejón, Alex Vesia, and Carson Benge",
@@ -9676,11 +9885,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:28:37.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "3e60b311414d6292",
@@ -9691,9 +9900,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "505ed2516b72fbf7",
@@ -9826,13 +10035,44 @@
    "subject": "Kenley Jansen",
    "mlbamId": 445276,
    "teams": [
-    "DET"
+    "DET",
+    "SF"
    ],
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "c8e81d1ca687723a",
+     "title": "Source: Kenley Jansen, Giants agree to one-year, $9M free-agent MLB contract",
+     "url": "https://sports.yahoo.com/mlb/articles/source-kenley-jansen-giants-agree-214813644.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T21:43:30.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b4f68c4e51b626e7",
      "title": "Tigers sign RHP Connor Brogdon to a minor league deal",
@@ -9842,11 +10082,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4c4877f09c54e83c",
@@ -10399,11 +10639,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "933f04498559f8e6",
@@ -11629,8 +11869,22 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a2b023ea0b0871f7",
      "title": "Top 79 MLB free agents remaining as baseball nears shutdown: Who's left?",
@@ -13570,11 +13824,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e2e0e058b517ebc5",
@@ -14116,8 +14370,23 @@
    "status": "Linked",
    "statusAt": "2026-11-13T01:15:53.666Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "8fe29bf774a54f49",
+     "title": "Mets, Joel Payamps agree to minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-joel-payamps-agree-minor-050049781.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T05:00:49.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "86a3e561da9afb1a",
      "title": "Gary Sanchez gets $6 million Marlins deal after winning World Series",
@@ -15113,8 +15382,36 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3e60b311414d6292",
      "title": "MLB sues the players’ union",
@@ -15124,9 +15421,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "282d07f7c99c9ae5",
@@ -16585,36 +16882,6 @@
      "role": "mention",
      "status": null,
      "teams": []
-    },
-    {
-     "id": "47c1fb212eddd5bb",
-     "title": "Orioles news: Bautista agrees to deal, three others tendered contracts",
-     "url": "https://sports.yahoo.com/articles/orioles-news-bautista-agrees-deal-130000571.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-21T13:00:00.000Z",
-     "firstSeenAt": "2026-11-21T16:27:47.728Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "BAL"
-     ]
-    },
-    {
-     "id": "237814e833802f0e",
-     "title": "Yankees news: Loáisiga back; Gil, Cruz cut loose",
-     "url": "https://sports.yahoo.com/articles/yankees-news-lo-isiga-back-050000078.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-21T05:00:00.000Z",
-     "firstSeenAt": "2026-11-21T08:53:04.320Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "NYY"
-     ]
     }
    ]
   },
@@ -17993,8 +18260,37 @@
    "status": "Interest",
    "statusAt": "2026-11-19T23:18:19.580Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aa7141807daec866",
+     "title": "Seiya Suzuki signs with the Padres",
+     "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-signs-padres-030000407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:00:00.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9c3602d9ae441453",
      "title": "Chicago Cubs news — Itoh, Yarbrough, MLB lockout",
@@ -18770,8 +19066,113 @@
    "status": "Interest",
    "statusAt": "2026-11-26T12:33:06.010Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "aa7141807daec866",
+     "title": "Seiya Suzuki signs with the Padres",
+     "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-signs-padres-030000407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:00:00.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "7e6db3d5fce45ef6",
+     "title": "Seiya Suzuki reportedly reaches deal to join Padres after run with Cubs",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/seiya-suzuki-reportedly-reaches-deal-to-join-padres-after-run-with-cubs-021356103.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-30T02:13:56.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD",
+      "CHC"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "de5aea9396b77cde",
      "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
@@ -19982,8 +20383,35 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "3c79c6fbab510c14",
      "title": "Are the Braves finished adding free agents?",
@@ -20711,9 +21139,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ea5563106b2773f6",
@@ -20725,11 +21153,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c52a48095a5ff4ba",
@@ -20741,11 +21169,11 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-29T19:17:20.118Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TOR"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "959af3ecb7172ab8",
@@ -20757,9 +21185,9 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-29T19:03:03.943Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "primary",
-     "status": "Unclassified"
+     "status": "Unclassified",
+     "teams": []
     },
     {
      "id": "65938e172492932e",
@@ -21788,9 +22216,9 @@
      "author": "Peter Abraham",
      "publishedAt": "2026-11-29T23:55:22.997Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9c233b36581726b5",
@@ -22911,8 +23339,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-10T17:50:09.058Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "ac161ab41b34bfc9",
      "title": "Padres need starting pitching",
@@ -23311,8 +23755,39 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "9c85ae4588b31e39",
+     "title": "Reports Say St. Louis Cardinals and Alec Burleson in Agreement on Extension",
+     "url": "https://sports.yahoo.com/mlb/articles/reports-st-louis-cardinals-alec-032531239.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:25:31.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f61b91592d73036e",
      "title": "Prolonged MLB Lockout Could Be Devastating to Cardinals Player Development",
@@ -24689,8 +25164,23 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T09:21:10.547Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "de5aea9396b77cde",
      "title": "Yankees news: Target Adrian Morejon spurns New York for Toronto",
@@ -25296,11 +25786,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:58:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "ab128f44665346ae",
@@ -25604,12 +26094,89 @@
    "type": "player",
    "subject": "Shane Bieber",
    "mlbamId": 669456,
-   "teams": [],
+   "teams": [
+    "SD"
+   ],
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-06T21:02:19.929Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "7e6db3d5fce45ef6",
+     "title": "Seiya Suzuki reportedly reaches deal to join Padres after run with Cubs",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/seiya-suzuki-reportedly-reaches-deal-to-join-padres-after-run-with-cubs-021356103.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-30T02:13:56.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD",
+      "CHC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e2122e959b796978",
      "title": "More Royals Chase Post-2026 Hardware, Kansas City Adds Hitting Coach",
@@ -25801,8 +26368,24 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "1147a5005925cccf",
+     "title": "Zack Kelly signs with the Dodgers on a minor-league deal",
+     "url": "https://www.truebluela.com/los-angeles-dodgers-news-notes/128281/zach-kelly-minor-league-contract",
+     "sourceId": "sbn-lad",
+     "sourceName": "True Blue LA",
+     "sourceKind": "fansite",
+     "author": "Estevão Maximo",
+     "publishedAt": "2026-11-29T22:15:19.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "LAD"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "a1f08b3dc58db471",
      "title": "Dodgers adding reliever Zack Kelly on a minor league deal, per source. MassLive was on it.",
@@ -25813,11 +26396,11 @@
      "author": "Fabian Ardaya",
      "publishedAt": "2026-11-29T19:28:39.070Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "e8a3310545b07cc1",
@@ -26217,8 +26800,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "c8e81d1ca687723a",
+     "title": "Source: Kenley Jansen, Giants agree to one-year, $9M free-agent MLB contract",
+     "url": "https://sports.yahoo.com/mlb/articles/source-kenley-jansen-giants-agree-214813644.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T21:43:30.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "f0a28411a9677101",
      "title": "The Giants agreed to terms on a 2027 contract with Camilo Doval (who will reportedly earn $6.3 million) and tendered contracts LHP Sam Hentges, RHP Randy Rodriguez and INF Casey Schmitt. RHP Rowan Wick and OF Victor Bericoto were non-tendered.",
@@ -27190,11 +27788,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "933f04498559f8e6",
@@ -30116,8 +30714,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-22T16:43:36.119Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a93077dafaf44275",
      "title": "What is your dream move for the Cardinals this offseason?",
@@ -30520,8 +31134,23 @@
    "status": "Interest",
    "statusAt": "2026-11-11T02:13:00.180Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-29T18:00:13.204Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "adc7d5cc40dd3bd8",
      "title": "Shōta Imanaga signs with Texas Rangers",
@@ -32346,8 +32975,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T01:11:00.624Z",
-   "lastActivityAt": "2026-11-29T23:58:05.846Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b2ba4ab87d3588cd",
      "title": "Yankees ink infielder Luis Arraez to a three-year deal",
@@ -32357,11 +33001,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:20:11.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "477e3a9609fc5134",
@@ -35970,8 +36614,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T21:02:19.929Z",
-   "lastActivityAt": "2026-11-27T21:58:43.231Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f61b91592d73036e",
      "title": "Prolonged MLB Lockout Could Be Devastating to Cardinals Player Development",
@@ -37608,9 +38268,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f17f0d6bd5e1aab4",
@@ -38714,8 +39374,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-11-07T00:50:47.030Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "27f5d6b8350d657c",
      "title": "Mariners hire Tanner Swanson away from Yankees",
@@ -39168,8 +39844,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T13:34:48.860Z",
-   "lastActivityAt": "2026-11-18T01:53:23.659Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9719a286fb1b493e",
      "title": "David Bednar accepts Yankees’ $23 million qualifying offer in first major offseason domino",
@@ -39676,8 +40368,21 @@
    "status": "Linked",
    "statusAt": "2026-11-19T16:50:31.434Z",
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-29T01:33:59.414Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "eec60b12edf3dbab",
      "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
@@ -41627,8 +42332,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "8fe29bf774a54f49",
+     "title": "Mets, Joel Payamps agree to minor league deal",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-joel-payamps-agree-minor-050049781.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T05:00:49.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9ad67a409408198f",
      "title": "Offseason needs for Braves are made clear by 2027 ZiPS projections",
@@ -43085,11 +43805,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:28:37.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3d550f60db16ce5f",
@@ -43178,11 +43898,11 @@
      "author": "Chris Cwik",
      "publishedAt": "2026-11-29T14:52:02.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "TEX"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "43c32134a5d14ff1",
@@ -45486,8 +46206,36 @@
    "status": "Unclassified",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-10T02:25:25.124Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "6c44f54f18d99df4",
+     "title": "So it's a 3 press conference day. The #BlueJays make Adrián Morejón's 5-year, $115 million deal official. His press conference will slide right between Taira's and Chisholm's tomorrow at Rogers Centre. INF Christian Cairo has been DFA'd to make room on the 40-man.",
+     "url": "https://bsky.app/profile/mitchbannon.bsky.social/post/3n3ii7jpjtk2g",
+     "sourceId": "bsky-mitchbannon.bsky.social",
+     "sourceName": "Mitch Bannon",
+     "sourceKind": "reporter",
+     "author": "Mitch Bannon",
+     "publishedAt": "2026-11-30T00:32:21.086Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "34840e779297bc41",
+     "title": "#BlueJays officially announce their 5-year, $115M deal with Adrian Morejon INF Christian Cairo designated for assignment",
+     "url": "https://bsky.app/profile/keeganmatheson.bsky.social/post/3n3ii6msm6k2t",
+     "sourceId": "bsky-keeganmatheson.bsky.social",
+     "sourceName": "Keegan Matheson",
+     "sourceKind": "reporter",
+     "author": "Keegan Matheson",
+     "publishedAt": "2026-11-30T00:31:50.779Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1fa416b781320665",
      "title": "Colorado Rockies acquire RHP Chase Lee, DFA Jimmy Herget",
@@ -45669,9 +46417,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "719c3820a5dce0cb",
@@ -46463,8 +47211,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-11-21T16:27:47.728Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "731c12a9ded8ce18",
      "title": "Gavin Sheets strikes new deal to remain with Padres",
@@ -48864,8 +49628,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T22:35:18.324Z",
-   "lastActivityAt": "2026-11-25T20:40:10.325Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b56a718bd1b6fcef",
      "title": "Do the Royals need more starting pitching depth?",
@@ -49435,11 +50212,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:28:37.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0f0ab7e1827b3977",
@@ -49642,8 +50419,23 @@
    "status": "Interest",
    "statusAt": "2026-11-11T02:13:00.180Z",
    "firstSeenAt": "2026-11-11T02:13:00.180Z",
-   "lastActivityAt": "2026-11-21T21:50:50.554Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e9d601bb01a39298",
      "title": "Giants reportedly open to listening to trade offers for All-Star ace Logan Webb",
@@ -50688,11 +51480,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T19:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "92de8782aa5eae21",
@@ -52715,9 +53507,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ea5563106b2773f6",
@@ -52729,11 +53521,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "dc5acd21b4429e1f",
@@ -53397,11 +54189,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "933f04498559f8e6",
@@ -53762,8 +54554,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-11-19T00:26:34.472Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "0cafc5f24cf65aab",
      "title": "Fernando Tatis Jr. infield buzz opens path for Padres to make free agency splash",
@@ -53918,8 +54725,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T21:50:50.554Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-23T22:46:03.100Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "70f21274647ae782",
      "title": "Brewers Weekend Notes: Josh Maurer, Tarik Skubal, and more",
@@ -54091,11 +54913,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "24ea11a7c2d407c9",
@@ -54106,11 +54928,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:03:13.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d08e5de8aaecf55e",
@@ -54646,11 +55468,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -57175,9 +57997,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ea5563106b2773f6",
@@ -57189,11 +58011,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "91311f20fbc74746",
@@ -58539,12 +59361,30 @@
    "type": "player",
    "subject": "Brent Rooker",
    "mlbamId": 667670,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "ATH"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-11-30T07:55:33.938Z",
    "firstSeenAt": "2026-11-13T16:11:10.798Z",
-   "lastActivityAt": "2026-11-16T19:30:11.951Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "1509d0f3b4d75876",
+     "title": "My rough estimate for the reality of a Burleson extension has long been Brent Rooker’s deal with the A’s, which was 5/60 plus a vest which can take it to 6/82. Burleson did a little better on the AAV, one less year, team option rather than vesting. But not terribly far off.",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n3irvsi7ec2i",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-11-30T03:25:52.156Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "88644f1e8a1d81b7",
      "title": "What would Alec Burleson get back in a trade?",
@@ -59502,9 +60342,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8067c2ee9dde9722",
@@ -61685,8 +62525,38 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T01:48:16.080Z",
    "firstSeenAt": "2026-11-16T01:56:40.964Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "c8e81d1ca687723a",
+     "title": "Source: Kenley Jansen, Giants agree to one-year, $9M free-agent MLB contract",
+     "url": "https://sports.yahoo.com/mlb/articles/source-kenley-jansen-giants-agree-214813644.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T21:43:30.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f0a28411a9677101",
      "title": "The Giants agreed to terms on a 2027 contract with Camilo Doval (who will reportedly earn $6.3 million) and tendered contracts LHP Sam Hentges, RHP Randy Rodriguez and INF Casey Schmitt. RHP Rowan Wick and OF Victor Bericoto were non-tendered.",
@@ -62831,12 +63701,73 @@
    "type": "player",
    "subject": "Alec Burleson",
    "mlbamId": 676475,
-   "teams": [],
+   "teams": [
+    "STL"
+   ],
    "status": "Unclassified",
    "statusAt": "2026-11-16T19:30:11.951Z",
    "firstSeenAt": "2026-11-16T19:30:11.951Z",
-   "lastActivityAt": "2026-11-16T19:30:11.951Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "9c85ae4588b31e39",
+     "title": "Reports Say St. Louis Cardinals and Alec Burleson in Agreement on Extension",
+     "url": "https://sports.yahoo.com/mlb/articles/reports-st-louis-cardinals-alec-032531239.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:25:31.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "94136550651671d0",
+     "title": "Alec Burleson was projected to make $8.3M in arbitration this winter. So approximate $20M for his two arb years and that leaves $35M in guarantee for two free agent seasons in which he would be 30 and 31.",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n3irg2xiw22q",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-11-30T03:17:04.175Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "97d8a0dcd9338065",
+     "title": "An extension of four years plus a club option would buy three free agent seasons for Alec Burleson, who turned 28 four days ago. Would be a free agent at 32 or 33.",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n3ip6ya4p22z",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-11-30T02:37:18.947Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "88644f1e8a1d81b7",
      "title": "What would Alec Burleson get back in a trade?",
@@ -63800,12 +64731,135 @@
    "type": "player",
    "subject": "Bryan Abreu",
    "mlbamId": 650556,
-   "teams": [],
+   "teams": [
+    "HOU"
+   ],
    "status": "Unclassified",
    "statusAt": "2026-11-17T19:47:04.141Z",
    "firstSeenAt": "2026-11-17T19:47:04.141Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "a5e16578ba8a294e",
+     "title": "Good for Bryan Abreu, an Astros player development success story and one of the nicest human beings inside their clubhouse. Here’s how he salvaged his platform year and parlayed it into a $37.5 million contract from the Padres - www.nytimes.com/athletic/750...",
+     "url": "https://bsky.app/profile/chandlerrome.bsky.social/post/3n3iyam2sg2br",
+     "sourceId": "bsky-chandlerrome.bsky.social",
+     "sourceName": "Chandler Rome",
+     "sourceKind": "reporter",
+     "author": "Chandler Rome",
+     "publishedAt": "2026-11-30T05:19:16.976Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "HOU"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
+    {
+     "id": "448fc332d3a61861",
+     "title": "Padres go all-in: What's next after GM A.J. Preller's free-agent spree?",
+     "url": "https://sports.yahoo.com/mlb/articles/padres-whats-next-gm-j-043434531.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T04:34:34.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "fac59f3776af140d",
+     "title": "Padres signing Seiya Suzuki, Michael King as part of massive free-agent haul in spending frenzy",
+     "url": "https://sports.yahoo.com/general/articles/padres-signing-seiya-suzuki-michael-034459605.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:44:59.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "aa7141807daec866",
+     "title": "Seiya Suzuki signs with the Padres",
+     "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-signs-padres-030000407.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T03:00:00.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "7e6db3d5fce45ef6",
+     "title": "Seiya Suzuki reportedly reaches deal to join Padres after run with Cubs",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/seiya-suzuki-reportedly-reaches-deal-to-join-padres-after-run-with-cubs-021356103.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson",
+     "publishedAt": "2026-11-30T02:13:56.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD",
+      "CHC"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "4c6d04be705122d0",
      "title": "Yankees Potential Free Agent Target: Adrián Morejón",
@@ -65332,11 +66386,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f641f24cea0f93de",
@@ -66781,9 +67835,9 @@
      "author": "Peter Abraham",
      "publishedAt": "2026-11-29T23:55:22.997Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "b1a754852217312d",
@@ -68727,8 +69781,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-19T00:26:34.472Z",
-   "lastActivityAt": "2026-11-26T12:33:06.010Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "7a2cc1ed7bfb132a",
      "title": "Padres pursue Cubs FA Seiya Suzuki",
@@ -68771,8 +69839,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-19T00:26:34.472Z",
-   "lastActivityAt": "2026-11-24T18:11:50.744Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "d49fc69d956fbe79",
+     "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree",
+     "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman,Jake Mintz",
+     "publishedAt": "2026-11-30T06:32:06.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "4c6d04be705122d0",
      "title": "Yankees Potential Free Agent Target: Adrián Morejón",
@@ -70549,11 +71631,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8d50d297f16166f5",
@@ -72888,11 +73970,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8d50d297f16166f5",
@@ -73333,8 +74415,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f0a28411a9677101",
      "title": "The Giants agreed to terms on a 2027 contract with Camilo Doval (who will reportedly earn $6.3 million) and tendered contracts LHP Sam Hentges, RHP Randy Rodriguez and INF Casey Schmitt. RHP Rowan Wick and OF Victor Bericoto were non-tendered.",
@@ -73362,8 +74459,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-11-21T01:48:16.080Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "c8e81d1ca687723a",
+     "title": "Source: Kenley Jansen, Giants agree to one-year, $9M free-agent MLB contract",
+     "url": "https://sports.yahoo.com/mlb/articles/source-kenley-jansen-giants-agree-214813644.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-29T21:43:30.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f0a28411a9677101",
      "title": "The Giants agreed to terms on a 2027 contract with Camilo Doval (who will reportedly earn $6.3 million) and tendered contracts LHP Sam Hentges, RHP Randy Rodriguez and INF Casey Schmitt. RHP Rowan Wick and OF Victor Bericoto were non-tendered.",
@@ -75197,11 +76324,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:54:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c013e8cdd1a47f53",
@@ -75297,11 +76424,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5a517495f020e772",
@@ -75775,8 +76902,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-22T22:06:47.104Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
    "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f614a43e13901577",
      "title": "Tarik Skubal and New York Mets finalize $450 million, 9-year contract, record for a pitcher",
@@ -76272,11 +77414,11 @@
      "author": "Ian Casselberry",
      "publishedAt": "2026-11-29T22:04:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3e60b311414d6292",
@@ -76287,9 +77429,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "91311f20fbc74746",
@@ -76511,9 +77653,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:14:23.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "46c4437a7ed04f6d",
@@ -77415,9 +78557,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "43c32134a5d14ff1",
@@ -81346,11 +82488,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:58:14.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "CIN"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "d08e5de8aaecf55e",
@@ -81751,11 +82893,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T22:03:13.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -81781,11 +82923,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "DET"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     }
    ]
   },
@@ -81809,11 +82951,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -81839,11 +82981,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T20:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "DET"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "bced8af56e9d2107",
@@ -81854,11 +82996,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T19:15:00.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "DET"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     }
    ]
   },
@@ -81882,11 +83024,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:28:37.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -81910,11 +83052,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:28:37.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TEX"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -81938,9 +83080,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -81964,9 +83106,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-11-29T18:12:54.000Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -81993,11 +83135,11 @@
      "author": "Keegan Matheson",
      "publishedAt": "2026-11-29T20:18:10.653Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "MIN"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     }
    ]
   },
@@ -82022,9 +83164,9 @@
      "author": "Peter Abraham",
      "publishedAt": "2026-11-29T23:55:22.997Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -82049,9 +83191,9 @@
      "author": "Peter Abraham",
      "publishedAt": "2026-11-29T23:55:22.997Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -82076,8 +83218,238 @@
      "author": "Mitch Bannon",
      "publishedAt": "2026-11-29T19:17:20.118Z",
      "firstSeenAt": "2026-11-29T23:58:05.846Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "TOR"
+     ]
+    }
+   ]
+  },
+  "player-676775": {
+   "id": "player-676775",
+   "type": "player",
+   "subject": "Keaton Winn",
+   "mlbamId": 676775,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "16a338bafd2a0017",
+     "title": "Giants sign Kenley Jansen: 1 year, $9 million",
+     "url": "https://sports.yahoo.com/mlb/articles/giants-sign-kenley-jansen-1-060513493.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T06:05:13.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-686780": {
+   "id": "player-686780",
+   "type": "player",
+   "subject": "Pedro Pagés",
+   "mlbamId": 686780,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-671056": {
+   "id": "player-671056",
+   "type": "player",
+   "subject": "Iván Herrera",
+   "mlbamId": 671056,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-669461": {
+   "id": "player-669461",
+   "type": "player",
+   "subject": "Matthew Liberatore",
+   "mlbamId": 669461,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-681517": {
+   "id": "player-681517",
+   "type": "player",
+   "subject": "Kyle Leahy",
+   "mlbamId": 681517,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-669467": {
+   "id": "player-669467",
+   "type": "player",
+   "subject": "Andre Pallante",
+   "mlbamId": 669467,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "94adf9b9c65e81b4",
+     "title": "Cardinals, Alec Burleson reportedly agree to 4-year, $55 million extension",
+     "url": "https://sports.yahoo.com/mlb/article/cardinals-alec-burleson-reportedly-agree-to-4-year-55-million-extension-032241451.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Ian Casselberry",
+     "publishedAt": "2026-11-30T03:22:41.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-519151": {
+   "id": "player-519151",
+   "type": "player",
+   "subject": "Ryan Pressly",
+   "mlbamId": 519151,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "76b4152c528a7dab",
+     "title": "San Diego shocker: Padres sign Seiya Suzuki, Michael King, Bryan Abreu",
+     "url": "https://sports.yahoo.com/mlb/articles/san-diego-shocker-padres-sign-023702414.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-11-30T02:37:02.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-689672": {
+   "id": "player-689672",
+   "type": "player",
+   "subject": "Drew Thorpe",
+   "mlbamId": 689672,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-11-30T07:55:33.938Z",
+   "lastActivityAt": "2026-11-30T07:55:33.938Z",
+   "items": [
+    {
+     "id": "6ea9ebb42c9926d6",
+     "title": "Padres reportedly sign pitcher Shane Bieber, retain starter Michael King in free agency",
+     "url": "https://sports.yahoo.com/mlb/breaking-news/article/padres-reportedly-sign-pitcher-shane-bieber-retain-starter-michael-king-in-free-agency-034046229.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Teddy Ricketson,Kari Anderson",
+     "publishedAt": "2026-11-30T02:21:45.000Z",
+     "firstSeenAt": "2026-11-30T07:55:33.938Z",
+     "teams": [
+      "SD"
      ],
      "role": "mention",
      "status": null
@@ -82090,414 +83462,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"e6d9004cc7567cdf53085732bf201117\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"cdc6133fafbe3a6a9d3bc3ac7e58d7ea\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"73101069a5378b660c0a25508f2eb381\""
+   "etag": "W/\"1707a9445dc0d054c41371b13ea1f777\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"7289a2dad31c6dcf574a608c576e66fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"8e2581aced47efb6a0b4c792d24fc4c8\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"308b1346129c132206fcbd124803218d\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"948bded51aac02f3998ac315eca98ecb\""
+   "etag": "W/\"673dc9e5d3125e463a87e66e356edf36\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"588aba7d191fab520f41aed589c822df\""
+   "etag": "W/\"2523467afeb7fabe68e8242dfbfc9ce9\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"316d32f65bd92a70f84522f2e83f96eb\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"7406df6e675137846b4c985ddd6786a3\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"ce791645a79b0b28eb5b61ead5796d35\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"107b4f4df69401706216c144d1694857\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"4956206acf83d87e80dcce0d32a71445\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"aaa021cf3692756260baf7c05a430794\""
+   "etag": "W/\"6231d884abada5e7a8787aed4ae0e047\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"b1d60bf96357e38487580d82af887bc0\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"40e428a035615fd8a29efd2d8d75911b\""
+   "etag": "W/\"53d5186d6878c03aa9b5db7be9993a5c\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"1ef66501e50c9b34284207a37b595ed2\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"b809f2f6d1c9029d5692cfca70de2e28\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"4d3210212423454e998e3ca55d088877\""
+   "etag": "W/\"7cba70f10f63a076b46b2150f5a6ebe5\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"ab3b8627ccb5ca9d0908a465eac4f313\""
+   "etag": "W/\"bd04c8d6b71397272a7b0e7cbab4fee1\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"6dbff8c2ad36529ccb3dc1567af1adac\""
+   "etag": "W/\"d7bcf2b0bce723c9cbeae81e41a4bc5f\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"0281dc135a6eced6372547844a008836\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"8fc4ed79e6cd9e9ae3695ff1290a628f\""
+   "etag": "W/\"92c7d5fe1270efc7875ad6839403b908\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
    "etag": "W/\"7a9193ba690dcacc160daa2585da0e67\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"ebefcd62d14916ee68558e5a8f24040e\""
+   "etag": "W/\"93183282158afebca08f82058d23a087\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"8f16ed4aed28adba028269f4e44a4787\""
+   "etag": "W/\"acb7ade007e563d8fbaea20716ea70f1\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"3c3d9a91668255d287fb32460bf079fe\""
+   "etag": "W/\"d35116f85044561097c7c8d52662b044\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "etag": "W/\"4a613100c4f089937aeb745b85e4ab8b\""
+   "etag": "W/\"64beb1f1118ddc8ae5f651e6b1d74777\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null,
-   "lastModified": "Sun, 29 Nov 2026 23:58:26 GMT"
+   "lastModified": "Mon, 30 Nov 2026 07:55:36 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-11-29T23:58:05.846Z",
+   "lastSuccessAt": "2026-11-30T07:55:33.938Z",
    "lastError": null
   }
  }
