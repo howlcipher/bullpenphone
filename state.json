@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T18:49:10.839Z",
+ "updatedAt": "2026-12-07T00:43:49.964Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,35 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-06T18:49:10.839Z",
+   "lastActivityAt": "2026-12-07T00:43:49.964Z",
    "items": [
+    {
+     "id": "e7f6c558b86631d1",
+     "title": "Was making pre-lockout moves or waiting for resolution the right move for Braves?",
+     "url": "https://sports.yahoo.com/mlb/articles/making-pre-lockout-moves-waiting-001127631.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-07T00:11:27.000Z",
+     "firstSeenAt": "2026-12-07T00:43:49.964Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "ed2520b1bc7f4bf0",
+     "title": "Here’s how dumb the MLB lockout is: The Patriots Instagram account posted a video of Payton Tolle attending the Bills game today with his wife but the Red Sox account can’t.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3zteong422m",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-12-06T22:07:20.738Z",
+     "firstSeenAt": "2026-12-07T00:43:49.964Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "8bd2da38f56d0b53",
      "title": "Without player likenesses, MLB’s online presence during the lockout is… kinda rough",
@@ -255,9 +282,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:24:25.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e969f91e6805e324",
@@ -268,9 +295,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T12:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ca4a7f32584c5dbe",
@@ -1547,33 +1574,6 @@
      "author": "Ken Rosenthal",
      "publishedAt": "2026-12-01T12:55:08.723Z",
      "firstSeenAt": "2026-12-02T07:14:22.360Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "f320fd6c87528a3d",
-     "title": "Elias on Orioles’ pre-lockout moves, Robert, starters; Albernaz on infielders moving to outfield #Orioles",
-     "url": "https://bsky.app/profile/richdubroffmlb.bsky.social/post/3n3m2yrkq7c2f",
-     "sourceId": "bsky-richdubroffmlb.bsky.social",
-     "sourceName": "Rich Dubroff",
-     "sourceKind": "reporter",
-     "author": "Rich Dubroff",
-     "publishedAt": "2026-12-01T10:46:34.000Z",
-     "firstSeenAt": "2026-12-02T07:14:22.360Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "b02b981b76b656c4",
-     "title": "Tarik Skubal off MLBPA subcommittee after ‘miscommunication’ day before lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/tarik-skubal-off-mlbpa-subcommittee-015352376.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-01T01:53:52.000Z",
-     "firstSeenAt": "2026-12-01T09:36:19.074Z",
      "role": "primary",
      "status": null,
      "teams": []
@@ -3038,11 +3038,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T12:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "f0c28bcdc9062dbd",
@@ -5877,11 +5877,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T12:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "93615d7a3d7b141e",
@@ -9658,11 +9658,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T15:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "e7c8e6996f9990ae",
@@ -11209,9 +11209,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:24:25.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "6b10842f172b2fe2",
@@ -17792,7 +17792,7 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-06T18:49:10.839Z",
+   "lastActivityAt": "2026-12-07T00:43:49.964Z",
    "items": [
     {
      "id": "a583b2c7bb6a58f6",
@@ -19387,11 +19387,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:11:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "d85512cb9e846f08",
@@ -30585,11 +30585,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:11:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1e3aee3411b73bf7",
@@ -31049,8 +31049,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-02T07:14:22.360Z",
+   "lastActivityAt": "2026-12-07T00:43:49.964Z",
    "items": [
+    {
+     "id": "0d04337af40ea3df",
+     "title": "News from Japan: Bobby Dalbec will return to the Yomiuri Giants next season and play for new manager Hideki Matsui. Dalbec, 31, had a .772 OPS, 25 HR, and 87 RBIs over 135 games for the Giants last season.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3zppvta5k2v",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-12-06T21:02:02.406Z",
+     "firstSeenAt": "2026-12-07T00:43:49.964Z",
+     "teams": [
+      "SF"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "2cdcab85da28c05b",
      "title": "The #BlueJays are acquiring RHP Carson Seymour from the Giants, sources confirm. The Jays are sending LHP Brendan Cellucci. After acquiring Adrian Morejon, Toronto had plenty of LH RPs and plenty of teams interested in them. Jeff Passan and Robert Murray were on it.",
@@ -37518,8 +37534,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-26T03:08:23.624Z",
+   "lastActivityAt": "2026-12-07T00:43:49.964Z",
    "items": [
+    {
+     "id": "ed2520b1bc7f4bf0",
+     "title": "Here’s how dumb the MLB lockout is: The Patriots Instagram account posted a video of Payton Tolle attending the Bills game today with his wife but the Red Sox account can’t.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3zteong422m",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-12-06T22:07:20.738Z",
+     "firstSeenAt": "2026-12-07T00:43:49.964Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6dfc56fc75f00419",
      "title": "Early 2027 Fantasy Baseball Rankings: Elly De La Cruz, Pete Crow-Armstrong and Shohei Ohtani lead Top 300",
@@ -48745,9 +48775,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T12:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4449d011510755df",
@@ -58249,11 +58279,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:11:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "c9d74a6988253e35",
@@ -97140,11 +97170,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T12:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "2c44089e54654017",
@@ -98588,11 +98618,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T15:00:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "135636e5834bdf33",
@@ -98686,9 +98716,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:24:25.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f05f6a5279c6b3a7",
@@ -98699,11 +98729,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:11:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -98727,8 +98757,37 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-06T13:11:00.000Z",
      "firstSeenAt": "2026-12-06T18:49:10.839Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
+     ]
+    }
+   ]
+  },
+  "player-666915": {
+   "id": "player-666915",
+   "type": "player",
+   "subject": "Bobby Dalbec",
+   "mlbamId": 666915,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-07T00:43:49.964Z",
+   "lastActivityAt": "2026-12-07T00:43:49.964Z",
+   "items": [
+    {
+     "id": "0d04337af40ea3df",
+     "title": "News from Japan: Bobby Dalbec will return to the Yomiuri Giants next season and play for new manager Hideki Matsui. Dalbec, 31, had a .772 OPS, 25 HR, and 87 RBIs over 135 games for the Giants last season.",
+     "url": "https://bsky.app/profile/peteabeglobe.bsky.social/post/3n3zppvta5k2v",
+     "sourceId": "bsky-peteabeglobe.bsky.social",
+     "sourceName": "Peter Abraham",
+     "sourceKind": "reporter",
+     "author": "Peter Abraham",
+     "publishedAt": "2026-12-06T21:02:02.406Z",
+     "firstSeenAt": "2026-12-07T00:43:49.964Z",
+     "teams": [
+      "SF"
      ],
      "role": "mention",
      "status": null
@@ -98741,414 +98800,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"3e8ba7bab1e0c83d1892d74b4c2fb048\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"19fa21aee14f56932abf730937532ee3\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"f49bbc2433e26a7555954d1f37e5a1e4\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"ebf0c5ad2bbeb3764de410882f27d1fa\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"83b3bbfff41e520e296b4ef8d41f344e\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"bbfef35fe0eb28f7e71f668065268af8\""
+   "etag": "W/\"b432d2ab2258c8772cb236739c18e1c1\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"8155b1a30e6dc6e42a9b2a613928817b\""
+   "etag": "W/\"861d5ece3f645b1f54198b24a7ffdc7e\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"b0764beeb298634abc104048cf5e6427\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"37d763d9da4a0d6d229876eb439c4577\""
+   "etag": "W/\"503ca3ab8d3efffd43c6e223f2e1b158\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"2ad6cef55bd57805154358c1f9f674c9\""
+   "etag": "W/\"e6653df4bfd7c2ba02e9f9127ad68775\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"482d4af55b7831d2a8f974b57def615b\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"bb88b5a2ac05b76b3dbc1fe821285d07\""
+   "etag": "W/\"69006706fd61fd50f1ea4f8da8107aeb\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"8cbd485ac527979946329e3a41d1c1fb\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"bf9b07bcea557d9f9dddd7715c66bf65\""
+   "etag": "W/\"57e75c28020b9fb00399d8fb8d38d5ca\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"a8d0f553a1927cb17e12ef58366ab90f\""
+   "etag": "W/\"15facc27f0cd2ec48d07edd60cfaab50\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"49273a73ad40736a48978272741ab117\""
+   "etag": "W/\"8d49ca8ecffc1f52f13191b465fb57d0\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"c1cf79866ca76afd25774003882657b8\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"e06bc40e6f8cc6af64a6c51991cbc0ff\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"e46d4a27d15edf0e8ec3b4333924dab6\""
+   "etag": "W/\"25845b989f94b8b666c24f08805db504\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"96624522ea41b58f29bae0b8299bcac4\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"e1c33002b8bdf5552fa4eab00ba9970d\""
+   "etag": "W/\"9f98f7937d37ec1c3b58ded887b947ed\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"256ffe575e539f9dc46386657bed953a\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"69bc83daf45f2e931adf2d659f8a45e6\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"6ac5dcd6fd4827118b3af91e592f6967\""
+   "etag": "W/\"30c7d38ecab04ba5bcec039000d85398\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"ae378288356524125dd457b9290db016\""
+   "etag": "W/\"dcdb90ad1f004b5333243dbbad212f78\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
-   "etag": "W/\"8d0a62cbca99d62c6b6763f0e250db0f\""
+   "etag": "W/\"667cbfd4dd4c70e5138812228149af49\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"2ca87ea7ee7b8931c185791aaeaacf44\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null,
    "etag": "W/\"9bb0ec229bfef0d5205042ea31bf2eea\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-12-06T10:25:51.348Z",
-   "lastError": "HTTP 500",
-   "lastModified": "Sun, 06 Dec 2026 10:25:52 GMT"
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
+   "lastError": null,
+   "lastModified": "Mon, 07 Dec 2026 00:43:51 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-06T18:49:10.839Z",
+   "lastSuccessAt": "2026-12-07T00:43:49.964Z",
    "lastError": null
   }
  }
