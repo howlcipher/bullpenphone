@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T19:51:11.608Z",
+ "updatedAt": "2026-12-09T04:22:36.638Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,47 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-08T19:51:11.608Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "73ab61fdee3bb5ca",
+     "title": "Billy Wagner tells The Post the ‘unfair’ basis of owners’ salary cap demand during MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/billy-wagner-tells-post-unfair-231555073.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T23:15:55.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "edcf63ef7f883448",
      "title": "What’s Left with Latest Royals Signing + Fact-Checking Lockout Claims!",
@@ -255,9 +294,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cdc702088d085646",
@@ -268,9 +307,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f51732b485f2bef4",
@@ -282,9 +321,9 @@
      "author": "Rich Dubroff",
      "publishedAt": "2026-12-08T10:47:03.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "b62dc08980953995",
@@ -1530,46 +1569,6 @@
      "role": "primary",
      "status": null,
      "teams": []
-    },
-    {
-     "id": "3c43c5c74daf0eb5",
-     "title": "MLB lockout to begin at 12:01 a.m. on Wednesday #Orioles",
-     "url": "https://bsky.app/profile/richdubroffmlb.bsky.social/post/3n3njol2xic2a",
-     "sourceId": "bsky-richdubroffmlb.bsky.social",
-     "sourceName": "Rich Dubroff",
-     "sourceKind": "reporter",
-     "author": "Rich Dubroff",
-     "publishedAt": "2026-12-02T00:41:58.000Z",
-     "firstSeenAt": "2026-12-02T07:14:22.360Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "76d2b28776e81442",
-     "title": "Major League Baseball owners to lockout players at midnight",
-     "url": "https://sports.yahoo.com/general/articles/major-league-baseball-owners-lockout-003804503.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-02T00:38:04.000Z",
-     "firstSeenAt": "2026-12-02T07:14:22.360Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "e54c89ec383b8014",
-     "title": "MLB locks out its players in salary cap fight that risks 2027 season",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-says-locking-players-advancing-003616209.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-02T00:36:16.000Z",
-     "firstSeenAt": "2026-12-02T07:14:22.360Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
     }
    ]
   },
@@ -2648,8 +2647,21 @@
    "status": "Linked",
    "statusAt": "2026-11-12T12:34:47.764Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-07T22:44:24.404Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "080f8187971da60c",
      "title": "Cubs BCB This Morning: What about the free agents who didn’t sign before the lockout?",
@@ -3044,11 +3056,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T17:59:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "d7324e43af1a4f19",
@@ -3059,11 +3071,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T12:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "940e29a736ec19d2",
@@ -4614,9 +4626,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "940e29a736ec19d2",
@@ -6022,11 +6034,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T12:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "940e29a736ec19d2",
@@ -6279,11 +6291,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "10fa7c0c466e580a",
@@ -7516,11 +7528,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:28:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3c38d2ed92ebd9f8",
@@ -7705,11 +7717,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "8115a8ba3c607776",
@@ -8517,9 +8529,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "7111652c8dd8222b",
@@ -8871,11 +8883,11 @@
      "author": "Jen McCaffrey",
      "publishedAt": "2026-12-08T14:33:51.597Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "BOS"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "31ecb766a3746520",
@@ -9112,11 +9124,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8e7c1a172c25802a",
@@ -9127,9 +9139,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e71d18e641654754",
@@ -9972,11 +9984,11 @@
      "author": "Becca Weinberg",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "bf0eb7dfb720b59b",
@@ -14354,8 +14366,21 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-07T22:44:24.404Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "080f8187971da60c",
      "title": "Cubs BCB This Morning: What about the free agents who didn’t sign before the lockout?",
@@ -15043,11 +15068,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "64e2b6b8d9cd9fa9",
@@ -15059,11 +15084,11 @@
      "author": "Shawn Coleman",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "b2a6f1eb50bb7a9c",
@@ -15678,11 +15703,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "e9b7552f47616996",
@@ -15693,11 +15718,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:30:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "ee47aacf21fa5fbe",
@@ -16032,11 +16057,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:30:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f3ecd7a0b49b37b6",
@@ -16659,11 +16684,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "72f28df21c42395a",
@@ -17117,11 +17142,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "b2486d688b35e566",
@@ -18316,8 +18341,21 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-08T19:51:11.608Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "73ab61fdee3bb5ca",
+     "title": "Billy Wagner tells The Post the ‘unfair’ basis of owners’ salary cap demand during MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/billy-wagner-tells-post-unfair-231555073.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T23:15:55.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8e7c1a172c25802a",
      "title": "Fantasy Baseball Shortstop Breakdown: CJ Abrams' breakout, Kevin McGonigle's arrival, and more",
@@ -18327,9 +18365,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "3649dc98b0427982",
@@ -18340,11 +18378,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:28:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f3ecd7a0b49b37b6",
@@ -19737,21 +19775,6 @@
      "teams": [
       "NYM"
      ]
-    },
-    {
-     "id": "415c536e476ba5a7",
-     "title": "Goldschmidt a Met, Yankees bolster bullpen as MLB free agency heats up: Rumors and updates",
-     "url": "https://sports.yahoo.com/articles/paul-goldschmidt-joins-mets-mlb-154323825.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-23T15:43:23.000Z",
-     "firstSeenAt": "2026-11-23T22:46:03.100Z",
-     "role": "mention",
-     "status": null,
-     "teams": [
-      "NYY"
-     ]
     }
    ]
   },
@@ -19902,11 +19925,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:28:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "f05f6a5279c6b3a7",
@@ -21458,11 +21481,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "2514702482c24c19",
@@ -21505,11 +21528,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b1104779ff90de06",
@@ -26164,9 +26187,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1e34f83719f14c0c",
@@ -26744,11 +26767,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b262fc6418c06981",
@@ -28254,11 +28277,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "cb0320af75c0452a",
@@ -28391,11 +28414,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d85512cb9e846f08",
@@ -30405,11 +30428,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8063d675ef41ff48",
@@ -31265,8 +31288,21 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T23:58:05.846Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-06T18:49:10.839Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f05f6a5279c6b3a7",
      "title": "Dodgers notes: Edwin Díaz, Zack Kelly, gondola project",
@@ -38106,9 +38142,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "b9eaa8ed51fcd77e",
@@ -43409,8 +43445,21 @@
    "status": "Interest",
    "statusAt": "2026-11-15T17:39:41.045Z",
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-12-07T22:44:24.404Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "080f8187971da60c",
      "title": "Cubs BCB This Morning: What about the free agents who didn’t sign before the lockout?",
@@ -43976,9 +44025,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "c2536b53f7b456e6",
@@ -44710,11 +44759,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "43c32134a5d14ff1",
@@ -45500,8 +45549,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T00:50:47.030Z",
-   "lastActivityAt": "2026-12-05T12:48:18.181Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "b9e0fa58cefcd9a5",
      "title": "Around the Empire: MLBPA ready for two-year lockout if owners force it",
@@ -50313,11 +50375,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:28:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4afdb6f2ceb925da",
@@ -51708,9 +51770,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e005df903900917b",
@@ -51722,11 +51784,11 @@
      "author": "Becca Weinberg",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e9b7552f47616996",
@@ -51737,11 +51799,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:30:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d7324e43af1a4f19",
@@ -51752,11 +51814,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T12:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8f7d182bcc0386d8",
@@ -54459,9 +54521,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "2dff65b21cfa8570",
@@ -55631,11 +55693,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "2f95c810e9c15e38",
@@ -58507,11 +58569,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8063d675ef41ff48",
@@ -61028,11 +61090,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "6598e45ae88fd68d",
@@ -61491,11 +61553,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "eeac91bf6d828b95",
@@ -62486,11 +62548,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e9eddf16ba72882a",
@@ -63820,8 +63882,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-11T23:32:23.064Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "fc2ffde8cd48391f",
      "title": "Chris Martin has officially retired",
@@ -64770,11 +64845,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e9eddf16ba72882a",
@@ -65710,8 +65785,21 @@
    "status": "Interest",
    "statusAt": "2026-11-11T23:32:23.064Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-12T12:34:47.764Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "82db3ee827dc228c",
      "title": "Mets checked in on A.J. Minter as their interest in reliever market ramps up",
@@ -67532,11 +67620,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e9eddf16ba72882a",
@@ -68712,11 +68800,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a93077dafaf44275",
@@ -69696,11 +69784,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5da617038bd50883",
@@ -69881,9 +69969,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:05:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "6f111f01524767ac",
@@ -71788,11 +71876,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "1a6c513c893da0e1",
@@ -74937,8 +75025,21 @@
    "status": "Linked",
    "statusAt": "2026-11-21T08:53:04.320Z",
    "firstSeenAt": "2026-11-17T02:35:48.691Z",
-   "lastActivityAt": "2026-12-02T07:14:22.360Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "350fb8991fa8955e",
+     "title": "Lockout Boil: HOF News, Player Markets, Latest Lockout News, More",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-hof-news-player-000809801.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-09T00:08:09.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "00241f1e3ba054f6",
      "title": "Giants sign Kenley Jansen, were not shopping Rafael Devers before lockout",
@@ -85896,11 +85997,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8063d675ef41ff48",
@@ -89426,11 +89527,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "6409d4eec36babe5",
@@ -90127,8 +90228,21 @@
    "status": "Unclassified",
    "statusAt": "2026-11-23T22:46:03.100Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-11-30T20:43:10.395Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
    "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1e3aee3411b73bf7",
      "title": "Jake Cousins back with Dodgers on minor league deal, per report",
@@ -91162,11 +91276,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "9fffee0f2f3abc22",
@@ -91236,11 +91350,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0ac3d5b547296377",
@@ -91568,11 +91682,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b1a754852217312d",
@@ -95351,11 +95465,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8063d675ef41ff48",
@@ -96954,11 +97068,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "05122b9a8c4ebea9",
@@ -97261,11 +97375,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T14:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "fd8c00b8a452314c",
@@ -97556,11 +97670,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:30:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "08654eab27c4d91a",
@@ -97676,11 +97790,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b0ff899c83efe055",
@@ -98872,9 +98986,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a0629a5bd969e2a0",
@@ -99961,11 +100075,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T16:00:05.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CIN"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a0629a5bd969e2a0",
@@ -100574,11 +100688,11 @@
      "author": "Becca Weinberg",
      "publishedAt": "2026-12-08T15:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "ee47aacf21fa5fbe",
@@ -100645,11 +100759,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "64e2b6b8d9cd9fa9",
@@ -100661,11 +100775,11 @@
      "author": "Shawn Coleman",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -100689,11 +100803,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:31:01.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -100717,11 +100831,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:28:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -100745,11 +100859,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -100773,9 +100887,191 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-08T13:00:00.000Z",
      "firstSeenAt": "2026-12-08T19:51:11.608Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
+     ]
+    }
+   ]
+  },
+  "player-695238": {
+   "id": "player-695238",
+   "type": "player",
+   "subject": "Will Wagner",
+   "mlbamId": 695238,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "73ab61fdee3bb5ca",
+     "title": "Billy Wagner tells The Post the ‘unfair’ basis of owners’ salary cap demand during MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/billy-wagner-tells-post-unfair-231555073.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T23:15:55.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-641541": {
+   "id": "player-641541",
+   "type": "player",
+   "subject": "Jon Duplantier",
+   "mlbamId": 641541,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-547172": {
+   "id": "player-547172",
+   "type": "player",
+   "subject": "Tony Wolters",
+   "mlbamId": 547172,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-605131": {
+   "id": "player-605131",
+   "type": "player",
+   "subject": "Austin Barnes",
+   "mlbamId": 605131,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-608334": {
+   "id": "player-608334",
+   "type": "player",
+   "subject": "Carson Fulmer",
+   "mlbamId": 608334,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-606162": {
+   "id": "player-606162",
+   "type": "player",
+   "subject": "Yefry Ramírez",
+   "mlbamId": 606162,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-542513": {
+   "id": "player-542513",
+   "type": "player",
+   "subject": "Tomás Telis",
+   "mlbamId": 542513,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-09T04:22:36.638Z",
+   "lastActivityAt": "2026-12-09T04:22:36.638Z",
+   "items": [
+    {
+     "id": "1a3cfd8e7d9f7537",
+     "title": "With MLB lockout in place, minor league contracts can still be signed",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-place-minor-league-201100264.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-08T20:11:00.000Z",
+     "firstSeenAt": "2026-12-09T04:22:36.638Z",
+     "teams": [],
      "role": "mention",
      "status": null
     }
@@ -100787,414 +101083,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"147726ed17bf6a7bab1eaf0634ae4d8e\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"aaa3b6aa90aded5e3bbab7d715580c73\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"10294554252eb6475a44c6c3146bfa43\""
+   "etag": "W/\"3dd0d77f1e7b8ba1d36575e1df277b3c\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"26a65ab428948d956046400fe415fca5\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"3a3afc75b1e9cbc34ca177e16269e240\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"5886e0d69249d8b0f09f4e27d8720d7c\""
+   "etag": "W/\"a2d7c051fc4eb44d49c3474316a2cf81\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"614694d2b6149c7c0410c568a8953ece\""
+   "etag": "W/\"8889b6ea2a79efa128b838a153b996d5\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"9c4d185b4e4b6d1b20ea4098a9bd92b2\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"d7da24be0d91b07bc585e3e70a85399c\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"ded2083c2dfc8b4b4d98b94269e88a90\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"e884ef4db2d3c2890d65fb96b042a15b\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"fa0a377484a32f1c07f58a97c48e8983\""
+   "etag": "W/\"653178624f43dc553b3410fa38bd5c49\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"fe954e3686e5d13a4fd88e5f7eff1206\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"384408f1abe14222475d120c3537f475\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"d278b3af97571f0c2395f9562e315871\""
+   "etag": "W/\"cc807c1a6e57d349c3a40a44f533bd16\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"841bfc8ab14225225efa4aa9c43c9f4f\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"b1159cd48068c4efcc4e7a5e11b9d5db\""
+   "etag": "W/\"0140100525ac24f9010a9e3b33776fd5\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"77477ecc2ec98b2a5ebf8d4b1d93a314\""
+   "etag": "W/\"8405d3dd2d22b7abe21a34ddf068d69b\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"fcd1440e1bd509ba7bd12082d8791e20\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"e2ed22a9768c6d9d637ba0c76d775b8e\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"00ab83fa26535c1fc67c3838b24ec3f6\""
+   "etag": "W/\"34a51e318b5e08d9fe8de13ff6f65115\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"f97e6018b15ca033b0fec08389ce71bf\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"c6376782d750ea756056e6d4db1f255f\""
+   "etag": "W/\"4d98849cf8f9663ff047967f13f48fbf\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"dae53cffb0014f07af648d1d2dc6af8f\""
+   "etag": "W/\"e53bd88a9a6abc692a3039c7fbbcef54\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"9e4027b843f419028a969e4e4a674d02\""
+   "etag": "W/\"58cc5c6d26bc5753cbda77285051545b\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "etag": "W/\"0cefbea0bb90f4fde8f8867b5cc7961f\""
+   "etag": "W/\"59341621415f7be934dadaabbe420caf\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"03b396c0af6298d513cb7b9a45a401b8\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
    "etag": "W/\"309748c175185ecfe7a39ee46b826d24\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null,
-   "lastModified": "Tue, 08 Dec 2026 19:51:13 GMT"
+   "lastModified": "Wed, 09 Dec 2026 04:22:37 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-08T19:51:11.608Z",
+   "lastSuccessAt": "2026-12-09T04:22:36.638Z",
    "lastError": null
   }
  }
