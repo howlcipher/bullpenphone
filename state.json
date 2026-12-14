@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T10:08:28.622Z",
+ "updatedAt": "2026-12-14T01:54:37.995Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-13T10:08:28.622Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "54f9d6c073491243",
      "title": "MLB’s misguided lockout strategy is not ‘for the fans’",
@@ -1542,19 +1555,6 @@
      "sourceName": "Yahoo Sports",
      "sourceKind": "news",
      "publishedAt": "2026-12-02T19:48:23.000Z",
-     "firstSeenAt": "2026-12-03T09:05:27.776Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "6930a346b286858c",
-     "title": "Why this MLB All-Star says lockout talks have been a 'sham'",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-star-says-lockout-talks-191252668.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-02T19:12:52.000Z",
      "firstSeenAt": "2026-12-03T09:05:27.776Z",
      "role": "primary",
      "status": null,
@@ -3077,8 +3077,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-11T00:35:16.559Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "fe745f7b711415ba",
+     "title": "Phillies news: Opening Day, Rob Manfred, Jon Daniels",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-opening-day-rob-120000558.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T12:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "cb109b3252742bfe",
      "title": "Phillies News: Cole Hamels, Aaron Rowand, Emmanuel Clase",
@@ -10181,8 +10196,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-12T23:25:57.532Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "0c6b228b96a05948",
+     "title": "Mariners News: Rafael Montero, Agustín Ramírez, and Ryan Borucki",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-rafael-montero-agust-150000429.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "4501cc05726220be",
      "title": "Mariners News: Dylan Moore, Rob Refsnyder, and Leo Cárdenas",
@@ -11827,8 +11857,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-06T18:49:10.839Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "8bd2da38f56d0b53",
      "title": "Without player likenesses, MLB’s online presence during the lockout is… kinda rough",
@@ -15402,11 +15445,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:01:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "309d7755d1497ef7",
@@ -16071,8 +16114,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-08T19:51:11.608Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "015a2cf45de89624",
+     "title": "Mets Morning News: Somehow, Rafael Montero returned",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-somehow-rafael-133033988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:30:33.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "42b23bf09acc62dd",
      "title": "Where are they now? Looking at where some former Mets signed this offseason",
@@ -18748,7 +18806,7 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-13T10:08:28.622Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
     {
      "id": "b36b7a991e63dd6a",
@@ -31750,8 +31808,21 @@
    "status": "Unclassified",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-04T06:57:46.318Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "fa6cc6d2119d9d11",
      "title": "Mariners News: José Caballero, Carson Benge, and Triston Casas",
@@ -31901,8 +31972,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-05T21:49:44.651Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e8a3310545b07cc1",
      "title": "Red Sox roster moves: Activated Triston Casas, Kutter Crawford, Zack Kelly, Johan Oviedo, Eduardo Rivera, Justin Slaten, and Eli White off the 60-day IL. Then DFA'd Kelly and Rivera. The 40-man roster is at 40.",
@@ -32386,8 +32470,21 @@
    "status": "Unclassified",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-05T21:49:44.651Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f2aac8b682d451d2",
      "title": "News: The Red Sox picked up Garrett Whitlock’s option, as expected, maintaining continuity in a couple of ways. www.bostonglobe.com/2026/11/01/s...",
@@ -42284,8 +42381,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-11-26T21:53:06.536Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "015a2cf45de89624",
+     "title": "Mets Morning News: Somehow, Rafael Montero returned",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-somehow-rafael-133033988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:30:33.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "941797b206fa75b4",
      "title": "Braves News: Starting pitching market, labor angst, more",
@@ -42404,8 +42516,23 @@
    "status": "Interest",
    "statusAt": "2026-11-17T02:35:48.691Z",
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-12-04T06:57:46.318Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "015a2cf45de89624",
+     "title": "Mets Morning News: Somehow, Rafael Montero returned",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-somehow-rafael-133033988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:30:33.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d519494e0160c6e5",
      "title": "Talking Nats, the looming lockout and what comes next with Grant Paulsen",
@@ -54242,8 +54369,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-09T19:44:35.174Z",
-   "lastActivityAt": "2026-11-30T20:43:10.395Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6feb84515f4a1a03",
      "title": "Red Sox News & Links: Isiah Kiner-Falefa signs with A's, Sox retain no free agents from 2026 team",
@@ -54402,8 +54542,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-09T19:44:35.174Z",
-   "lastActivityAt": "2026-11-21T16:27:47.728Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "d98584ca3cbece5a",
+     "title": "The lockout leads to Red Sox medical blackout",
+     "url": "https://sports.yahoo.com/mlb/articles/lockout-leads-red-sox-medical-145155179.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T14:51:55.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3427c47172c1645e",
      "title": "Red Sox trade Johan Oviedo for some reason I can’t quite figure out",
@@ -62021,8 +62174,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T09:27:02.687Z",
-   "lastActivityAt": "2026-11-11T09:27:02.687Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "0c6b228b96a05948",
+     "title": "Mariners News: Rafael Montero, Agustín Ramírez, and Ryan Borucki",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-rafael-montero-agust-150000429.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "49488caf194a4944",
      "title": "Dodgers hire former Marlins hitting coach to fill surprise staff vacancy",
@@ -69607,11 +69775,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:01:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "aef748b7271efac7",
@@ -77471,8 +77639,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-17T19:47:04.141Z",
-   "lastActivityAt": "2026-11-17T19:47:04.141Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "82bf8cf31dd31a3a",
+     "title": "Could Pirates re-sign Gregory Soto?",
+     "url": "https://sports.yahoo.com/mlb/articles/could-pirates-sign-gregory-soto-130000080.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "PIT"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f68ecd31ad3f2659",
      "title": "Three easy free agents the Pirates should sign",
@@ -79907,12 +80090,29 @@
    "type": "player",
    "subject": "Gregory Soto",
    "mlbamId": 642397,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "PIT"
+   ],
+   "status": "Linked",
+   "statusAt": "2026-12-14T01:54:37.995Z",
    "firstSeenAt": "2026-11-18T01:53:23.659Z",
-   "lastActivityAt": "2026-11-18T01:53:23.659Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "82bf8cf31dd31a3a",
+     "title": "Could Pirates re-sign Gregory Soto?",
+     "url": "https://sports.yahoo.com/mlb/articles/could-pirates-sign-gregory-soto-130000080.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "PIT"
+     ],
+     "role": "primary",
+     "status": "Linked"
+    },
     {
      "id": "05a5da3f1303cafa",
      "title": "Braves claim RHP Cameron Foster, protect pitchers Cedric De Grandpre and Davis Polo from Rule 5 Draft",
@@ -104642,8 +104842,38 @@
    "status": "Unclassified",
    "statusAt": "2026-12-12T23:25:57.532Z",
    "firstSeenAt": "2026-12-12T23:25:57.532Z",
-   "lastActivityAt": "2026-12-12T23:25:57.532Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
    "items": [
+    {
+     "id": "0c6b228b96a05948",
+     "title": "Mariners News: Rafael Montero, Agustín Ramírez, and Ryan Borucki",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-rafael-montero-agust-150000429.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "015a2cf45de89624",
+     "title": "Mets Morning News: Somehow, Rafael Montero returned",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-somehow-rafael-133033988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:30:33.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "f4fdb82fb30ddcb4",
      "title": "Mets reuniting with former top prospect Rafael Montero on minor league contract",
@@ -104839,11 +105069,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:01:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "ATL"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "051561394e8191c8",
@@ -105150,11 +105380,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:00:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     }
    ]
   },
@@ -105178,11 +105408,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:00:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -105206,8 +105436,92 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-13T05:00:00.000Z",
      "firstSeenAt": "2026-12-13T10:08:28.622Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
+     ]
+    }
+   ]
+  },
+  "player-621366": {
+   "id": "player-621366",
+   "type": "player",
+   "subject": "Ryan Borucki",
+   "mlbamId": 621366,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-14T01:54:37.995Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
+   "items": [
+    {
+     "id": "0c6b228b96a05948",
+     "title": "Mariners News: Rafael Montero, Agustín Ramírez, and Ryan Borucki",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-rafael-montero-agust-150000429.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-621114": {
+   "id": "player-621114",
+   "type": "player",
+   "subject": "Ryan Burr",
+   "mlbamId": 621114,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-14T01:54:37.995Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
+   "items": [
+    {
+     "id": "0c6b228b96a05948",
+     "title": "Mariners News: Rafael Montero, Agustín Ramírez, and Ryan Borucki",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-rafael-montero-agust-150000429.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T15:00:00.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-702501": {
+   "id": "player-702501",
+   "type": "player",
+   "subject": "Eli Serrano",
+   "mlbamId": 702501,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-14T01:54:37.995Z",
+   "lastActivityAt": "2026-12-14T01:54:37.995Z",
+   "items": [
+    {
+     "id": "015a2cf45de89624",
+     "title": "Mets Morning News: Somehow, Rafael Montero returned",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-morning-news-somehow-rafael-133033988.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-13T13:30:33.000Z",
+     "firstSeenAt": "2026-12-14T01:54:37.995Z",
+     "teams": [
+      "NYM"
      ],
      "role": "mention",
      "status": null
@@ -105220,414 +105534,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"e6eda5896068dec2188f1aaaf3175cc7\""
+   "etag": "W/\"135f217e7812e427cdde2ad03dd1e337\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"b795af007e2d5f49e815f621f84159e7\""
+   "etag": "W/\"a650628e518ff2a890120abd55e861a3\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"3492f6344e93d0a0169e6971f853495c\""
+   "etag": "W/\"dac62f73f1b3ed3a43dc4073aaf5186e\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"3652fae4bc566f8bc72f710d03b613fe\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"b818082b94997063bdcb880b9391ac3f\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"5f547f353a987b439126d1f67580b798\""
+   "etag": "W/\"ebb3d3bfe90c849efb9967d3453e80fe\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"77eaffcbe986b627a16e02fb51b595d2\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"1c8561022c0c0ee18ced07e39a257898\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"43de78526581749677c4bc5114d5723b\""
+   "etag": "W/\"f373635ad274dfaa0d30d9855d40ef6d\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"8c45da0e61f6bfef25493f86a8c9ac7c\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"9d8c7039ce402bb09e811722015e3b43\""
+   "etag": "W/\"659415d945ba59381d927f5bb1da43f8\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"470999869e816b49cc092b6b02bd05ad\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"70b2daa33a078f950b01f205c8082fef\""
+   "etag": "W/\"32a14cc89d3cf92bff02713a0a586846\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"abbb9407745f8631e7a8b6539ee12da6\""
+   "etag": "W/\"9012e8c51a0d69b4cdc9e09ce6f58185\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"a2d508fc074f9ec448a66e2def3eaaa6\""
+   "etag": "W/\"4b0d866cfde5b4f04b3001e95168dadf\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"62427b15f48d571dde07da0d34c3866a\""
+   "etag": "W/\"9a299599729c7dbc9c450f7c91cc3069\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"98a8bf1cb84681dd058bea5e7ca592e0\""
+   "etag": "W/\"e766fcaa7b77d462ba8e1a156bfb7374\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"a1864189872fa36c2ab26330495ead81\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"10f34bc80cddb65ccc45075ce5d34aee\""
+   "etag": "W/\"d977dd1c6427e4d296424da5365f3646\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"9071f0a7a3375ba524019817c8efc220\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"067b55e82a9d7826944bc285c05f0a53\""
+   "etag": "W/\"36493a8431a25517d6fc0bd1af1b23e9\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"fbb56bc66efbc62e0f16d5583f721b31\""
+   "etag": "W/\"164499aaa345d030d8acc53c9b0910a2\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"5059db6e245b71384fde5cf6786b0835\""
+   "etag": "W/\"524ea0e480853b4297bde017c5d44319\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"6cc4a585b032acc0f201fbdd88bf9d93\""
+   "etag": "W/\"5660eeab22798bc6f7e156e5b0c34506\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"8bb34f1b32e12352b68e2113c20396e7\""
+   "etag": "W/\"70b7928b296862c15e73d08da48cdf8a\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"4107bcffd7af2fe3c8935778d4312eef\""
+   "etag": "W/\"ed9dd687f671313b5e9b4c474e90e6c7\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "etag": "W/\"285e605ab00ca9643751bb464e6b24b1\""
+   "etag": "W/\"2273e8cc555733c23ad96c910f74e73d\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
    "etag": "W/\"f9f2b295afb0de513be1036552e0baac\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null,
-   "lastModified": "Sun, 13 Dec 2026 10:08:29 GMT"
+   "lastModified": "Mon, 14 Dec 2026 01:54:39 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-13T10:08:28.622Z",
+   "lastSuccessAt": "2026-12-14T01:54:37.995Z",
    "lastError": null
   }
  }
