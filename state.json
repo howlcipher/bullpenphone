@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T16:46:28.407Z",
+ "updatedAt": "2026-12-18T20:50:49.928Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -244,8 +244,35 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T16:46:28.407Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "4bce94e1931e26a4",
+     "title": "Dodgers’ $34 million signing reveals chaotic final hours before MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-34-million-signing-reveals-201634734.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T20:16:34.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "a669a42bc69d3cc2",
      "title": "Friday Rockpile: Rockies Peterson dedicated to following Flood’s legacy in MLBPA’s fight against salary cap",
@@ -255,9 +282,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e07714e726ae08be",
@@ -268,9 +295,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e3d3f7e19853d9e9",
@@ -281,9 +308,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:48:02.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "85376f98e8113017",
@@ -294,9 +321,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:09:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0b9b9637dddb1be5",
@@ -307,9 +334,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f21516a7313a5b2b",
@@ -320,9 +347,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "3f8754700079f0ac",
@@ -1531,32 +1558,6 @@
      "role": "primary",
      "status": null,
      "teams": []
-    },
-    {
-     "id": "135636e5834bdf33",
-     "title": "Chicago Cubs news — Lockout, Pitching machine, PCA, Charlie Brown",
-     "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-lockout-pitching-130000680.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-05T13:00:00.000Z",
-     "firstSeenAt": "2026-12-05T20:57:32.493Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "4449d011510755df",
-     "title": "Orioles news: MLB and MLBPA both prepare for lengthy lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/orioles-news-mlb-mlbpa-both-130000036.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-05T13:00:00.000Z",
-     "firstSeenAt": "2026-12-05T20:57:32.493Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
     }
    ]
   },
@@ -1582,9 +1583,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:48:02.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "0c1df224cc8d31d1",
@@ -9631,8 +9632,22 @@
    "status": "Linked",
    "statusAt": "2026-11-05T21:49:44.651Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-16T23:31:48.773Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "11f5b9e95b4faadd",
      "title": "Tampa Bay Rays offseason snapshot: Did the Rays overachieve in 2026? And can they do it again in 2027?",
@@ -10546,11 +10561,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "614297abf18624c5",
@@ -16782,8 +16797,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-14T01:54:37.995Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "1fe85ffbe429d30b",
+     "title": "Know at least one other team had expressed interest in talking to Frawley about jobs this winter. Now he replaces Andy Green atop Mets player development system.",
+     "url": "https://bsky.app/profile/chelseajanes.bsky.social/post/3n4xsiowk5k2k",
+     "sourceId": "bsky-chelseajanes.bsky.social",
+     "sourceName": "Chelsea Janes",
+     "sourceKind": "reporter",
+     "author": "Chelsea Janes",
+     "publishedAt": "2026-12-18T20:11:33.671Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "015a2cf45de89624",
      "title": "Mets Morning News: Somehow, Rafael Montero returned",
@@ -19503,8 +19534,35 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T16:46:28.407Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "4bce94e1931e26a4",
+     "title": "Dodgers’ $34 million signing reveals chaotic final hours before MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-34-million-signing-reveals-201634734.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T20:16:34.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a669a42bc69d3cc2",
      "title": "Friday Rockpile: Rockies Peterson dedicated to following Flood’s legacy in MLBPA’s fight against salary cap",
@@ -19514,9 +19572,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f43b1800bce509fe",
@@ -19527,11 +19585,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e6bc8e2cc881cb1b",
@@ -19542,11 +19600,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a4fb211dd3ed40cf",
@@ -20889,35 +20947,6 @@
      "teams": [
       "BAL"
      ]
-    },
-    {
-     "id": "deeafe1cb1a2bcc5",
-     "title": "nypost.com/2026/11/24/s... No team had more pressure to win in 2027 than the Mets -- and then they added the largest pitching contract ever and Tarik Skubal.",
-     "url": "https://bsky.app/profile/joelsherman.bsky.social/post/3n32vriy2js2g",
-     "sourceId": "bsky-joelsherman.bsky.social",
-     "sourceName": "Joel Sherman",
-     "sourceKind": "reporter",
-     "author": "Joel Sherman",
-     "publishedAt": "2026-11-24T14:57:46.603Z",
-     "firstSeenAt": "2026-11-24T18:11:50.744Z",
-     "role": "primary",
-     "status": "Unclassified",
-     "teams": [
-      "NYM"
-     ]
-    },
-    {
-     "id": "c3401ef6720b3371",
-     "title": "Anticipation builds as Padres remain quiet in free agency",
-     "url": "https://sports.yahoo.com/articles/anticipation-builds-padres-remain-quiet-143000320.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-11-24T14:30:00.000Z",
-     "firstSeenAt": "2026-11-24T18:11:50.744Z",
-     "role": "mention",
-     "status": null,
-     "teams": []
     }
    ]
   },
@@ -21503,8 +21532,22 @@
    "status": "Interest",
    "statusAt": "2026-11-14T02:14:58.875Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T16:46:28.407Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e6bc8e2cc881cb1b",
      "title": "How Dodgers pitcher Clay Holmes is tackling key offseason after 'whirlwind' signing",
@@ -21514,11 +21557,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f7ee37ba73d2f2b9",
@@ -28875,9 +28918,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "6ea9ebb42c9926d6",
@@ -28946,9 +28989,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "d311d7b3b6aba2a2",
@@ -29950,8 +29993,21 @@
    "status": "Unclassified",
    "statusAt": "2026-12-01T09:36:19.074Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T16:46:28.407Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "4bce94e1931e26a4",
+     "title": "Dodgers’ $34 million signing reveals chaotic final hours before MLB lockout",
+     "url": "https://sports.yahoo.com/mlb/articles/dodgers-34-million-signing-reveals-201634734.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T20:16:34.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e6bc8e2cc881cb1b",
      "title": "How Dodgers pitcher Clay Holmes is tackling key offseason after 'whirlwind' signing",
@@ -29961,11 +30017,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "4c8eb00cfaf5d6fe",
@@ -32597,9 +32653,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "780183eaa33e1762",
@@ -38004,11 +38060,11 @@
      "author": "Jeff Jones",
      "publishedAt": "2026-12-18T14:18:44.914Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "STL"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "59b4b8cbd853427a",
@@ -45748,11 +45804,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "0d7e0f84b8498241",
@@ -46789,9 +46845,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "181c99808f14394e",
@@ -48867,11 +48923,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "824bb1e5b060f818",
@@ -49008,11 +49064,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "3b2e69d4e54ababb",
@@ -51818,8 +51874,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-11-18T18:15:01.035Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "870543ed26fa2200",
      "title": "Wednesday Rockpile: A complete look back at the Rockies’ 2021 offseason lockout",
@@ -58270,9 +58340,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "169562b468dcb87d",
@@ -58542,9 +58612,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "6ea9ebb42c9926d6",
@@ -59159,8 +59229,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-12-08T19:51:11.608Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "42b23bf09acc62dd",
      "title": "Where are they now? Looking at where some former Mets signed this offseason",
@@ -59382,8 +59466,22 @@
    "status": "Interest",
    "statusAt": "2026-11-12T20:23:24.566Z",
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-12-18T11:09:08.206Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "cf06d2650d0df098",
      "title": "Pirates linked to Ketel Marte trade with Diamondbacks",
@@ -61298,9 +61396,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a583b2c7bb6a58f6",
@@ -61416,8 +61514,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-10T22:35:18.324Z",
-   "lastActivityAt": "2026-12-17T16:47:27.592Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a4e9b96b693d7c87",
      "title": "Elephant Rumblings: Should A’s Fans Be Rooting For A Salary Cap?",
@@ -64834,9 +64946,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "21398274f850edce",
@@ -66029,9 +66141,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "275857895be21b4b",
@@ -82070,11 +82182,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d1312b13486fbeab",
@@ -84865,8 +84977,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-18T18:15:01.035Z",
-   "lastActivityAt": "2026-12-16T06:27:29.161Z",
+   "lastActivityAt": "2026-12-18T20:50:49.928Z",
    "items": [
+    {
+     "id": "df51ceab7210881c",
+     "title": "Payroll isn't everything: Examining MLB spending by all 30 teams across the previous CBA",
+     "url": "https://sports.yahoo.com/mlb/article/payroll-isnt-everything-examining-mlb-spending-by-all-30-teams-across-the-previous-cba-192742599.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "author": "Jordan Shusterman",
+     "publishedAt": "2026-12-18T19:25:20.000Z",
+     "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "79359a39a9a6c5c6",
      "title": "Mariners announce 2027 coaching staff",
@@ -93769,11 +93895,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "824bb1e5b060f818",
@@ -93884,11 +94010,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0325be5935788a1b",
@@ -94369,9 +94495,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "16a338bafd2a0017",
@@ -107518,11 +107644,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "85376f98e8113017",
@@ -107533,9 +107659,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:09:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8953308269a079b0",
@@ -109065,9 +109191,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:09:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "2d0f7ea077822c42",
@@ -109697,11 +109823,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T12:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d311d7b3b6aba2a2",
@@ -110892,11 +111018,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -110920,11 +111046,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -110948,9 +111074,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T15:00:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -110974,9 +111100,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -111000,9 +111126,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T14:30:00.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -111026,9 +111152,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T13:48:02.000Z",
      "firstSeenAt": "2026-12-18T16:46:28.407Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   }
@@ -111038,414 +111164,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"9440e588e6dd59846711db84d95b51ea\""
+   "etag": "W/\"c0b9f16fbcf327abbaca4859ab745048\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"09607a1adf48e211e6f35e311e2e20ac\""
+   "etag": "W/\"217342e9cefaebbaa12e8544af39073a\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"9823b5b6aebabc367c000064850ae0a1\""
+   "etag": "W/\"fe204899cfc93a03cdd75547c8055535\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"67b044e8a2ea1713e42327894af999bb\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"fe421b43c683c2fb5f2ca3af3da0d72f\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"948c3435ac0fb5fd29b2ffa6c08ef88a\""
+   "etag": "W/\"52164973888fdc2ef1510f17eab0eb6e\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"9ce997d903740ed59def753b3a6a50e7\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"b7e4446306ed98556d8d15e3e25f44a6\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"86c761ae3d91733a452d734391930a7e\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"72cd821aeb3057eb37b67fe3394ad41b\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"335b1c3294aeba9dcadb0a6e69cd4b83\""
+   "etag": "W/\"bb8361569da2747aea351755a5f4f97d\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"17fff0d8501fbada79dbcdf40e6974b6\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"917606a646a6032efdcf8e880d887614\""
+   "etag": "W/\"eb61fceb2dfc65bb46b110789266ea96\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"b8ab477e1d2e07f1dc9bb03bad62b558\""
+   "etag": "W/\"a0ffb51ac7e3c0ddf001d450208ace29\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"3b7039924d209642467b9875a4f278f4\""
+   "etag": "W/\"eb3a67b00d3c0cace6e28af1185dab03\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"7bd9c8ae718f186dd81202ca81246693\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"e267f55c8355040f099311befa2aa9b9\""
+   "etag": "W/\"e9be7ce50dc28f9a775855be6b6dd19d\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"8ccb2c7d2c586aa8dd68bb1dcf160c30\""
+   "etag": "W/\"e90348c498cf83a7529b51bde19dfecb\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"b98679e1bd15335e22eba6c350115524\""
+   "etag": "W/\"b7d7048ad55964abfde692859b9e9c08\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"6c62161c3a93df9c46eef51562413288\""
+   "etag": "W/\"fbe35bcab270e7edbc2b8ed4888bfd66\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"efe8a90724817ce6448d34f19223c6aa\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"eaa8cee2c50f71abd5c0bbebb78bd0dd\""
+   "etag": "W/\"262c3f533e194ab7a642ae970650cdee\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"c8adf22b7792cdc9465305fd0823d03b\""
+   "etag": "W/\"9459c19edbc723c91e79b48fae5cb7dc\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"e14436a603168ac46ce9f4ef72781c85\""
+   "etag": "W/\"6cf02e76fc11cc39eccc9f02bf9ff15e\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"97f684926eafd125174a96bc5f0dfa08\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"1d7cf95f7d21745f91c22062d1275475\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
    "etag": "W/\"6f693e865ccf68ede992473cfd91f52e\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "etag": "W/\"72cd821aeb3057eb37b67fe3394ad41b\""
+   "etag": "W/\"d3ee7ea8a0e9b30b9407d2f731eba0db\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null,
-   "lastModified": "Fri, 18 Dec 2026 16:46:42 GMT"
+   "lastModified": "Fri, 18 Dec 2026 20:50:51 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-18T16:46:28.407Z",
+   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
    "lastError": null
   }
  }
