@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T20:50:49.928Z",
+ "updatedAt": "2026-12-18T23:57:09.371Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -13,8 +13,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-25T02:28:21.850Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "eb866507176c1534",
+     "title": "Mets promote Tucker Frawley to Andy Green’s old front office role",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-promote-tucker-frawley-andy-234245628.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:42:45.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "9343f56818d0c483",
      "title": "Source: Nate Irving, who was the hitting coach for the AAA Syracuse Mets, is being hired by the Astros to be their assistant hitting coach.",
@@ -244,8 +259,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T20:50:49.928Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "68569c5b53654f6a",
+     "title": "Let’s watch some Ronald Acuña Jr. clips because it’s the holidays and a lockout is going on",
+     "url": "https://sports.yahoo.com/mlb/articles/let-watch-ronald-acu-jr-230000748.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:00:00.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "4bce94e1931e26a4",
      "title": "Dodgers’ $34 million signing reveals chaotic final hours before MLB lockout",
@@ -255,9 +283,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T20:16:34.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "df51ceab7210881c",
@@ -269,9 +297,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a669a42bc69d3cc2",
@@ -1541,19 +1569,6 @@
      "sourceName": "Yahoo Sports",
      "sourceKind": "news",
      "publishedAt": "2026-12-05T14:00:00.000Z",
-     "firstSeenAt": "2026-12-05T20:57:32.493Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "6409d4eec36babe5",
-     "title": "Braves News: Brent Suter review, lockout updates, and more",
-     "url": "https://sports.yahoo.com/mlb/articles/braves-news-brent-suter-review-133441756.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-05T13:34:41.000Z",
      "firstSeenAt": "2026-12-05T20:57:32.493Z",
      "role": "primary",
      "status": null,
@@ -9644,9 +9659,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "11f5b9e95b4faadd",
@@ -16809,11 +16824,11 @@
      "author": "Chelsea Janes",
      "publishedAt": "2026-12-18T20:11:33.671Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "NYM"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "015a2cf45de89624",
@@ -17182,8 +17197,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-15T13:02:06.290Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "eb866507176c1534",
+     "title": "Mets promote Tucker Frawley to Andy Green’s old front office role",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-promote-tucker-frawley-andy-234245628.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:42:45.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "21398274f850edce",
      "title": "New York Mets offseason snapshot: With Tarik Skubal in the fold, can the Mets finally get back to the playoffs?",
@@ -19534,7 +19564,7 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T20:50:49.928Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
     {
      "id": "4bce94e1931e26a4",
@@ -19545,9 +19575,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T20:16:34.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "df51ceab7210881c",
@@ -19559,9 +19589,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a669a42bc69d3cc2",
@@ -21544,9 +21574,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e6bc8e2cc881cb1b",
@@ -30004,9 +30034,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-18T20:16:34.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e6bc8e2cc881cb1b",
@@ -38560,8 +38590,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-15T13:02:06.290Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "eb866507176c1534",
+     "title": "Mets promote Tucker Frawley to Andy Green’s old front office role",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-promote-tucker-frawley-andy-234245628.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:42:45.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "21398274f850edce",
      "title": "New York Mets offseason snapshot: With Tarik Skubal in the fold, can the Mets finally get back to the playoffs?",
@@ -43791,8 +43836,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T15:34:02.667Z",
-   "lastActivityAt": "2026-12-16T06:27:29.161Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "68569c5b53654f6a",
+     "title": "Let’s watch some Ronald Acuña Jr. clips because it’s the holidays and a lockout is going on",
+     "url": "https://sports.yahoo.com/mlb/articles/let-watch-ronald-acu-jr-230000748.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:00:00.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "95e147f8b6ec68d3",
      "title": "Atlanta Braves News: Ronald Acuna Jr., More",
@@ -51886,9 +51944,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "870543ed26fa2200",
@@ -59241,9 +59299,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "42b23bf09acc62dd",
@@ -59478,9 +59536,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cf06d2650d0df098",
@@ -59944,8 +60002,23 @@
    "status": "Unclassified",
    "statusAt": "2026-11-21T21:50:50.554Z",
    "firstSeenAt": "2026-11-10T17:50:09.058Z",
-   "lastActivityAt": "2026-12-15T13:02:06.290Z",
+   "lastActivityAt": "2026-12-18T23:57:09.371Z",
    "items": [
+    {
+     "id": "eb866507176c1534",
+     "title": "Mets promote Tucker Frawley to Andy Green’s old front office role",
+     "url": "https://sports.yahoo.com/mlb/articles/mets-promote-tucker-frawley-andy-234245628.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-18T23:42:45.000Z",
+     "firstSeenAt": "2026-12-18T23:57:09.371Z",
+     "teams": [
+      "NYM"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "21398274f850edce",
      "title": "New York Mets offseason snapshot: With Tarik Skubal in the fold, can the Mets finally get back to the playoffs?",
@@ -61526,9 +61599,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a4e9b96b693d7c87",
@@ -84989,9 +85062,9 @@
      "author": "Jordan Shusterman",
      "publishedAt": "2026-12-18T19:25:20.000Z",
      "firstSeenAt": "2026-12-18T20:50:49.928Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "79359a39a9a6c5c6",
@@ -111164,414 +111237,414 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"c0b9f16fbcf327abbaca4859ab745048\""
+   "etag": "W/\"9440e588e6dd59846711db84d95b51ea\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"217342e9cefaebbaa12e8544af39073a\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"fe204899cfc93a03cdd75547c8055535\""
+   "etag": "W/\"853ca5baa09d672a2b437de460cba3b5\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"67b044e8a2ea1713e42327894af999bb\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"fe421b43c683c2fb5f2ca3af3da0d72f\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"52164973888fdc2ef1510f17eab0eb6e\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"9ce997d903740ed59def753b3a6a50e7\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"b7e4446306ed98556d8d15e3e25f44a6\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"86c761ae3d91733a452d734391930a7e\""
+   "etag": "W/\"6a68ac0966b9ae96025156e32cfd649f\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"72cd821aeb3057eb37b67fe3394ad41b\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"bb8361569da2747aea351755a5f4f97d\""
+   "etag": "W/\"4f2557149064798b24b8429edae872fa\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"17fff0d8501fbada79dbcdf40e6974b6\""
+   "etag": "W/\"b23f37bf871fc44350ed648b2676a9b4\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"eb61fceb2dfc65bb46b110789266ea96\""
+   "etag": "W/\"82c3cb9b41160d95e7df119a84b95387\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"a0ffb51ac7e3c0ddf001d450208ace29\""
+   "etag": "W/\"b8ab477e1d2e07f1dc9bb03bad62b558\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"eb3a67b00d3c0cace6e28af1185dab03\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"7bd9c8ae718f186dd81202ca81246693\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"e9be7ce50dc28f9a775855be6b6dd19d\""
+   "etag": "W/\"cdf3114f4817474477a9a18e2d6a6937\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"e90348c498cf83a7529b51bde19dfecb\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"b7d7048ad55964abfde692859b9e9c08\""
+   "etag": "W/\"2b214a7af0b2017513ddcf5a7cc740b9\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"fbe35bcab270e7edbc2b8ed4888bfd66\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"efe8a90724817ce6448d34f19223c6aa\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"262c3f533e194ab7a642ae970650cdee\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"9459c19edbc723c91e79b48fae5cb7dc\""
+   "etag": "W/\"c8adf22b7792cdc9465305fd0823d03b\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"6cf02e76fc11cc39eccc9f02bf9ff15e\""
+   "etag": "W/\"03456034fff4e12235dbb3dc2ea0f2b0\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "etag": "W/\"97f684926eafd125174a96bc5f0dfa08\""
+   "etag": "W/\"681659d43e967ad21a286972b9272b77\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"1d7cf95f7d21745f91c22062d1275475\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"6f693e865ccf68ede992473cfd91f52e\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
    "etag": "W/\"d3ee7ea8a0e9b30b9407d2f731eba0db\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
    "name": "Fish On First",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null,
-   "lastModified": "Fri, 18 Dec 2026 20:50:51 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:57:11 GMT"
   },
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-18T20:50:49.928Z",
+   "lastSuccessAt": "2026-12-18T23:57:09.371Z",
    "lastError": null
   }
  }
