@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T16:08:58.613Z",
+ "updatedAt": "2026-12-20T20:04:39.595Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -259,7 +259,7 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-20T16:08:58.613Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
     {
      "id": "0d1430ae8fd06279",
@@ -270,9 +270,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T14:45:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cfafa1692b5d2ecb",
@@ -283,9 +283,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "951bffe3227da0ed",
@@ -3155,11 +3155,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "5bb47bfeed7f586b",
@@ -7916,11 +7916,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a4e9b96b693d7c87",
@@ -10620,11 +10620,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T15:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "f1f3913a1e7d1b2a",
@@ -19698,7 +19698,7 @@
    "status": "Interest",
    "statusAt": "2026-11-10T02:25:25.124Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-20T16:08:58.613Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
     {
      "id": "4bce94e1931e26a4",
@@ -21261,11 +21261,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "9e82ce69ca9d0efd",
@@ -29112,9 +29112,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T14:45:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e07714e726ae08be",
@@ -29196,9 +29196,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T14:45:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e07714e726ae08be",
@@ -30239,11 +30239,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "49b6490599b22322",
@@ -32918,9 +32918,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T14:45:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e07714e726ae08be",
@@ -34843,11 +34843,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e1d0ce0ebd3ec55e",
@@ -38241,8 +38241,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-04T06:57:46.318Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d519494e0160c6e5",
      "title": "Talking Nats, the looming lockout and what comes next with Grant Paulsen",
@@ -45078,8 +45093,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-06T21:02:19.929Z",
-   "lastActivityAt": "2026-12-01T09:36:19.074Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "895047086d531fc2",
      "title": "Washington Nationals sign LHP Taylor Hearn from Japan",
@@ -50176,8 +50206,23 @@
    "status": "Talks",
    "statusAt": "2026-11-30T20:43:10.395Z",
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-12-19T15:12:42.698Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "49b6490599b22322",
      "title": "Chicago Cubs news — Jon Lester, Marv Levy, David Peterson, Matthew Boyd, Dansby Swanson",
@@ -57311,9 +57356,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "9fffee0f2f3abc22",
@@ -58539,11 +58584,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4b1dfeb0272bdfbc",
@@ -61077,11 +61122,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d60203970ed816fd",
@@ -65273,13 +65318,29 @@
    "subject": "Foster Griffin",
    "mlbamId": 656492,
    "teams": [
-    "CLE"
+    "CLE",
+    "WSH"
    ],
    "status": "Unclassified",
    "statusAt": "2026-11-26T03:08:23.624Z",
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-12-01T09:36:19.074Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "895047086d531fc2",
      "title": "Washington Nationals sign LHP Taylor Hearn from Japan",
@@ -87697,11 +87758,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T15:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "960e6caee36e2895",
@@ -87712,11 +87773,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "fb02961694eca75d",
@@ -88819,11 +88880,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T13:03:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "LAD"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4c8eb00cfaf5d6fe",
@@ -101017,9 +101078,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T14:45:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8c6a37713587c6b3",
@@ -101136,8 +101197,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-28T20:30:05.004Z",
-   "lastActivityAt": "2026-11-28T20:30:05.004Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
    "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "eec60b12edf3dbab",
      "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
@@ -112159,11 +112235,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T15:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -112187,11 +112263,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T15:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -112215,7 +112291,119 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-20T12:00:00.000Z",
      "firstSeenAt": "2026-12-20T16:08:58.613Z",
-     "teams": [],
+     "role": "mention",
+     "status": null,
+     "teams": []
+    }
+   ]
+  },
+  "player-691776": {
+   "id": "player-691776",
+   "type": "player",
+   "subject": "Josh Hartle",
+   "mlbamId": 691776,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-20T20:04:39.595Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
+   "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-802068": {
+   "id": "player-802068",
+   "type": "player",
+   "subject": "Kendeglys Virguez",
+   "mlbamId": 802068,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-20T20:04:39.595Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
+   "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-814455": {
+   "id": "player-814455",
+   "type": "player",
+   "subject": "Nick Mitchell",
+   "mlbamId": 814455,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-20T20:04:39.595Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
+   "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-600869": {
+   "id": "player-600869",
+   "type": "player",
+   "subject": "Jeimer Candelario",
+   "mlbamId": 600869,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-20T20:04:39.595Z",
+   "lastActivityAt": "2026-12-20T20:04:39.595Z",
+   "items": [
+    {
+     "id": "63e77c8fb0533391",
+     "title": "Foster Griffin was the Washington Nationals best free agent signing in a while",
+     "url": "https://sports.yahoo.com/mlb/articles/foster-griffin-washington-nationals-best-190000160.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-20T19:00:00.000Z",
+     "firstSeenAt": "2026-12-20T20:04:39.595Z",
+     "teams": [
+      "WSH"
+     ],
      "role": "mention",
      "status": null
     }
@@ -112227,202 +112415,202 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"68631c5ba55060d1cc6226e01fae9f01\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"a9d2d2371ab27a488143c6f23bb2f611\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"8e19a51596c12ef50d44546814036e97\""
+   "etag": "W/\"9417d4bc1e73572eca2a9980b200be80\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"67b044e8a2ea1713e42327894af999bb\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"252f8f6c70f971f6fea1180a0d979880\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"1378814760ece9909bc06a2d3d2ddef0\""
+   "etag": "W/\"1a40a03d63e560201fac310b51f096a7\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"026e11d9be86858dd06eaa7f8ac78fc6\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"4b18ef236cf3922c99b23b9a946455ad\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"afbc680cab210197a00ef6c8e95d4459\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"fd91dac177f443c54a607ef3dab48bb6\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"1299ae784e17bdbf2674d19bc3138375\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"17fff0d8501fbada79dbcdf40e6974b6\""
+   "etag": "W/\"95ee2b701da9410fd05488b239d6532e\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"a7d549a2dbeeec3490f9a27333a3d9bf\""
+   "etag": "W/\"f1da0fc8152ecf6a808475fa6adbb746\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"c0a4e3a3456e90c0f2ff0b3c9b80fd42\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"747345e1656082617e9b426f44b7e6da\""
+   "etag": "W/\"de3a36da5cce2148d34907b545911b2a\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"57570eb0e0de2153491861209df571f6\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"5a4356cc5d914347705fa1cbe0e26fa6\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"7b9be44c5b55fb8598eb0e6206bc35be\""
+   "etag": "W/\"eea5db0d7a972261345fd58555f924b1\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"d8b8dc63b2cb9d72ac3d5dcb70b661b1\""
+   "etag": "W/\"dc8dfcbffaf6ec7ffdf224cf59c83eb8\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"5390df804f33de94d4b63404811ae39c\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"d9856f16715bb8a473414ea31da7dc2b\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"2ac9b66ca7f049acc329b7157658db85\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"b19f9584fb5d8508f03bdd5317e512fa\""
+   "etag": "W/\"f27aec2d725d2e97e63f09b7ac883da8\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
-   "etag": "W/\"98dfd4c993f47008dc74648a3bd67d26\""
+   "etag": "W/\"a8d612f9901bac6cd0712e3e150d4fed\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"28ac0edbfedef8285e21443614bebcd5\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"92e9b17885b3792669a833b014de175c\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"6599e37884ea46b6825b442b2f303274\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null,
    "etag": "W/\"d3ee7ea8a0e9b30b9407d2f731eba0db\""
   },
@@ -112436,205 +112624,205 @@
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-20T16:08:58.613Z",
+   "lastSuccessAt": "2026-12-20T20:04:39.595Z",
    "lastError": null
   }
  }
