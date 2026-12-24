@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T14:24:09.689Z",
+ "updatedAt": "2026-12-24T20:04:58.547Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -274,8 +274,22 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-24T14:24:09.689Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "64687aba482ab7a8",
+     "title": "One big challenge of a lockout is keeping the content fresh. Thankfully, holidays provide a respite, because it allows a writer to do things like the annual \"give people gifts\" post. Here's that for your St. Louis Cardinals: words-about-birds.beehiiv.com/p/a-bevy-of-...",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n5gmdhikj22y",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-12-24T17:31:11.723Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "137a9b712a5544ac",
      "title": "Orioles news: Day 23 of the MLB lockout",
@@ -285,9 +299,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "cec3242b2114e122",
@@ -1568,19 +1582,6 @@
      "id": "534f5bf106ff18c3",
      "title": "MLB Lockout Talk: Day 8",
      "url": "https://sports.yahoo.com/general/articles/mlb-lockout-talk-day-8-130000451.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-09T13:00:00.000Z",
-     "firstSeenAt": "2026-12-09T18:06:40.658Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
-    },
-    {
-     "id": "6bc7c23e3dfc2755",
-     "title": "Kansas City Royals news: MLB, MLBPA back to table Thursday",
-     "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-mlb-130000534.html",
      "sourceId": "yahoo",
      "sourceName": "Yahoo Sports",
      "sourceKind": "news",
@@ -3217,11 +3218,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:55:51.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "d3943d9a63eb102d",
@@ -8116,11 +8117,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "43b8dfe5a2fd4fad",
@@ -9290,11 +9291,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "8e7c1a172c25802a",
@@ -9524,9 +9525,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8cd2b0ee676986f9",
@@ -10924,8 +10925,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-23T20:16:17.072Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "b0f606235f863c27",
+     "title": "Mariners News: Heston Kjerstad, Rob Manfred, and Tom Dundon",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-heston-kjerstad-rob-150000856.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "dca01f53060a7dde",
      "title": "Mariners News: Miles Langhorne, Michael Lorenzen, and Pablo Sandoval",
@@ -18220,8 +18236,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-24T00:27:53.319Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "e4924ceed4720cfd",
+     "title": "Reds hire new assistant pitching coach, sign lefties Kolby Allard and Andrew Chafin",
+     "url": "https://sports.yahoo.com/mlb/articles/reds-hire-assistant-pitching-coach-173130656.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T17:31:30.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "9a8d42cf4c46c132",
      "title": "The #reds hired former big league pitcher Nick Wittgren to be their new assistant pitching coach. Also Oscar Marin’s title has changed from bullpen coach to also being assistant pitching coach.",
@@ -27082,9 +27113,9 @@
      "author": "Buster Olney",
      "publishedAt": "2026-12-24T12:36:49.535Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a2b023ea0b0871f7",
@@ -30651,11 +30682,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "76e61ab887516a43",
@@ -30728,11 +30759,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "5025671b9efa2da6",
@@ -31968,11 +31999,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "d3943d9a63eb102d",
@@ -40096,9 +40127,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "48f20b3367bc6401",
@@ -50626,11 +50657,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e310294513a01354",
@@ -50684,11 +50715,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "0ac890605b872d95",
@@ -58716,9 +58747,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8cd2b0ee676986f9",
@@ -60673,9 +60704,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "824bb1e5b060f818",
@@ -68216,11 +68247,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "primary",
+     "status": "Linked",
      "teams": [
       "NYY"
-     ],
-     "role": "primary",
-     "status": "Linked"
+     ]
     },
     {
      "id": "57a51d7dc7507576",
@@ -69605,8 +69636,39 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-12-12T23:25:57.532Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "3abe2f9c7132dac2",
+     "title": "In recent days, the #reds signed righty reliever Bryse Wilson and lefty relievers Andrew Chafin and Kolby Allardto minor league contracts with non-roster invites to big league camp.",
+     "url": "https://bsky.app/profile/msheldon.bsky.social/post/3n5gu7lfaus25",
+     "sourceId": "bsky-msheldon.bsky.social",
+     "sourceName": "Mark Sheldon",
+     "sourceKind": "reporter",
+     "author": "Mark Sheldon",
+     "publishedAt": "2026-12-24T19:52:11.518Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e4924ceed4720cfd",
+     "title": "Reds hire new assistant pitching coach, sign lefties Kolby Allard and Andrew Chafin",
+     "url": "https://sports.yahoo.com/mlb/articles/reds-hire-assistant-pitching-coach-173130656.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T17:31:30.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "62b1f833fafb6985",
      "title": "Twins Minor Transaction Roundup",
@@ -70355,8 +70417,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-11-11T23:32:23.064Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "e4924ceed4720cfd",
+     "title": "Reds hire new assistant pitching coach, sign lefties Kolby Allard and Andrew Chafin",
+     "url": "https://sports.yahoo.com/mlb/articles/reds-hire-assistant-pitching-coach-173130656.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T17:31:30.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "fc2ffde8cd48391f",
      "title": "Chris Martin has officially retired",
@@ -74276,11 +74353,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "4d80fe5b0c6690cf",
@@ -75425,11 +75502,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "b9e0fa58cefcd9a5",
@@ -78955,11 +79032,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "24284e6fa08a6d1b",
@@ -92932,8 +93009,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-21T01:48:16.080Z",
-   "lastActivityAt": "2026-12-24T14:24:09.689Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "b0f606235f863c27",
+     "title": "Mariners News: Heston Kjerstad, Rob Manfred, and Tom Dundon",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-heston-kjerstad-rob-150000856.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "df63a65b7e6a6845",
      "title": "Chicago Cubs news — Justin Steele, Javier Assad, Ryan Yarbrough, Teoscar Hernandez, ZiPS",
@@ -92943,11 +93035,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "49b6490599b22322",
@@ -99390,11 +99482,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "5025671b9efa2da6",
@@ -101585,8 +101677,23 @@
    "status": "Linked",
    "statusAt": "2026-12-23T20:16:17.072Z",
    "firstSeenAt": "2026-11-25T20:40:10.325Z",
-   "lastActivityAt": "2026-12-24T00:27:53.319Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "b0f606235f863c27",
+     "title": "Mariners News: Heston Kjerstad, Rob Manfred, and Tom Dundon",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-heston-kjerstad-rob-150000856.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "c3be0f95f94fa176",
      "title": "Dodgers sign Abraham Toro to minor league deal",
@@ -112497,9 +112604,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ab323498714c1c52",
@@ -114896,12 +115003,30 @@
    "type": "player",
    "subject": "Bryse Wilson",
    "mlbamId": 669060,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "CIN"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-12-24T20:04:58.547Z",
    "firstSeenAt": "2026-12-19T22:02:32.995Z",
-   "lastActivityAt": "2026-12-19T22:02:32.995Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "3abe2f9c7132dac2",
+     "title": "In recent days, the #reds signed righty reliever Bryse Wilson and lefty relievers Andrew Chafin and Kolby Allardto minor league contracts with non-roster invites to big league camp.",
+     "url": "https://bsky.app/profile/msheldon.bsky.social/post/3n5gu7lfaus25",
+     "sourceId": "bsky-msheldon.bsky.social",
+     "sourceName": "Mark Sheldon",
+     "sourceKind": "reporter",
+     "author": "Mark Sheldon",
+     "publishedAt": "2026-12-24T19:52:11.518Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "1509fe9fe2210e4d",
      "title": "Reds bolster minor league depth with signings of Bryse Wilson, Will Brennan, Alejo Lopez",
@@ -115900,11 +116025,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "e310294513a01354",
@@ -116291,8 +116416,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-12-24T00:27:53.319Z",
-   "lastActivityAt": "2026-12-24T00:27:53.319Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "e4924ceed4720cfd",
+     "title": "Reds hire new assistant pitching coach, sign lefties Kolby Allard and Andrew Chafin",
+     "url": "https://sports.yahoo.com/mlb/articles/reds-hire-assistant-pitching-coach-173130656.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T17:31:30.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "CIN"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9a8d42cf4c46c132",
      "title": "The #reds hired former big league pitcher Nick Wittgren to be their new assistant pitching coach. Also Oscar Marin’s title has changed from bullpen coach to also being assistant pitching coach.",
@@ -116382,8 +116522,23 @@
    "status": "Unclassified",
    "statusAt": "2026-12-24T06:38:05.031Z",
    "firstSeenAt": "2026-12-24T06:38:05.031Z",
-   "lastActivityAt": "2026-12-24T06:38:05.031Z",
+   "lastActivityAt": "2026-12-24T20:04:58.547Z",
    "items": [
+    {
+     "id": "b0f606235f863c27",
+     "title": "Mariners News: Heston Kjerstad, Rob Manfred, and Tom Dundon",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-heston-kjerstad-rob-150000856.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "firstSeenAt": "2026-12-24T20:04:58.547Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6994c411334d7210",
      "title": "Emmanuel Rivera reportedly signs minor league deal with Seattle Mariners",
@@ -116421,11 +116576,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -116449,11 +116604,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T13:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "CHC"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -116477,9 +116632,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -116503,9 +116658,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     }
    ]
   },
@@ -116529,11 +116684,11 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-24T12:00:00.000Z",
      "firstSeenAt": "2026-12-24T14:24:09.689Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "NYY"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   }
@@ -116543,202 +116698,202 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"80fc33dea4e7faa337cf813aa8cbd600\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"834b02da97ce1edce7044ff967ede256\""
+   "etag": "W/\"74bc27dfce54cd07bcbf174e157fbfb8\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"09f6ddf82c4b8fc303f74a93e010e8ee\""
+   "etag": "W/\"d6095a950c0e7cd68040ae69073f6590\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"3ac761a02a8eb3f66670abac95dc5da9\""
+   "etag": "W/\"183db46945ac482d8f42483b8b5c8f93\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"5ccc151aad88f68737e64b8e7043ad0d\""
+   "etag": "W/\"f9ba1703e3335f8ec42faf5e0e001210\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"5372a2cba91e0b3305b8a5cecbf3a00c\""
+   "etag": "W/\"c7b3f406a0e48a9abe07199293d44dab\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"2e665f516ea9982476905040a7d10ced\""
+   "etag": "W/\"2a721fe594259e0969fe8e082d4c3ff7\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"e81475624576d63e221fec358f0b6f68\""
+   "etag": "W/\"b6d866a874725d743f3a3d08c395ca38\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"54eff34c85744fe501b3c9eda84c9aaa\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"db990367ec503c3a7000a1ec802e07b8\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"52f72617f2ce29203b93a898780d8ff4\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"94b39df37d7b67afa8cf91a022f4911d\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"20c950808a05057fe597e27bec27b897\""
+   "etag": "W/\"5c1004a23d66bfd0f49c27e7f55663ac\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"b1cd0d986394ae1b44134e29f2df078f\""
+   "etag": "W/\"ae3e53a672c3f73ab752071ef9710dc7\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"6c85ec24dcc202de3521ed5cab7f9582\""
+   "etag": "W/\"c7b3f406a0e48a9abe07199293d44dab\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"c5abfe4c08987ee74f3fe0d77d8ec41d\""
+   "etag": "W/\"183db46945ac482d8f42483b8b5c8f93\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"1e48ab7b50395ab89eb53e6f5e251cd6\""
+   "etag": "W/\"88e27e575bd2f36b2de0a9bdca4a28c3\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"0e5eccff3d1d52d104c7ff93b88763ee\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"0e6c278ad9602ee5309dd4be69cb4b71\""
+   "etag": "W/\"a1a38861f8f71f5cddbab50441764e9a\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"7dd9f12b8c114afa2b449969b7df0d7d\""
+   "etag": "W/\"75a76cda6bea50b18189525274ca19cd\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"9607984e564ca6dee9d3c2916b298687\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"bd1ba2b3e0be06d932277010f822ae92\""
+   "etag": "W/\"e72df50b23f727f55a81d01f6019900f\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"f8a9859047b1bce95cf3f8d25584efc2\""
+   "etag": "W/\"3d8e6464260e521fa074a9a6f0da28b8\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"96db262fc0ab00a940bad2892f72fdcb\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"5be6ee7b1a4033d823d21828f8dabd8b\""
+   "etag": "W/\"183db46945ac482d8f42483b8b5c8f93\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"bec56f4b4848d11bb2ccfe5666768a8b\""
+   "etag": "W/\"afe939b7ee7c76b60ee499757db650fa\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
-   "etag": "W/\"a3d8523ebfcf16476bf80c9d02d70742\""
+   "etag": "W/\"d7ee3804d294f4bef2f68076349f5241\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null,
    "etag": "W/\"9006cc39bee14d51868611155351dab6\""
   },
@@ -116752,205 +116907,205 @@
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-24T14:24:09.689Z",
+   "lastSuccessAt": "2026-12-24T20:04:58.547Z",
    "lastError": null
   }
  }
