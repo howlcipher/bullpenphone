@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T07:18:57.383Z",
+ "updatedAt": "2026-12-28T17:57:49.636Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -274,8 +274,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-28T07:18:57.383Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "d885b2e600c95cfd",
+     "title": "MLB Lockout Talk: Day 27",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-talk-day-27-130000933.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T13:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "aef789cceed55d1d",
      "title": "Yankees news: Imagining moves when the lockout ends",
@@ -285,9 +298,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "50086b04a5bee8dd",
@@ -1577,19 +1590,6 @@
      "role": "primary",
      "status": null,
      "teams": []
-    },
-    {
-     "id": "f545eb851255f419",
-     "title": "Three players the Washington Nationals should consider signing next year if there is a salary floor",
-     "url": "https://sports.yahoo.com/mlb/articles/three-players-washington-nationals-consider-191500052.html",
-     "sourceId": "yahoo",
-     "sourceName": "Yahoo Sports",
-     "sourceKind": "news",
-     "publishedAt": "2026-12-10T19:15:00.000Z",
-     "firstSeenAt": "2026-12-11T00:35:16.559Z",
-     "role": "primary",
-     "status": null,
-     "teams": []
     }
    ]
   },
@@ -1604,8 +1604,23 @@
    "status": "Linked",
    "statusAt": "2026-11-29T01:33:59.414Z",
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T16:46:28.407Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "0068141a6aa0aff4",
+     "title": "Atlanta Braves News: Favorite Games of 2026, More",
+     "url": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-favorite-games-134125009.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T13:41:25.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e3d3f7e19853d9e9",
      "title": "Braves News: Another MLB, MLBPA meeting, Mauricio Dubón, and more",
@@ -3207,8 +3222,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-26T16:14:21.393Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "25726ca2ccb1befd",
      "title": "Phillies news: Joey Wendle, Chris Bassitt, prospects",
@@ -4023,8 +4053,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-27T16:32:14.521Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "2344eb9e689a6917",
      "title": "Mets Morning News: All is calm, all is Voit",
@@ -6165,8 +6210,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-11-05T21:49:44.651Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e894310cc702867b",
      "title": "Phillies don't extend qualifying offer to Alec Bohm as free agency opens",
@@ -8550,8 +8608,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-11T15:42:58.578Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "643b5d7df5775547",
      "title": "Yankees Potential Free Agent Target: Brooks Raley",
@@ -8606,8 +8677,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-04T06:57:46.318Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "1d6932709f1fbe63",
      "title": "Let’s look at the current free agent landscape",
@@ -9353,8 +9437,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-24T14:24:09.689Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "eb36d7b6e548e63d",
+     "title": "Counting down to the end of 2026 with the top Nationals stories of the year, beginning with CJ Abrams, who was one of the best offensive players in baseball, was told he was switching positions and was (and will continue to be) subject to trade rumors. natsjournal.com/p/top-storie...",
+     "url": "https://bsky.app/profile/markzuckerman.bsky.social/post/3n5qehxrte22b",
+     "sourceId": "bsky-markzuckerman.bsky.social",
+     "sourceName": "Mark Zuckerman",
+     "sourceKind": "reporter",
+     "author": "Mark Zuckerman",
+     "publishedAt": "2026-12-28T14:37:10.454Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "30dee9246c8c83dd",
      "title": "Yankees Potential Free Agent Target: J.P. Crawford",
@@ -11011,8 +11111,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-27T16:32:14.521Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "581f425a117c0d6a",
+     "title": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "96bfa5cefaf7ffe6",
      "title": "Mariners News: Maikel Garcia, Joe Dillon, and the Toronto Blue Jays",
@@ -14908,8 +15023,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-17T16:47:27.592Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a4e9b96b693d7c87",
      "title": "Elephant Rumblings: Should A’s Fans Be Rooting For A Salary Cap?",
@@ -16652,8 +16782,39 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-27T09:31:57.337Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "0068141a6aa0aff4",
+     "title": "Atlanta Braves News: Favorite Games of 2026, More",
+     "url": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-favorite-games-134125009.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T13:41:25.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": null
+    },
+    {
+     "id": "d03b17ce3dbef810",
+     "title": "Braves News: Favorite Games of 2026, More",
+     "url": "https://www.batterypower.com/atlanta-braves-news/143593/braves-news-favorite-games-of-2026-more",
+     "sourceId": "sbn-atl",
+     "sourceName": "Battery Power",
+     "sourceKind": "fansite",
+     "author": "Shawn Coleman",
+     "publishedAt": "2026-12-28T13:41:25.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "39c03c89c1d9fbfc",
      "title": "Braves News: Top prospects, holidays, more",
@@ -26513,8 +26674,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-18T05:02:46.410Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "8e9528b4c444e9dd",
      "title": "What would you think of a designated free agency signing period?",
@@ -38730,8 +38904,24 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2026-12-12T07:51:40.198Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "eb36d7b6e548e63d",
+     "title": "Counting down to the end of 2026 with the top Nationals stories of the year, beginning with CJ Abrams, who was one of the best offensive players in baseball, was told he was switching positions and was (and will continue to be) subject to trade rumors. natsjournal.com/p/top-storie...",
+     "url": "https://bsky.app/profile/markzuckerman.bsky.social/post/3n5qehxrte22b",
+     "sourceId": "bsky-markzuckerman.bsky.social",
+     "sourceName": "Mark Zuckerman",
+     "sourceKind": "reporter",
+     "author": "Mark Zuckerman",
+     "publishedAt": "2026-12-28T14:37:10.454Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "WSH"
+     ],
+     "role": "primary",
+     "status": null
+    },
     {
      "id": "e60bf5c0b22284c3",
      "title": "The Washington Nationals $410 million stadium plan is short on details",
@@ -50743,9 +50933,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "4d80fe5b0c6690cf",
@@ -52289,8 +52479,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-07T18:16:15.660Z",
-   "lastActivityAt": "2026-12-17T16:47:27.592Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a4e9b96b693d7c87",
      "title": "Elephant Rumblings: Should A’s Fans Be Rooting For A Salary Cap?",
@@ -56776,9 +56981,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ac94338509605567",
@@ -58911,8 +59116,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-09T19:44:35.174Z",
-   "lastActivityAt": "2026-12-23T07:04:38.202Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "0068141a6aa0aff4",
+     "title": "Atlanta Braves News: Favorite Games of 2026, More",
+     "url": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-favorite-games-134125009.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T13:41:25.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "3109850cf0c4a341",
      "title": "Braves News: Chris Sale season review, Marcell Ozuna’s future, and more",
@@ -70219,8 +70439,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T17:21:50.204Z",
-   "lastActivityAt": "2026-12-25T19:01:57.226Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "581f425a117c0d6a",
+     "title": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "163c45ca71e422e0",
      "title": "Mets Morning News: Hey, Santa Claus",
@@ -71015,8 +71265,38 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-12-24T20:04:58.547Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "581f425a117c0d6a",
+     "title": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "e4924ceed4720cfd",
      "title": "Reds hire new assistant pitching coach, sign lefties Kolby Allard and Andrew Chafin",
@@ -73134,8 +73414,21 @@
    "status": "Interest",
    "statusAt": "2026-11-11T23:32:23.064Z",
    "firstSeenAt": "2026-11-11T23:32:23.064Z",
-   "lastActivityAt": "2026-12-11T15:42:58.578Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "643b5d7df5775547",
      "title": "Yankees Potential Free Agent Target: Brooks Raley",
@@ -73665,8 +73958,21 @@
    "status": "Interest",
    "statusAt": "2026-11-12T12:34:47.764Z",
    "firstSeenAt": "2026-11-12T12:34:47.764Z",
-   "lastActivityAt": "2026-12-27T16:32:14.521Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "2344eb9e689a6917",
      "title": "Mets Morning News: All is calm, all is Voit",
@@ -76130,9 +76436,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "30dee9246c8c83dd",
@@ -77923,8 +78229,23 @@
    "status": "Unclassified",
    "statusAt": "2026-12-16T17:31:12.947Z",
    "firstSeenAt": "2026-11-14T15:43:44.040Z",
-   "lastActivityAt": "2026-12-23T14:47:53.722Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "d3943d9a63eb102d",
      "title": "Phillies news: Aidan Miller, Chris Bassitt, Paul Skenes",
@@ -85679,9 +86000,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f43b1800bce509fe",
@@ -86683,8 +87004,21 @@
    "status": "Linked",
    "statusAt": "2026-12-14T01:54:37.995Z",
    "firstSeenAt": "2026-11-18T01:53:23.659Z",
-   "lastActivityAt": "2026-12-14T01:54:37.995Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "82bf8cf31dd31a3a",
      "title": "Could Pirates re-sign Gregory Soto?",
@@ -91353,8 +91687,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-20T04:04:38.581Z",
-   "lastActivityAt": "2026-11-20T04:04:38.581Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "581f425a117c0d6a",
+     "title": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "22cceba21f90c645",
      "title": "Rockies reportedly acquire pitchers Luis Castillo and Davis Martin from White Sox",
@@ -97781,9 +98130,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f43b1800bce509fe",
@@ -99868,8 +100217,21 @@
    "status": "Linked",
    "statusAt": "2026-12-15T13:02:06.290Z",
    "firstSeenAt": "2026-11-23T22:46:03.100Z",
-   "lastActivityAt": "2026-12-15T13:02:06.290Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "16d6e73aec625856",
      "title": "Yankees Potential Free Agent Target: Sean Newcomb",
@@ -102487,8 +102849,23 @@
    "status": "Linked",
    "statusAt": "2026-12-23T20:16:17.072Z",
    "firstSeenAt": "2026-11-25T20:40:10.325Z",
-   "lastActivityAt": "2026-12-25T12:41:45.251Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "e61d097fbed9e9c3",
+     "title": "Phillies news: J.T. Realmuto, Paul Skenes, Heston Kjerstad",
+     "url": "https://sports.yahoo.com/mlb/articles/phillies-news-j-t-realmuto-120000483.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "PHI"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "ce24a780606f1450",
      "title": "Orioles news: Kjerstad, Sugano find new teams",
@@ -107089,8 +107466,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-30T20:43:10.395Z",
-   "lastActivityAt": "2026-11-30T20:43:10.395Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "0ac890605b872d95",
      "title": "A’s Finally Make a Move, Sign Isiah Kiner-Falefa Ahead of MLB Lockout",
@@ -110303,8 +110695,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-12-04T15:49:54.154Z",
-   "lastActivityAt": "2026-12-04T15:49:54.154Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "6f708b48cfa12267",
      "title": "Elephant Rumblings: MLB Lockout, A’s Prospects and George Valera",
@@ -111511,8 +111918,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-12-08T19:51:11.608Z",
-   "lastActivityAt": "2026-12-08T19:51:11.608Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "0068141a6aa0aff4",
+     "title": "Atlanta Braves News: Favorite Games of 2026, More",
+     "url": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-favorite-games-134125009.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T13:41:25.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATL"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "9f25cce4b3af1eae",
      "title": "Atlanta Braves News: Austin Riley, more",
@@ -115363,8 +115785,23 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-12-17T16:47:27.592Z",
-   "lastActivityAt": "2026-12-17T16:47:27.592Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "a4e9b96b693d7c87",
      "title": "Elephant Rumblings: Should A’s Fans Be Rooting For A Salary Cap?",
@@ -115722,9 +116159,9 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "e07714e726ae08be",
@@ -117471,8 +117908,24 @@
    "status": "Unclassified",
    "statusAt": "2026-12-24T00:27:53.319Z",
    "firstSeenAt": "2026-12-24T00:27:53.319Z",
-   "lastActivityAt": "2026-12-25T19:01:57.226Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "29621e2bf670f4d0",
+     "title": "If there's an archetype in which the Cardinals have a great deal of depth, it's glove-first, bat-left CF. That's what makes last week's minor league signing of James Outman worth dissecting, and it might say a lot about their 2027 development plans: words-about-birds.beehiiv.com/p/what-one-m...",
+     "url": "https://bsky.app/profile/jmjones.bsky.social/post/3n5qmo4nyak2y",
+     "sourceId": "bsky-jmjones.bsky.social",
+     "sourceName": "Jeff Jones",
+     "sourceKind": "reporter",
+     "author": "Jeff Jones",
+     "publishedAt": "2026-12-28T17:03:46.850Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "STL"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "4cd51979c6febd1b",
      "title": "Mariners News: Stuart Fairchild, Abraham Toro, and Tomoyuki Sugano",
@@ -117560,8 +118013,21 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-12-24T14:24:09.689Z",
-   "lastActivityAt": "2026-12-24T14:24:09.689Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "2279c226150bebc6",
+     "title": "Which of these free agent left handed relievers is a good fit for the Phillies",
+     "url": "https://sports.yahoo.com/mlb/articles/free-agent-left-handed-relievers-160000450.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T16:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [],
+     "role": "mention",
+     "status": null
+    },
     {
      "id": "df63a65b7e6a6845",
      "title": "Chicago Cubs news — Justin Steele, Javier Assad, Ryan Yarbrough, Teoscar Hernandez, ZiPS",
@@ -117748,12 +118214,29 @@
    "type": "player",
    "subject": "John Brebbia",
    "mlbamId": 605154,
-   "teams": [],
-   "status": null,
-   "statusAt": null,
+   "teams": [
+    "ATH"
+   ],
+   "status": "Unclassified",
+   "statusAt": "2026-12-28T17:57:49.636Z",
    "firstSeenAt": "2026-12-27T09:31:57.337Z",
-   "lastActivityAt": "2026-12-27T09:31:57.337Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
    "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "primary",
+     "status": "Unclassified"
+    },
     {
      "id": "39c03c89c1d9fbfc",
      "title": "Braves News: Top prospects, holidays, more",
@@ -117877,7 +118360,119 @@
      "sourceKind": "news",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "firstSeenAt": "2026-12-28T07:18:57.383Z",
-     "teams": [],
+     "role": "mention",
+     "status": null,
+     "teams": []
+    }
+   ]
+  },
+  "player-621550": {
+   "id": "player-621550",
+   "type": "player",
+   "subject": "Patrick Wisdom",
+   "mlbamId": 621550,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-28T17:57:49.636Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
+   "items": [
+    {
+     "id": "581f425a117c0d6a",
+     "title": "Mariners News: Boston Smith, Andrew Chafin, and Patrick Wisdom",
+     "url": "https://sports.yahoo.com/mlb/articles/mariners-news-boston-smith-andrew-150000403.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "SEA"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-661531": {
+   "id": "player-661531",
+   "type": "player",
+   "subject": "Brian Serven",
+   "mlbamId": 661531,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-28T17:57:49.636Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
+   "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-671732": {
+   "id": "player-671732",
+   "type": "player",
+   "subject": "Lawrence Butler",
+   "mlbamId": 671732,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-28T17:57:49.636Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
+   "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
+     "role": "mention",
+     "status": null
+    }
+   ]
+  },
+  "player-682052": {
+   "id": "player-682052",
+   "type": "player",
+   "subject": "Jacob Lopez",
+   "mlbamId": 682052,
+   "teams": [],
+   "status": null,
+   "statusAt": null,
+   "firstSeenAt": "2026-12-28T17:57:49.636Z",
+   "lastActivityAt": "2026-12-28T17:57:49.636Z",
+   "items": [
+    {
+     "id": "ac362c301ada8b2f",
+     "title": "Elephant Rumblings: A’s Add John Brebbia on Minor League Deal",
+     "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-add-john-brebbia-150000693.html",
+     "sourceId": "yahoo",
+     "sourceName": "Yahoo Sports",
+     "sourceKind": "news",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
+     "firstSeenAt": "2026-12-28T17:57:49.636Z",
+     "teams": [
+      "ATH"
+     ],
      "role": "mention",
      "status": null
     }
@@ -117889,204 +118484,204 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"f95e75350e1d97ac4ae8bf0f9d5c75f7\""
+   "etag": "W/\"4fd40c8574f9794d63ec626dc7b03d3e\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"e17c60a3c041e8d56628bc2c6b936bd3\""
+   "etag": "W/\"307e42d7582d540d3d2182455bd66c98\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"0228db7522d043e070dbb553cfb1ec0a\""
+   "etag": "W/\"6060028960180dd02f538a9709143d38\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"39facbb2d527ee076171c0c11b71706f\""
+   "etag": "W/\"cc1c192dd38c4507ebe41bb05d8010f7\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"9921b67f6c90ec0800579c5d04305684\""
+   "etag": "W/\"91f083c06932af2ea95dcb84e12b388b\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"5da3a94066bd33d07cb50d3136069e86\""
+   "etag": "W/\"c98ea3cdef680d8f111cc32b6a3a06b9\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
    "etag": "W/\"d20447e194fb0d9789c98081f9e423bc\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
    "etag": "W/\"5eeb1b0d2e4c439c28aad2b08cab1383\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"95a88a14d050c2e818d080e8e14677ca\""
+   "etag": "W/\"767d109550b69491eec7127c0c188eac\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"054579d78a3fc8f7a9de85210d308543\""
+   "etag": "W/\"562dea3f854fe8a82d15d42e9f4a00e6\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"9d9161c387f155417cc1244f1b91a067\""
+   "etag": "W/\"2e7e25874205c59d944bcf26b263eec9\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"94b39df37d7b67afa8cf91a022f4911d\""
+   "etag": "W/\"cd15ddbed228e3ad46a92d12848d986d\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"0623d5cff1d9e1b29efdb414b440ae16\""
+   "etag": "W/\"18a4f43c66616e9e8327229eee2c0a7a\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"de79f0f75b9be77537ede4a32fa19c1a\""
+   "etag": "W/\"6060028960180dd02f538a9709143d38\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"1fb966bf446a142256e64bf6bc4c1d90\""
+   "etag": "W/\"9401b4047a99ee45b1f65e6ea38dc349\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"1826383e1540563184155b400a6b33b4\""
+   "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"8499fc1e367d6df37df99e7747922219\""
+   "etag": "W/\"fe0879230e16f6377698aef021cd3790\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
    "etag": "W/\"f13cbfe7eb9404aaf79180d7668a7f6e\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"ed8a31dfdbd93980c399b2e715746b82\""
+   "etag": "W/\"43c3fb7ca819d58df4f6a720dc009d14\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
    "etag": "W/\"f87f8d017f3cd6ff30b77fd37648e57f\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"e110bd5412e5bf594d6807cdde166c01\""
+   "etag": "W/\"9401b4047a99ee45b1f65e6ea38dc349\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
    "etag": "W/\"0582319165f8c8c0e4ae441a55d12d68\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"92d54725d863db9e3964b673c906db51\""
+   "etag": "W/\"750cbd8c117d147cea8c0f0a7ff1ab85\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"347ba91b86644d706a4185f03511a108\""
+   "etag": "W/\"2b3e3ceb086c95cc854adc19d6a01087\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"ae059c1f531bfba44ac697d01ef523ad\""
+   "etag": "W/\"3c82aba88fc189214bcb5d625c72c50c\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"856f0fec4198f3227952a7eb6d52624e\""
+   "etag": "W/\"c2fcc329ae455ba0d5f8fbc7af956632\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"2c6e57811e42bfadaa986f0342096b1c\""
+   "etag": "W/\"ce63cf1f5f4f405db27fba163ff4c206\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null,
-   "etag": "W/\"fb69785a2431a3e071cba0c99755d3d2\""
+   "etag": "W/\"d41bcacc13f605f17ad70f2f20ff7c0b\""
   },
   "fishonfirst": {
    "id": "fishonfirst",
@@ -118098,205 +118693,205 @@
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2026-12-28T07:18:57.383Z",
+   "lastSuccessAt": "2026-12-28T17:57:49.636Z",
    "lastError": null
   }
  }
