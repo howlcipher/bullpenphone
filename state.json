@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T15:44:41.153Z",
+ "updatedAt": "2027-01-01T21:50:35.205Z",
  "threads": {
   "staff-nym": {
    "id": "staff-nym",
@@ -274,7 +274,7 @@
    "status": null,
    "statusAt": null,
    "firstSeenAt": "2026-11-05T21:49:44.651Z",
-   "lastActivityAt": "2027-01-01T15:44:41.153Z",
+   "lastActivityAt": "2027-01-01T21:50:35.205Z",
    "items": [
     {
      "id": "8217089b1ee07044",
@@ -285,9 +285,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:05:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "b3f6a523bf78efae",
@@ -298,9 +298,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "primary",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "676134e3bf0a97fe",
@@ -3249,11 +3249,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T12:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "PHI"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "db834bbe1ddeb3e9",
@@ -10038,11 +10038,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T11:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PIT"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "82895c053008051b",
@@ -11226,11 +11226,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "ddd6066c9447ba45",
@@ -18476,9 +18476,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8cf7125554360c1d",
@@ -20958,9 +20958,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "ce66383e79f94604",
@@ -23013,11 +23013,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "706db464062659ed",
@@ -29182,9 +29182,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "a583b2c7bb6a58f6",
@@ -43074,11 +43074,11 @@
      "author": "Quincy Wheeler",
      "publishedAt": "2027-01-01T13:38:25.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "primary",
+     "status": null,
      "teams": [
       "CLE"
-     ],
-     "role": "primary",
-     "status": null
+     ]
     },
     {
      "id": "93b324b580081c04",
@@ -46445,11 +46445,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "f81c8fbad975a09d",
@@ -60323,11 +60323,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "a1d40a342f0cd1d5",
@@ -63849,9 +63849,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "8cf7125554360c1d",
@@ -72841,9 +72841,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "676134e3bf0a97fe",
@@ -74585,9 +74585,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "f4daf1b99635a27c",
@@ -74855,9 +74855,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "d5bc38d926d0f817",
@@ -89323,11 +89323,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     },
     {
      "id": "ddd6066c9447ba45",
@@ -91537,9 +91537,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:05:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "6684c846901702c9",
@@ -91935,11 +91935,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T11:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "primary",
+     "status": "Unclassified",
      "teams": [
       "PIT"
-     ],
-     "role": "primary",
-     "status": "Unclassified"
+     ]
     },
     {
      "id": "ef8c335ab793002f",
@@ -101514,9 +101514,9 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T14:52:35.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
-     "teams": [],
      "role": "mention",
-     "status": null
+     "status": null,
+     "teams": []
     },
     {
      "id": "1ccd9c1e68a35f16",
@@ -121601,11 +121601,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -121629,11 +121629,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -121657,11 +121657,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "SEA"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -121685,11 +121685,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T11:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PIT"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   },
@@ -121713,11 +121713,11 @@
      "sourceKind": "news",
      "publishedAt": "2027-01-01T11:00:00.000Z",
      "firstSeenAt": "2027-01-01T15:44:41.153Z",
+     "role": "mention",
+     "status": null,
      "teams": [
       "PIT"
-     ],
-     "role": "mention",
-     "status": null
+     ]
     }
    ]
   }
@@ -121727,202 +121727,202 @@
   "yahoo": {
    "id": "yahoo",
    "name": "Yahoo Sports",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "sbn-bal": {
    "id": "sbn-bal",
    "name": "Camden Chat",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"5002519d035894e7e201554324debe6b\""
   },
   "sbn-bos": {
    "id": "sbn-bos",
    "name": "Over the Monster",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"fedd3507c4a3c2e9fe4d9fccb17151a1\""
   },
   "sbn-nyy": {
    "id": "sbn-nyy",
    "name": "Pinstripe Alley",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"58b37c91868140c9f49f744d25b194c1\""
+   "etag": "W/\"ba803fb6b804a110e995a990ba1b33e5\""
   },
   "sbn-tb": {
    "id": "sbn-tb",
    "name": "DRaysBay",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"60b1220616be8641066ee7e9ef488e5f\""
   },
   "sbn-tor": {
    "id": "sbn-tor",
    "name": "Bluebird Banter",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"1a67e9705d6b5cacff59510da2e23efb\""
   },
   "sbn-cws": {
    "id": "sbn-cws",
    "name": "South Side Sox",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"7cc4c8cb1df3cee0349c2da0a75591cb\""
+   "etag": "W/\"b30cef1c288dc455cd9c3248806a44cd\""
   },
   "sbn-cle": {
    "id": "sbn-cle",
    "name": "Covering the Corner",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"f8f2ce821615b93d09a59e16361eaec7\""
   },
   "sbn-det": {
    "id": "sbn-det",
    "name": "Bless You Boys",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"3e3feec2df7ca3a04c9c0a096bc1083d\""
   },
   "sbn-kc": {
    "id": "sbn-kc",
    "name": "Royals Review",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"cfba394597994487f0be355d265e75c3\""
   },
   "sbn-min": {
    "id": "sbn-min",
    "name": "Twinkie Town",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"2624f202764dc0fd641bed969f77fc4e\""
   },
   "sbn-ath": {
    "id": "sbn-ath",
    "name": "Athletics Nation",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"0f01473a0b49936ab86c39ca875f6385\""
   },
   "sbn-hou": {
    "id": "sbn-hou",
    "name": "The Crawfish Boxes",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"a784ac8ce84b72ad139c3bffd676efe1\""
   },
   "sbn-sea": {
    "id": "sbn-sea",
    "name": "Lookout Landing",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"58ea1fab288b8eb04db6063d3663a5e0\""
   },
   "sbn-tex": {
    "id": "sbn-tex",
    "name": "Lone Star Ball",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"8fe54f56dde7192ee328d22726535d05\""
+   "etag": "W/\"ad52b8d5139ae07ab24ffb5ad21c7318\""
   },
   "sbn-atl": {
    "id": "sbn-atl",
    "name": "Battery Power",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"4afe5df4c6a1f63bb8687aa2dc91eda6\""
+   "etag": "W/\"e35e37ab5b1b8b175f7f29eec5522274\""
   },
   "sbn-nym": {
    "id": "sbn-nym",
    "name": "Amazin' Avenue",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"21448b955398db31604806b334c86ed5\""
+   "etag": "W/\"102e764fab35c163f8471671939313fa\""
   },
   "sbn-phi": {
    "id": "sbn-phi",
    "name": "The Good Phight",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"42892abac2222121f098fe0c287ffc0d\""
+   "etag": "W/\"8cd1ec48e601dcd41b348f94f534fdc3\""
   },
   "sbn-wsh": {
    "id": "sbn-wsh",
    "name": "Federal Baseball",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"c45bfca84911cbf279bf4a8fba7940ff\""
   },
   "sbn-chc": {
    "id": "sbn-chc",
    "name": "Bleed Cubbie Blue",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"873e66f7098f55718f19bff6d9b09ea6\""
   },
   "sbn-cin": {
    "id": "sbn-cin",
    "name": "Red Reporter",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"91fd0ac833cd8fa3d839baef0c8104e7\""
   },
   "sbn-mil": {
    "id": "sbn-mil",
    "name": "Brew Crew Ball",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"ae021e4a0594f0a1b440186bf3dc035e\""
   },
   "sbn-pit": {
    "id": "sbn-pit",
    "name": "Bucs Dugout",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"c81d95fd63bb33175bb754952e8bdc8c\""
+   "etag": "W/\"3150b20b0ec1febfa61b147699092d95\""
   },
   "sbn-stl": {
    "id": "sbn-stl",
    "name": "Viva El Birdos",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"16a4b84d84d82df7f4f530140bd80997\""
+   "etag": "W/\"b5ecc20f7e8c5bbbcc5b81fdcf62d5ad\""
   },
   "sbn-ari": {
    "id": "sbn-ari",
    "name": "AZ Snake Pit",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"4561f0824042714138d3541d6d3cf897\""
+   "etag": "W/\"b5ecc20f7e8c5bbbcc5b81fdcf62d5ad\""
   },
   "sbn-col": {
    "id": "sbn-col",
    "name": "Purple Row",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"98eeab77c7837527604a54f18b270b86\""
+   "etag": "W/\"8910123f64134ef3189fb8c6ed2ebc06\""
   },
   "sbn-lad": {
    "id": "sbn-lad",
    "name": "True Blue LA",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
-   "etag": "W/\"317cd8d18941d2539292306a71c4380a\""
+   "etag": "W/\"b16aeb1acdf0b87d6c229ae4d80f6dad\""
   },
   "sbn-sd": {
    "id": "sbn-sd",
    "name": "Gaslamp Ball",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"a8034dc8b8d138a8f2d32f83a21d3202\""
   },
   "sbn-sf": {
    "id": "sbn-sf",
    "name": "McCovey Chronicles",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null,
    "etag": "W/\"5fad3f4b6b8c5cd383a0dac00df39d7f\""
   },
@@ -121936,205 +121936,205 @@
   "bsky-ken-rosenthal.bsky.social": {
    "id": "bsky-ken-rosenthal.bsky.social",
    "name": "Ken Rosenthal",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jonheyman.bsky.social": {
    "id": "bsky-jonheyman.bsky.social",
    "name": "Jon Heyman",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-busterespn.bsky.social": {
    "id": "bsky-busterespn.bsky.social",
    "name": "Buster Olney",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-kileymcd.bsky.social": {
    "id": "bsky-kileymcd.bsky.social",
    "name": "Kiley McDaniel",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-chelseajanes.bsky.social": {
    "id": "bsky-chelseajanes.bsky.social",
    "name": "Chelsea Janes",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-joelsherman.bsky.social": {
    "id": "bsky-joelsherman.bsky.social",
    "name": "Joel Sherman",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jaysonst.bsky.social": {
    "id": "bsky-jaysonst.bsky.social",
    "name": "Jayson Stark",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-evandrellich.bsky.social": {
    "id": "bsky-evandrellich.bsky.social",
    "name": "Evan Drellich",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-mikepetriello.bsky.social": {
    "id": "bsky-mikepetriello.bsky.social",
    "name": "Mike Petriello",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-bastianmlb.bsky.social": {
    "id": "bsky-bastianmlb.bsky.social",
    "name": "Jordan Bastian",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-adammccalvy.bsky.social": {
    "id": "bsky-adammccalvy.bsky.social",
    "name": "Adam McCalvy",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jcmccaffrey.bsky.social": {
    "id": "bsky-jcmccaffrey.bsky.social",
    "name": "Jen McCaffrey",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-msheldon.bsky.social": {
    "id": "bsky-msheldon.bsky.social",
    "name": "Mark Sheldon",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-keeganmatheson.bsky.social": {
    "id": "bsky-keeganmatheson.bsky.social",
    "name": "Keegan Matheson",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-peteabeglobe.bsky.social": {
    "id": "bsky-peteabeglobe.bsky.social",
    "name": "Peter Abraham",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-susanslusser.bsky.social": {
    "id": "bsky-susanslusser.bsky.social",
    "name": "Susan Slusser",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-andrewbaggarly.bsky.social": {
    "id": "bsky-andrewbaggarly.bsky.social",
    "name": "Andrew Baggarly",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-brittghiroli.bsky.social": {
    "id": "bsky-brittghiroli.bsky.social",
    "name": "Britt Ghiroli",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-toddzolecki.bsky.social": {
    "id": "bsky-toddzolecki.bsky.social",
    "name": "Todd Zolecki",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-miguardado.bsky.social": {
    "id": "bsky-miguardado.bsky.social",
    "name": "Maria Guardado",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-lalbanese.bsky.social": {
    "id": "bsky-lalbanese.bsky.social",
    "name": "Laura Albanese",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-mitchbannon.bsky.social": {
    "id": "bsky-mitchbannon.bsky.social",
    "name": "Mitch Bannon",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-timbhealey.bsky.social": {
    "id": "bsky-timbhealey.bsky.social",
    "name": "Tim Healey",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-chandlerrome.bsky.social": {
    "id": "bsky-chandlerrome.bsky.social",
    "name": "Chandler Rome",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-timbritton.bsky.social": {
    "id": "bsky-timbritton.bsky.social",
    "name": "Tim Britton",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jasonbeck.bsky.social": {
    "id": "bsky-jasonbeck.bsky.social",
    "name": "Jason Beck",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-markzuckerman.bsky.social": {
    "id": "bsky-markzuckerman.bsky.social",
    "name": "Mark Zuckerman",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-cmccosky.bsky.social": {
    "id": "bsky-cmccosky.bsky.social",
    "name": "Chris McCosky",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jmjones.bsky.social": {
    "id": "bsky-jmjones.bsky.social",
    "name": "Jeff Jones",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-richdubroffmlb.bsky.social": {
    "id": "bsky-richdubroffmlb.bsky.social",
    "name": "Rich Dubroff",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-jefffletcherocr.bsky.social": {
    "id": "bsky-jefffletcherocr.bsky.social",
    "name": "Jeff Fletcher",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-fabianardaya.bsky.social": {
    "id": "bsky-fabianardaya.bsky.social",
    "name": "Fabian Ardaya",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-matthewhleach.bsky.social": {
    "id": "bsky-matthewhleach.bsky.social",
    "name": "Matthew Leach",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   },
   "bsky-timstebbins.bsky.social": {
    "id": "bsky-timstebbins.bsky.social",
    "name": "Tim Stebbins",
-   "lastSuccessAt": "2027-01-01T15:44:41.153Z",
+   "lastSuccessAt": "2027-01-01T21:50:35.205Z",
    "lastError": null
   }
  }
